@@ -1,7 +1,8 @@
 # Project State (read first; keep under ~80 lines)
 
-Updated: 2026-09-28 — **G1 APPROVED** (with the n = 5 → n = 4 override). §E1–§E5 and `rules/DATA.md` §D2.1
-are FROZEN. Stage is now **G2 — pipeline v1**, nothing designed yet. No model has been trained yet.
+Updated: 2026-09-28 — **G2 APPROVED to proceed**. A/B/B2/LR fixed, the C one-spoon slot is **empty**
+(§K1, and its front-runner's premise is contradicted). Stage is now **G3 — baselines + Run-All skeleton**.
+No model has been trained yet.
 
 ## Calendar (7 days from setup to deadline — plan for one improvement loop, not several)
 
@@ -27,28 +28,46 @@ Schedule consequences: synthetic data is OPTIONAL unless G4 shows a question rea
 
 ## Current Stage
 
-**G2 — pipeline v1. Next command: `/design pass1` (`.claude/commands/design.md`).** Creativity Pass #1, then an
-A/B/C candidate proposal with the probability plan and rubric mapping, then `/critique`, then the G2 gate.
+**G3 — baselines and the Run-All safety net.** Run, in this order: **EXP-001 → EXP-004 → EXP-003 → EXP-005**
+(`research/proposals/PIPELINE_v2.md` §9), then `/critique`, then `/submit-check skeleton`, then the G3 gate.
 
-G0 and G1 are closed.
-- G0: real CSVs in `data/raw/` with SHA-256 matching `data/raw/README.md`; `kampye` is the working branch;
-  `/experiment` and `/critique` verified working.
-- G1: the team APPROVED `research/data_contract_v1.md` §16 on 2026-09-28 with one override
-  (`research/DECISIONS.md`). **Do not re-run `/data-contract` and do not regenerate the G1 artifacts** —
-  `research/data_contract_v1.md`, `data/processed/split_manifest_v1.csv`, `results/g1/`,
-  `src/kamp/data_audit.py`, `data_relations.py`, `data_audit_figs.py`. Read them.
+G0, G1, G2 are closed. Do **not** re-run `/data-contract` or `/design pass1`, and do not regenerate the G1
+artifacts or the ideation cards.
 
-**Frozen protocol every G2 candidate must obey** (`rules/EVALUATION.md` §E1–§E2, `rules/DATA.md` §D2.1):
-- Canonicalize before any feature: `AI0, AI1 := round(x, 4)`; `AI2 := round(x / 1.1920928955) * 1.1920928955`.
-  Raw values and any grid/modulus residual are a forbidden input class.
-- Bursts: `dt > 0.2 s` → 599 normal / 21 abnormal.
-- Primary decision prefix **n = 4 (0.3 s)**; reported n ∈ {3, 4, 5, 10}; sweep 2…10 as sensitivity.
-  **Maximum attainable recall is 20/21 = 95.2% by abstention alone** — state it before any model runs.
-- Normal split: train 0–351 / val 352–471 / test 472–598 (352/120/127). Abnormal: 3-fold rotation over
-  blocks A = 0–6, B = 7–13, C = 14–20; headline pooled k/21 plus per-fold results, so **every detector is
-  fitted 3 times**.
-- Normal-alarm budget ≤ 1/120 = 0.83%, plus a secondary operating point at 6/120 = 5%.
-- Every compared model outputs a probability with a stated target (§E5). Seeds ≥ 3, mean ± sd.
+**The one thing EXP-004 must settle.** A critic prototype of candidates A and B raised **zero false alarms in
+`R_LOW` (0/86), at budgets up to 48%** — an isotropic distance on prefix spread features appears
+*anti-sensitive* to a quiet regime (B median score: train 12.3, validation 14.9, `R_LOW` 7.0). If the frozen
+protocol reproduces this, the low-amplitude false-alarm premise behind the C candidate, F4 and P4 is
+withdrawn, the C slot stays empty, and Pass #2 re-opens from B's **misses** (prototype: ids 3, 5, 8, 18).
+`STATE.md`'s old 7.2x figure is `[TRANSMITTED]` and was never reproduced here.
+
+**Candidates fixed at G2** (`PIPELINE_v2.md` §5): **A** one-sided upper `ln RMS4(AI0)` · **TS** unconditioned
+two-sided rival · **B** normal-only Mahalanobis on the frozen 15-feature `v4` (+ `MinCovDet`, sf = 0.9,
+seed 0) · **B2** IsolationForest on `v4` · **LR** balanced logistic regression · **GB**
+HistGradientBoosting (ESSENTIAL-if-time, date-confound caveat). **C: empty.**
+
+**Protocol decisions made at G2, inside the frozen values** (`PIPELINE_v2.md` §6):
+- Policy for decision prefix N checks every evaluable n in 2..N; upper-tail direction; one shared quantile
+  level q, per-n validation thresholds, conservative tie rule; resolution printed as 1/120 **and 1/116**
+  (4 validation bursts are shorter than 4 samples).
+- Platt on the fold's selection block **plus the 120 validation normals**; calibration prevalence
+  **7/127 = 5.5%**; reliability bins [0,.05,.1,.2,.4,.6,.8,1]; any bin under 5 bursts ⇒ label the output
+  "uncalibrated estimated probability".
+- Pooled contingency: **21 abnormal + 3 x 127 = 381 normal = 402 decisions**, prevalence 5.22%; per-fold
+  tables always printed beside it.
+- `v4` is **frozen** for the R2 table; any feature-pool addition goes in a separate table with every arm re-run.
+- A, B(Mahalanobis), LR are deterministic — declared and verified by one rerun, not three identical seeds.
+  `MinCovDet`, IsolationForest, GB report 3 seeds, mean +/- sd.
+- Recall headline at **policy level k/21**, footnoted with the single-check-at-n=4 ceiling 20/21 = 95.2%
+  (burst id 5 has 3 samples). Both numbers printed until the team confirms the wording (see below).
+- **No legal slice reproduces `R_LOW`.** Thresholds are set on validation only; the legal low-amplitude run
+  (sliding 20-burst window in 0–351, lowest median RMS AI0, ties to the lowest start id) only *characterizes*
+  behaviour; every `R_LOW` number is a one-shot test readout at G5. No selection may use any statistic from
+  normal bursts 472–598.
+
+**Two questions still open for the team** (carried from G2, `research/DECISIONS.md`):
+1. Confirm the recall-convention wording clarification to `rules/EVALUATION.md` §E1.
+2. §K9 — add a prior example from `research/HYPOTHESES.md` §B to the registry? Default: no.
 
 ## Settled At G1
 
@@ -59,15 +78,13 @@ Decided from data evidence before any model exists, approved by the team once, t
 
 ## Carried-Over Findings From Earlier Sessions — all [TRANSMITTED] until reproduced here
 
-- Data: normal 20,000 rows (one recording, 2022-07-12), abnormal 600 rows (one recording, 2022-07-17); `dt > 0.2 s` gives 599 / 21 bursts. [VERIFIED by direct file read in harness v1; re-verify at G1]
-- Current shows an aliased periodic fingerprint at 0.6006 ± 0.003 Hz in 10 Hz sampling. Physical cause unknown.
-- Vibration AI0 scales with current by a power law (slope ≈ 0.62). Current level is at most a load proxy.
-- A low-amplitude normal operating period around 61–71 min; hand-feature detectors raised false alarms there (7.2× exposure-adjusted rate).
-- 1-second (10-sample) decisions are near ceiling; 0.3–0.6 s (≈4–7 samples) is where methods differ.
+- Data shape, bursts, regimes, leakage: all now `[VERIFIED]` in `research/data_contract_v1.md`. Superseded here.
+- The 7.2x low-amplitude false-alarm figure is `[TRANSMITTED]` only and is **contradicted** by the first real
+  measurement (see EXP-004 above). Do not reuse it.
 - Earlier sessions also produced example designs (e.g. PhyS-USAD). They are reference only, not the plan — `research/HYPOTHESES.md` §B. Our pipeline is designed from this project's data contract and failure maps.
 - Limitation sentences to carry into the report: date/fault confounding; one abnormal event; virtual endpoints only; generator-conditional synthetic results; no physical spectrum interpretation at 10 Hz; current is a load proxy; findings were discovered during exploration.
 
 ## Last Gate Decision
 
-**2026-09-28 — G1 APPROVED** with the primary-prefix override n = 5 → n = 4 and row 4 (mandatory
-canonicalization) approved into `rules/DATA.md` §D2.1. Full entry: `research/DECISIONS.md`.
+**2026-09-28 — G2 APPROVED to proceed** on `research/proposals/PIPELINE_v2.md`, with the C slot left
+empty and two wording questions carried forward. Full entry: `research/DECISIONS.md`.

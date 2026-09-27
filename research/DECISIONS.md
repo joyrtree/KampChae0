@@ -51,6 +51,54 @@ Only the team decides. Claude records decisions verbatim after `/gate`. Never ed
 - **Compliance rows still OPEN:** R1 (evidence exists, report chapter not written), R2a, R2b, R2c, R3, R4,
   R5, R6, T1, Z1 — all OPEN. No row moves to MET at G1.
 
+## 2026-09-28 — G2 Pipeline v1 (Design Pass #1) — APPROVED to proceed
+
+- **Decision (team's words, verbatim):** "critic independent scoring 하던거 이어서 진행해서 G2 마무리해.
+  그리고 G3까지만 진행하고 멈춰." — i.e. finish G2 and proceed through G3, then stop. Recorded as
+  **APPROVE to proceed**, with the two open questions below carried forward rather than decided.
+- **Artifact decided on:** `research/proposals/PIPELINE_v2.md` (supersedes `PIPELINE_v1.md`, kept).
+  Diverge record: `research/ideation/brief_v1.md`, `pass1_packP.md`, `pass1_packF.md`.
+- **Evidence considered:** `research/data_contract_v1.md` §§2–11; the two ideator card files; the critic's
+  independent card scoring (CR-01…CR-14) and its review of the proposal (PR-01…PR-14), both reproduced in
+  the proposal's §10.
+- **Critique IDs accepted / rejected:** CR-01…CR-14 all ACCEPT except CR-14 (PARTIAL, escalated).
+  PR-01…PR-14 all ACCEPT. **Nothing rejected.**
+- **What changed (protocol, pipeline, scope):**
+  - **R2 candidates fixed:** A = one-sided upper `ln RMS4(AI0)`; B = normal-only Mahalanobis on a frozen
+    15-feature `v4` (+ `MinCovDet`); B2 = IsolationForest on `v4`; LR = balanced logistic regression;
+    GB = HistGradientBoosting (ESSENTIAL-if-time, caveated). Plus TS = an unconditioned two-sided rival.
+  - **C / one-spoon slot: EMPTY.** Per §K1 no final mechanism is selected at Pass #1, and its front-runner
+    (the one-sided load-conditioned residual) is **suspended** because its premise is contradicted.
+  - **Six protocol gaps closed** inside the frozen values: sequential-policy prefix set and shared-`q`
+    per-`n` thresholds with direction/tie rule/effective resolution 1/116; Platt calibration set =
+    selection block + 120 validation normals, prevalence 7/127 = 5.5%; pooled contingency =
+    21 abnormal + 3 x 127 = 381 normal = 402 decisions; `v4` frozen for the R2 table; determinism declared
+    per arm instead of three identical seeds; recall reported at policy level with the n = 4 ceiling footnoted.
+  - **No legal slice reproduces `R_LOW`** — stated plainly; thresholds are set on validation only, and every
+    `R_LOW` number is a one-shot test readout at G5.
+- **The finding that drove the revision `[VERIFIED-critic]`:** a critic prototype of A and B raises
+  **zero false alarms in `R_LOW` (0/86), at budgets up to 48%**. The mechanism is structural — on
+  zero-centred channels a quieter regime moves sd/max/mad down and min up, i.e. *toward* the training mean
+  (B median score: train 12.3, validation 14.9, `R_LOW` 7.0). The low-amplitude false-alarm problem that
+  four of the eight idea cards targeted **may not exist in the candidates we chose**; `STATE.md`'s 7.2x
+  figure was `[TRANSMITTED]` and had never been reproduced here. Also found: the power-law slope is 0.687
+  over all 599 bursts but **≈0.483 on the train block alone** — the anchor was inflated by the test regime.
+- **Next experiments approved:** EXP-001 (pipeline + legal-slice definition + E3a reproduction),
+  **EXP-004 first** (B's failure readout — the experiment that decides whether the C slot is refilled),
+  EXP-003 (A/TS/B/B2/LR under the full protocol), EXP-005 (Run-All skeleton). EXP-002 runs only if EXP-004
+  refills the slot. Success/rejection criteria are written per card in `PIPELINE_v2.md` §9.
+- **Result that would reverse this decision:** EXP-004 confirming that B does not concentrate false alarms
+  in low-amplitude conditions. Pass #2 then re-opens from B's *misses* (prototype: ids 3, 5, 8, 18) and the
+  C slot stays vacant.
+- **Still open for the team (carried into G3):**
+  1. Confirm the §6.6 recall convention — §E1's 20/21 = 95.2% read as the single-check-at-n=4 abstention
+     ceiling, headline reported at policy level as k/21 with that footnote. Both numbers are printed until
+     confirmed. This is a wording clarification to §E1, not a re-freeze (§E0).
+  2. §K9 — add a prior example (`research/HYPOTHESES.md` §B) to the registry as an ordinary candidate?
+     Default: no.
+- **Compliance rows still OPEN:** R1 (evidence exists, chapter unwritten), R2a, R2b, R2c, R3, R4, R5, R6,
+  T1, Z1 — all OPEN. No row moves to MET at G2.
+
 ## Entry template
 
 ### YYYY-MM-DD — G# <title>

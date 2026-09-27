@@ -1,0 +1,7 @@
+recording,split_sensitivity_B,regime,n_bursts
+abnormal,rotation,ABN,21
+normal,test,R_HIGH,39
+normal,test,R_LOW,40
+normal,train,R_HIGH,400
+normal,val,R_HIGH,72
+normal,val,R_LOW,48

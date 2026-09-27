@@ -1,0 +1,10 @@
+recording,split,regime,load_proxy,n_bursts,n_samples,len_ge_5,len_ge_10
+abnormal,rotation,ABN,LOAD_A,5,136,4,4
+abnormal,rotation,ABN,LOAD_B,16,464,14,13
+normal,test,R_HIGH,LOAD_A,17,538,16,13
+normal,test,R_HIGH,LOAD_B,22,783,22,21
+normal,test,R_LOW,LOAD_A,88,3049,86,82
+normal,train,R_HIGH,LOAD_A,144,4495,131,120
+normal,train,R_HIGH,LOAD_B,208,7257,201,188
+normal,val,R_HIGH,LOAD_A,40,1344,39,37
+normal,val,R_HIGH,LOAD_B,80,2533,75,69

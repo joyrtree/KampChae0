@@ -75,9 +75,9 @@ The **team is the gate authority**. Claude prepares a gate package (`/gate`) and
 | G0 Setup | Deadline and freeze date filled in `STATE.md`; raw files placed and hashes verified; git initialized | `/status` |
 | G1 Data & protocol | Data contract written; `rules/EVALUATION.md` §E1–§E5 defaults confirmed or changed and marked FROZEN | `/data-contract` |
 | G2 Pipeline v1 | Creativity Pass #1 done; A/B/C proposal with probability plan and rubric mapping; critic review answered | `/design pass1` |
-| G3 Baselines + skeleton | A and B run under the frozen protocol; R2 comparison table exists; **a Run-All notebook produces a submittable result** (safety net) | `/run`, `/review` |
+| G3 Baselines + skeleton | A and B run under the frozen protocol; R2 comparison table exists; **a Run-All notebook produces a submittable result** (safety net) | `/experiment`, `/critique` |
 | G4 Failure map + Pass #2 | B's own FP/FN/delay map; one minimal intervention C proposed against it | `/failure-map`, `/design pass2` |
-| G5 Ablation | C vs B vs simple alternative at matched budget, OFF/ON, counter-tests; critic verdict | `/run`, `/review` |
+| G5 Ablation | C vs B vs simple alternative at matched budget, OFF/ON, counter-tests; critic verdict | `/experiment`, `/critique` |
 | G6 Freeze & submit | Model frozen by the freeze date; report and ZIP pass `/submit-check` | `/submit-check` |
 
 Loop G4 → G5 as long as time remains before the freeze date. After the freeze date only fixes, report, and reproducibility work are allowed. If an intervention fails, record the negative result and keep the simpler model.

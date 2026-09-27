@@ -55,7 +55,7 @@ OFF/ON matrix; target test; non-target counter-test; absorption test (if adaptiv
 | ID | Purpose | ESSENTIAL / RECOMMENDED / OPTIONAL | CPU estimate | Target date | Success / rejection criterion |
 |---|---|---|---|---|---|
 
-## 10. Critique response (after `/review`)
+## 10. Critique response (after `/critique`)
 | Critique ID | ACCEPT / PARTIAL / REJECT | Premise it breaks (or "limitation only") | Change | Remaining uncertainty |
 |---|---|---|---|---|
 

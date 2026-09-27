@@ -16,10 +16,10 @@ Instructions, roles, and procedures that let Claude Code run the KAMP press hydr
 |---|---|---|
 | Data audit and protocol values | `/data-contract` | G1 — team freezes `rules/EVALUATION.md` §E1–§E2 |
 | Creativity Pass #1: A/B/C + probability plan | `/design pass1` | G2 |
-| Run baselines A and B; Run-All skeleton | `/run EXP-###`, `/review`, `/submit-check skeleton` | G3 (from here the project is always submittable) |
+| Run baselines A and B; Run-All skeleton | `/experiment EXP-###`, `/critique EXP-###`, `/submit-check skeleton` | G3 (from here the project is always submittable) |
 | Failure map of B | `/failure-map EXP-###` | — |
 | Creativity Pass #2: one intervention | `/design pass2` | G4 |
-| Intervention + ablation | `/run`, `/review` | G5 (repeat G4–G5 until the freeze date) |
+| Intervention + ablation | `/experiment`, `/critique` | G5 (repeat G4–G5 until the freeze date) |
 | Freeze, report, submission audit | `/submit-check final` | G6 |
 
 Shortcut: `/next` runs the next steps automatically and stops at the next gate.
@@ -34,7 +34,7 @@ The team answers every `/gate` with APPROVE / REVISE / BLOCK. When Claude gets s
 - `LESSONS.md` — why each rule exists; appended by `/retro`.
 - `.claude/agents/` — ideator, data-engineer, model-engineer, synthetic-data-engineer, failure-analyst, critic, reporter.
 - `.claude/skills/` — kamp-pipeline-design, kamp-evaluation, kamp-data-contract, kamp-synthetic-data, kamp-reproducibility.
-- `.claude/commands/` — next, status, data-contract, design, run, failure-map, review, gate, retro, submit-check.
+- `.claude/commands/` — next, status, data-contract, design, experiment, failure-map, critique, gate, retro, submit-check.
 - `research/` — DECISIONS (append-only), HYPOTHESES, experiments/, proposals/, reviews/, gates/.
 - `templates/` — idea card, experiment card, pipeline proposal, gate package, scenario card.
 - `references/` — English translation of the candidate-5 note; prior-winner shapes. Background only.

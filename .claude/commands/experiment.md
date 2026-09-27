@@ -10,4 +10,4 @@ Experiment: $ARGUMENTS
 3. Delegate implementation and execution to `model-engineer` (and `synthetic-data-engineer` BUILD only if the card includes approved scenarios).
 4. When results exist, run the sanity checks in `rules/EVALUATION.md` §E9 yourself on the result files.
 5. Update the card's result and decision sections (KEEP / REJECT / REVISE / NEED MORE EVIDENCE — as a recommendation), update `STATE.md`, and commit `EXP-###: <one-line result>`.
-6. Report to the team in Korean: what ran, the one-row-per-detector table, the comparison against the pre-written criteria, and the suggested next command (`/review`, `/failure-map`).
+6. Report to the team in Korean: what ran, the one-row-per-detector table, the comparison against the pre-written criteria, and the suggested next command (`/critique`, `/failure-map`).

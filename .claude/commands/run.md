@@ -1,0 +1,13 @@
+---
+description: Run one team-approved experiment card (baseline, comparison, module, or ablation) under the frozen protocol and record the results.
+argument-hint: EXP-### (must be approved in research/DECISIONS.md)
+---
+
+Experiment: $ARGUMENTS
+
+1. Confirm the card exists in `research/experiments/$ARGUMENTS/card.md` and that `research/DECISIONS.md` approves it. If not, stop.
+2. Confirm success and rejection criteria are written in the card before running.
+3. Delegate implementation and execution to `model-engineer` (and `synthetic-data-engineer` BUILD only if the card includes approved scenarios).
+4. When results exist, run the sanity checks in `rules/EVALUATION.md` §E9 yourself on the result files.
+5. Update the card's result and decision sections (KEEP / REJECT / REVISE / NEED MORE EVIDENCE — as a recommendation), update `STATE.md`, and commit `EXP-###: <one-line result>`.
+6. Report to the team in Korean: what ran, the one-row-per-detector table, the comparison against the pre-written criteria, and the suggested next command (`/review`, `/failure-map`).

@@ -1,6 +1,6 @@
 # Project State (read first; keep under ~80 lines)
 
-Updated: 2026-09-27 — harness v2.9 (commands `/experiment`, `/critique` confirmed working live). Real raw data placed and hash-verified. No experiment has been run in this repository yet.
+Updated: 2026-09-28 — G1 data contract v1 written and committed (`ca9f8ce`); awaiting the team's G1 gate decision. No model has been trained yet.
 
 ## Calendar (7 days from setup to deadline — plan for one improvement loop, not several)
 
@@ -26,12 +26,17 @@ Schedule consequences: synthetic data is OPTIONAL unless G4 shows a question rea
 
 ## Current Stage
 
-**G0 — Setup, essentially done.** Verified:
-1. Real `press_data_normal.csv` and `outlier_data.csv` are in `data/raw/`; SHA-256 matches `data/raw/README.md` exactly.
-2. Git initialized; `kampye` branch is the working branch (not `main`).
-3. `/experiment` and `/critique` commands (renamed from the broken `/run`/`/review`) verified working via live CLI run.
+**G1 — data contract WRITTEN, waiting for the team's gate decision. Do not re-run `/data-contract`.**
 
-Next action: run `/data-contract` to start G1.
+G0 is closed: real CSVs in `data/raw/` with SHA-256 matching `data/raw/README.md`; `kampye` is the working branch; `/experiment` and `/critique` verified working.
+
+G1 artifacts already exist (commit `ca9f8ce`) — read them, do not regenerate them:
+- `research/data_contract_v1.md` — full R1 evidence + "Decisions for G1 approval" table (9 rows)
+- `data/processed/split_manifest_v1.csv` — burst ID → split, role, regime
+- `results/g1/` — 12 tables + overview figure
+- `src/kamp/data_audit.py`, `data_relations.py`, `data_audit_figs.py` — reproduce everything
+
+**Next action: the team decides on the 9-row table (APPROVE / REVISE: reason / BLOCK).** Only after that are the §E1–§E2 values FROZEN and `/design pass1` (G2) may start. Two rows need a real judgement call: row 4 (mandatory value-lattice canonicalization — new, not yet in `rules/`) and row 5 (`n = 5` vs `n = 4` primary decision prefix).
 
 ## Settled At G1
 

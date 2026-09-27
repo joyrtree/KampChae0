@@ -1,6 +1,6 @@
 # Project State (read first; keep under ~80 lines)
 
-Updated: 2026-09-27 — harness v2.2 installed. No experiment has been run in this repository yet.
+Updated: 2026-09-27 — harness v2.9 (commands `/experiment`, `/critique` confirmed working live). Real raw data placed and hash-verified. No experiment has been run in this repository yet.
 
 ## Calendar (7 days from setup to deadline — plan for one improvement loop, not several)
 
@@ -26,10 +26,12 @@ Schedule consequences: synthetic data is OPTIONAL unless G4 shows a question rea
 
 ## Current Stage
 
-**G0 — Setup.** Next actions:
-1. Replace the two empty placeholder files in `data/raw/` with the real `press_data_normal.csv` and `outlier_data.csv` (same names) and check SHA-256 against `data/raw/README.md`.
-2. `git init` and commit the harness.
-3. Run `/data-contract` (G1).
+**G0 — Setup, essentially done.** Verified:
+1. Real `press_data_normal.csv` and `outlier_data.csv` are in `data/raw/`; SHA-256 matches `data/raw/README.md` exactly.
+2. Git initialized; `kampye` branch is the working branch (not `main`).
+3. `/experiment` and `/critique` commands (renamed from the broken `/run`/`/review`) verified working via live CLI run.
+
+Next action: run `/data-contract` to start G1.
 
 ## Settled At G1
 

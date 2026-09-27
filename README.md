@@ -1,8 +1,11 @@
-# KampChae0 — 프레스 설비 이상 탐지
+# KAMP 소성가공 예지보전 AI
+
+## 1. 프로젝트 소개
 
 프레스 설비의 진동(AI0, AI1)과 전류(AI2) 센서 데이터로 설비 상태(`Equipment_state`: 0=정상, 1=이상)를 예측합니다.
 
-## 데이터
+## 2. 데이터셋
+
 | 파일 | 행 수 | 기간 | 라벨 |
 |---|---|---|---|
 | `data/press_data_normal.csv` | 20,000 | 2022-07-12 00:00 ~ 01:16 | 0 (정상) |
@@ -16,14 +19,43 @@
 
 ![signals](reports/figures/signal_examples.png)
 
-## 방법
+## 3. 문제 정의
+
+## 4. 프로젝트 구조
+
+## 5. 환경 설치
+
+```bash
+pip install -r requirements.txt
+```
+
+## 6. 데이터 전처리
+
 - **특성 (`src/features.py`)**: 센서별로 구간 안에서 과거 10행(1초)의 이동 평균, 표준편차, 절댓값 최대치, 1차 차분 표준편차(거칠기)를 계산하고, 진동 크기도 추가합니다. 과거와 현재 행만 사용하므로 실시간 적용이 가능합니다.
-- **검증**: 같은 구간의 행이 학습과 평가에 동시에 들어가 성능이 부풀려지지 않도록, `StratifiedGroupKFold`(5-fold)로 **구간 단위** 분할을 합니다.
+
+## 7. 학습 방법
+
 - **모델 (`src/train.py`)**
   - 지도학습: RandomForest, HistGradientBoosting (`class_weight="balanced"`)
   - 비지도학습: IsolationForest. 정상 데이터만으로 학습하고, 정상 점수의 99.5% 분위수를 임계값으로 씁니다.
 
-## 결과 (5-fold 교차검증, out-of-fold)
+```bash
+cd src
+python train.py   # 교차검증 결과 → reports/, 최종 모델 → models/rf_window.joblib
+```
+
+## 8. 추론 방법
+
+## 9. 평가 방법
+
+- **검증**: 같은 구간의 행이 학습과 평가에 동시에 들어가 성능이 부풀려지지 않도록, `StratifiedGroupKFold`(5-fold)로 **구간 단위** 분할을 합니다.
+
+## 10. 테스트 데이터 예측 방법
+
+## 11. 결과
+
+### 결과 (5-fold 교차검증, out-of-fold)
+
 | 모델 | 특성 | ROC-AUC | PR-AUC | Precision | Recall | F1 |
 |---|---|---|---|---|---|---|
 | **RandomForest** | **window** | **0.997** | **0.977** | **0.966** | **0.905** | **0.935** |
@@ -40,7 +72,8 @@
 ![comparison](reports/figures/model_comparison.png)
 ![importance](reports/figures/feature_importance.png)
 
-## 실행
+## 12. 재현 방법
+
 ```bash
 pip install -r requirements.txt
 cd src

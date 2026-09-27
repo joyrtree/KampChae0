@@ -8,25 +8,51 @@ Values marked **PROPOSED** are starting defaults written before the data contrac
 - **Who decides:** at G1 the `data-engineer` keeps or changes each value from data evidence, using the criteria in this file, and writes the rationale in the data contract. The team then approves or overrides at the G1 gate; only then is a value **FROZEN** with the date.
 - **When:** from data inspection only, before any model is trained or scored. A value chosen after seeing model results is invalid.
 - After freezing, a change needs a gate decision and invalidates comparisons made under the old value.
+- **G1 was decided on 2026-09-28** (`research/DECISIONS.md`): the team APPROVED `research/data_contract_v1.md` §16
+  with one override (primary decision prefix n = 5 → **n = 4**). §E1–§E5 below are FROZEN as of that date.
 
 ## E1. Protocol table
 
 | Item | Value | Status |
 |---|---|---|
-| Burst gap rule | `dt > 0.2 s`; report burst counts for 0.15 / 0.2 / 0.3 s | PROPOSED |
-| Primary decision prefix | n = 5 samples (≈0.4 s after first sample, measured from real timestamps) | PROPOSED |
-| Reported prefixes | n ∈ {3, 5, 10}; sweep n = 2…10 as sensitivity | PROPOSED |
-| Common-comparison subset | bursts with length ≥ 10 for paired prefix comparisons; also report per-n evaluable fraction over all bursts | PROPOSED |
-| Lag-1 autocorrelation (if used) | `r1 = Σ_{t=2..n} (x_t − x̄)(x_{t−1} − x̄) / Σ_{t=1..n} (x_t − x̄)²`, x̄ = mean of the prefix; min n = 3; zero variance → undefined | PROPOSED |
-| Any fitted per-prefix feature | Parameters estimated on the current prefix must number fewer than n; reference quantities (templates, frequencies, scalers) come from earlier accepted-normal data, never from the current prefix | PROPOSED |
-| Normal-alarm budget | ≤ 1% of validation normal bursts raise any alarm under the full sequential policy; report resolution 1/n_val | PROPOSED |
+| Burst gap rule | `dt > 0.2 s` → **599 normal / 21 abnormal bursts**. Segmentation is identical for any threshold in 0.11–1.54 s (within-burst `dt` = 0.100 s exactly; smallest real gap 1.545 s normal / 1.780 s abnormal) | FROZEN 2026-09-28 (G1 row 1) |
+| **Value-lattice canonicalization** (applies to every model, split, and generator, before any feature is computed) | `AI0_Vibration, AI1_Vibration := round(x, 4)`; `AI2_Current := round(x / 1.1920928955) * 1.1920928955`, applied identically to both files. Rule text: `rules/DATA.md` §D2 | FROZEN 2026-09-28 (G1 row 4, new) |
+| Primary decision prefix | **n = 4 samples** (0.3 s after the first sample, measured from real timestamps). Team override of the data-engineer's recommended n = 5 | FROZEN 2026-09-28 (G1 row 5) |
+| Reported prefixes | n ∈ {3, **4**, 5, 10}; sweep n = 2…10 as sensitivity | FROZEN 2026-09-28 (G1 row 6) |
+| Common-comparison subset | bursts with length ≥ 10 for paired prefix comparisons; also report per-n evaluable fraction over all bursts | FROZEN 2026-09-28 (G1 row 7) |
+| Lag-1 autocorrelation (if used) | `r1 = Σ_{t=2..n} (x_t − x̄)(x_{t−1} − x̄) / Σ_{t=1..n} (x_t − x̄)²`, x̄ = mean of the prefix; min n = 3; zero variance → undefined | FROZEN 2026-09-28 (G1 §10) |
+| Any fitted per-prefix feature | Parameters estimated on the current prefix must number fewer than n; reference quantities (templates, frequencies, scalers) come from earlier accepted-normal data, never from the current prefix | FROZEN 2026-09-28 (G1 §10) |
+| Normal-alarm budget | **≤ 1 alarming normal validation burst out of 120 = 0.83% (≤ 1%)** under the full sequential policy; resolution 1/120 = 0.83% printed with every threshold. **Secondary operating point ≤ 6/120 = 5%** reported alongside | FROZEN 2026-09-28 (G1 row 8) |
 | Seeds | ≥ 3 for any stochastic model; report mean ± sd | FROZEN (lesson) |
+
+**Abstention ceiling, stated before any model runs (`research/data_contract_v1.md` §10, `[VERIFIED]`).** An undefined
+burst counts as "no alarm" and stays in the denominator (§E4), so the primary prefix caps attainable recall:
+
+| n | normal evaluable | abnormal evaluable | max attainable recall |
+|---:|---|---|---|
+| 3 | 583 / 599 (97.3%) | 21 / 21 (100.0%) | 100.0% |
+| **4 (primary)** | **575 / 599 (96.0%)** | **20 / 21 (95.2%)** | **95.2%** |
+| 5 | 570 / 599 (95.2%) | 18 / 21 (85.7%) | 85.7% |
+| 10 | 530 / 599 (88.5%) | 17 / 21 (81.0%) | 81.0% |
+
+n = 4 dominates n = 5 on both evaluable fractions (the data contract §16 row 5 described this as a 0.8 pp
+*cost* on normal bursts; the sign is wrong — it is a 0.8 pp gain, see `research/DECISIONS.md` 2026-09-28).
+The real trade-off of n = 4 is **less signal per decision** (0.3 s instead of 0.4 s), whose effect on
+discriminative power is a model result and is not known at G1.
 
 ## E2. Splits
 
-**Normal recording (599 bursts, provisional):** chronological by burst ID — starting default train 60% / validation 20% / test 20%. PROPOSED.
+**Normal recording (599 bursts):** chronological by burst ID — **train 0–351 (352 bursts, 58.8%) / validation
+352–471 (120, 20.0%) / test 472–598 (127, 21.2%)**. The validation/test boundary sits exactly on the R_LOW
+regime edge. FROZEN 2026-09-28 (G1 row 2). Manifest: `data/processed/split_manifest_v1.csv`.
 
-The data-engineer sets the final boundaries with these criteria, in priority order:
+- The plain 60/20/20 default was rejected: its boundary falls *inside* R_LOW, leaving 7 regime bursts in
+  validation, which fails criterion 4 below.
+- **Sensitivity split B** (train 0–399 / val 400–519 / test 520–598, regime seen in validation) is
+  pre-registered in the manifest column `split_sensitivity_B` and is run after the main pipeline.
+
+The criteria below were applied by the data-engineer to reach those boundaries and stay binding for any
+future change (which requires a new gate decision):
 1. **Chronology is kept.** Contiguous blocks in time order; no shuffling or interleaving of bursts.
 2. **Blind to models.** Decided from the data contract only (time axis, operating regimes, burst lengths), before any model output exists.
 3. **Budget resolution.** Validation has enough normal bursts for the alarm budget (at 1%, at least ~100 bursts so that one alarm ≈ 1%).
@@ -36,11 +62,16 @@ The data-engineer sets the final boundaries with these criteria, in priority ord
 
 - Blocked cross-validation that trains on the future is a sensitivity check only; time-forward is the main analysis.
 
-**Abnormal recording (21 bursts, provisional):** chronological blocks by burst ID. PROPOSED. The data-engineer may adjust block boundaries so that each block has bursts long enough for the decision prefix, using criteria 1–2 above.
-- Bursts 1–7: training positives (only for models that use labels).
-- Bursts 8–14: model selection and probability calibration.
-- Bursts 15–21: report once.
-- Small-count warning: a fixed 7/7/7 split leaves 7 abnormal bursts in the report block, so one burst moves recall by ~14 points. The data-engineer and lead may instead choose **rotation over the three chronological blocks** (train on one, select/calibrate on another, report on the third, rotate three times, normal split unchanged), so each abnormal burst is reported exactly once by a model that never saw it; headline = pooled k/21 plus per-fold results. The choice is made at G1, before any model runs, and stated in the report.
+**Abnormal recording (21 bursts):** chronological blocks by burst ID **A = 0–6, B = 7–13, C = 14–20**, used in
+**3-fold rotation** — train on one block, select/calibrate on another, report on the third, rotate three times;
+the normal split is unchanged. Each abnormal burst is therefore reported exactly once by a model that never saw
+it. **Headline = pooled k/21, with per-fold results always printed alongside.** FROZEN 2026-09-28 (G1 row 3).
+
+- A fixed 7/7/7 split was rejected: the blocks are not exchangeable (burst mean current drifts −142 → +272
+  across the recording) and 2 of the 3 hard positives (ids 3, 19, 20) sit in block C, so a single-block
+  headline would be a lottery over which third landed last.
+- Cost of rotation, accepted at the gate: 3 fits per detector and mandatory per-fold reporting.
+- Models that use labels take their training positives only from the fold's train block.
 - Normal-only models never train on abnormal bursts.
 - Honest framing: this is a **within-recording retrospective burst classification** on one abnormal event whose date differs from the normal data. It is not validation on new failures. The date/acquisition/fault confound stays in the limitations.
 - A descriptive all-21-burst result may be shown only as `[exploratory]`, never as the headline.
@@ -63,6 +94,9 @@ The data-engineer sets the final boundaries with these criteria, in priority ord
 - **Runtime/complexity:** CPU time per burst decision.
 
 ## E5. Probability plan for R2 (mandatory)
+
+FROZEN 2026-09-28 (G1). Calibration and selection happen on the fold's selection block (§E2); the
+probability target is stated per model and never renamed.
 
 Every compared model must output an **estimated anomaly probability** with a stated target:
 - **Target:** P(burst belongs to the abnormal recording | features of its first n samples), estimated on this dataset. It is *not* a field failure probability and *not* a time-to-failure probability.

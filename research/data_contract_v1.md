@@ -1,7 +1,10 @@
 # Data Contract v1 — KAMP 2026 (G1)
 
 Author: `data-engineer` · Date: 2026-09-28 · Branch: `kampye`
-Status: **PROPOSED — awaiting G1 team approval.** Nothing here is FROZEN yet (`rules/EVALUATION.md` §E0).
+Status: **APPROVED at the G1 gate, 2026-09-28**, with one team override — §16 row 5, primary decision
+prefix **n = 5 → n = 4**. All other rows approved as written. The §16 table below is kept verbatim as it was
+proposed; the decision, the override and one correction to row 5's wording are recorded in
+`research/DECISIONS.md`, and the frozen values now live in `rules/EVALUATION.md` §E1–§E2 and `rules/DATA.md` §D2.
 Serves rubric row **R1** (15 pts) and fixes the protocol that every later comparison uses.
 
 Reproduce everything in this file with:

@@ -1,6 +1,7 @@
 # Project State (read first; keep under ~80 lines)
 
-Updated: 2026-09-28 — G1 data contract v1 written and committed (`ca9f8ce`); awaiting the team's G1 gate decision. No model has been trained yet.
+Updated: 2026-09-28 — **G1 APPROVED** (with the n = 5 → n = 4 override). §E1–§E5 and `rules/DATA.md` §D2.1
+are FROZEN. Stage is now **G2 — pipeline v1**, nothing designed yet. No model has been trained yet.
 
 ## Calendar (7 days from setup to deadline — plan for one improvement loop, not several)
 
@@ -26,17 +27,28 @@ Schedule consequences: synthetic data is OPTIONAL unless G4 shows a question rea
 
 ## Current Stage
 
-**G1 — data contract WRITTEN, waiting for the team's gate decision. Do not re-run `/data-contract`.**
+**G2 — pipeline v1. Next command: `/design pass1` (`.claude/commands/design.md`).** Creativity Pass #1, then an
+A/B/C candidate proposal with the probability plan and rubric mapping, then `/critique`, then the G2 gate.
 
-G0 is closed: real CSVs in `data/raw/` with SHA-256 matching `data/raw/README.md`; `kampye` is the working branch; `/experiment` and `/critique` verified working.
+G0 and G1 are closed.
+- G0: real CSVs in `data/raw/` with SHA-256 matching `data/raw/README.md`; `kampye` is the working branch;
+  `/experiment` and `/critique` verified working.
+- G1: the team APPROVED `research/data_contract_v1.md` §16 on 2026-09-28 with one override
+  (`research/DECISIONS.md`). **Do not re-run `/data-contract` and do not regenerate the G1 artifacts** —
+  `research/data_contract_v1.md`, `data/processed/split_manifest_v1.csv`, `results/g1/`,
+  `src/kamp/data_audit.py`, `data_relations.py`, `data_audit_figs.py`. Read them.
 
-G1 artifacts already exist (commit `ca9f8ce`) — read them, do not regenerate them:
-- `research/data_contract_v1.md` — full R1 evidence + "Decisions for G1 approval" table (9 rows)
-- `data/processed/split_manifest_v1.csv` — burst ID → split, role, regime
-- `results/g1/` — 12 tables + overview figure
-- `src/kamp/data_audit.py`, `data_relations.py`, `data_audit_figs.py` — reproduce everything
-
-**Next action: the team decides on the 9-row table (APPROVE / REVISE: reason / BLOCK).** Only after that are the §E1–§E2 values FROZEN and `/design pass1` (G2) may start. Two rows need a real judgement call: row 4 (mandatory value-lattice canonicalization — new, not yet in `rules/`) and row 5 (`n = 5` vs `n = 4` primary decision prefix).
+**Frozen protocol every G2 candidate must obey** (`rules/EVALUATION.md` §E1–§E2, `rules/DATA.md` §D2.1):
+- Canonicalize before any feature: `AI0, AI1 := round(x, 4)`; `AI2 := round(x / 1.1920928955) * 1.1920928955`.
+  Raw values and any grid/modulus residual are a forbidden input class.
+- Bursts: `dt > 0.2 s` → 599 normal / 21 abnormal.
+- Primary decision prefix **n = 4 (0.3 s)**; reported n ∈ {3, 4, 5, 10}; sweep 2…10 as sensitivity.
+  **Maximum attainable recall is 20/21 = 95.2% by abstention alone** — state it before any model runs.
+- Normal split: train 0–351 / val 352–471 / test 472–598 (352/120/127). Abnormal: 3-fold rotation over
+  blocks A = 0–6, B = 7–13, C = 14–20; headline pooled k/21 plus per-fold results, so **every detector is
+  fitted 3 times**.
+- Normal-alarm budget ≤ 1/120 = 0.83%, plus a secondary operating point at 6/120 = 5%.
+- Every compared model outputs a probability with a stated target (§E5). Seeds ≥ 3, mean ± sd.
 
 ## Settled At G1
 
@@ -57,4 +69,5 @@ Decided from data evidence before any model exists, approved by the team once, t
 
 ## Last Gate Decision
 
-None yet. See `research/DECISIONS.md`.
+**2026-09-28 — G1 APPROVED** with the primary-prefix override n = 5 → n = 4 and row 4 (mandatory
+canonicalization) approved into `rules/DATA.md` §D2.1. Full entry: `research/DECISIONS.md`.

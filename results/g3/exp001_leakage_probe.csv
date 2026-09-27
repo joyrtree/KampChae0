@@ -1,0 +1,7 @@
+stage,probe,normal_pct_rows,abnormal_pct_rows
+raw,L1: AI2_Current on 1e7/2^23 grid,0.18,100.0
+raw,L2: AI0_Vibration on 1e-6 grid,100.0,1.5
+raw,L2: AI1_Vibration on 1e-6 grid,100.0,0.83
+canonicalized,L1: AI2_Current on 1e7/2^23 grid,100.0,100.0
+canonicalized,L2: AI0_Vibration on 1e-6 grid,100.0,100.0
+canonicalized,L2: AI1_Vibration on 1e-6 grid,100.0,100.0

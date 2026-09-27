@@ -1,8 +1,8 @@
 # Project State (read first; keep under ~80 lines)
 
-Updated: 2026-09-28 — **G2 APPROVED to proceed**. A/B/B2/LR fixed, the C one-spoon slot is **empty**
-(§K1, and its front-runner's premise is contradicted). Stage is now **G3 — baselines + Run-All skeleton**.
-No model has been trained yet.
+Updated: 2026-09-28 — **G3 run, awaiting the team's gate decision.** A/B/B2/LR/GB compared under the
+frozen protocol, Run-All notebook reproduces everything (47/47 files md5-identical), so the project is
+**submittable from now on**. Critic verdict: **REVISE**, one BLOCKER that changes the headline reading.
 
 ## Calendar (7 days from setup to deadline — plan for one improvement loop, not several)
 
@@ -28,42 +28,48 @@ Schedule consequences: synthetic data is OPTIONAL unless G4 shows a question rea
 
 ## Current Stage
 
-**G3 — baselines and the Run-All safety net.** Run, in this order: **EXP-001 → EXP-004 → EXP-003 → EXP-005**
-(`research/proposals/PIPELINE_v2.md` §9), then `/critique`, then `/submit-check skeleton`, then the G3 gate.
+**G3 — RUN, waiting for the team's gate decision (`APPROVE` / `REVISE: reason` / `BLOCK`).**
+Package: `research/reviews/G3_audit.md` (critic) + `research/reviews/G3_critique_response.md` (lead).
 
-G0, G1, G2 are closed. Do **not** re-run `/data-contract` or `/design pass1`, and do not regenerate the G1
-artifacts or the ideation cards.
+G0, G1, G2 closed. EXP-001, EXP-004, EXP-003, EXP-005 are run and recorded in `research/experiments/`;
+outputs in `results/g3/`. EXP-002 did **not** run — its premise was withdrawn (below).
 
-**The one thing EXP-004 must settle.** A critic prototype of candidates A and B raised **zero false alarms in
-`R_LOW` (0/86), at budgets up to 48%** — an isotropic distance on prefix spread features appears
-*anti-sensitive* to a quiet regime (B median score: train 12.3, validation 14.9, `R_LOW` 7.0). If the frozen
-protocol reproduces this, the low-amplitude false-alarm premise behind the C candidate, F4 and P4 is
-withdrawn, the C slot stays empty, and Pass #2 re-opens from B's **misses** (prototype: ids 3, 5, 8, 18).
-`STATE.md`'s old 7.2x figure is `[TRANSMITTED]` and was never reproduced here.
+**R2 comparison, n = 4, pooled 21 abnormal + 3x127 = 381 normal = 402 decisions, prevalence 5.22%:**
+B (Mahalanobis on `v4`) 18/21, F1 0.9231, 0 test FP at both operating points, median first alarm n = 2,
+folds 6/7 6/7 6/7 · B_MCD 17-18/21 · B2_IF 13.3-15/21 · A and TS 14/21, F1 0.8000 · LR 14-15/21 ·
+GB 8-15/21, folds swinging 2/7 to 7/7. Lowest Brier: B, 0.0084.
 
-**Candidates fixed at G2** (`PIPELINE_v2.md` §5): **A** one-sided upper `ln RMS4(AI0)` · **TS** unconditioned
-two-sided rival · **B** normal-only Mahalanobis on the frozen 15-feature `v4` (+ `MinCovDet`, sf = 0.9,
-seed 0) · **B2** IsolationForest on `v4` · **LR** balanced logistic regression · **GB**
-HistGradientBoosting (ESSENTIAL-if-time, date-confound caveat). **C: empty.**
+**The two findings that matter more than the table.**
+1. **EXP-004 — B does NOT concentrate false alarms in the low-amplitude regime.** 0/88 R_LOW at every
+   budget up to 58/120; the first R_LOW alarm appears only at a 54.2% validation alarm rate. The regime
+   effect is real and strong but sits on the **quiet** side: flipping the direction gives 29/88 = 33.0% vs
+   2/39 = 5.13%, **6.43x**, close to the transmitted 7.2x. `[TRANSMITTED]` H1 was right about the regime and
+   **mis-signed for this detector**. This is the R3 story and it needs no new mechanism.
+   **Consequence: the C one-spoon slot stays EMPTY, EXP-002 is cancelled, F4 and P4 premises are withdrawn,
+   and Pass #2 must re-open from B's MISSES — abnormal ids 3, 8, 18 (id 3 is missed by all seven arms at
+   every budget).**
+2. **BLOCKER GR-01 — B's margin is carried by the current channel.** Channel removal: without AI0 or
+   without AI1, B stays 18/21; **without `AI2_Current` it is 14/21, F1 0.8000 — the amplitude baseline.**
+   AI2's prefix-mean median moves monotonically in the label direction (train −7.90 / val −0.15 /
+   test +23.54 / abnormal +60.65). Not evidence of leakage, but `rules/DATA.md` §D2.1 warns the two
+   acquisitions' current *scale* may differ and nothing in this data can separate the two. **B's row must
+   carry the same date-confound caveat as GB and LR, and the R2c sentence is "B extracts more from the
+   current channel", not "B detects the fault earlier".**
 
-**Protocol decisions made at G2, inside the frozen values** (`PIPELINE_v2.md` §6):
-- Policy for decision prefix N checks every evaluable n in 2..N; upper-tail direction; one shared quantile
-  level q, per-n validation thresholds, conservative tie rule; resolution printed as 1/120 **and 1/116**
-  (4 validation bursts are shorter than 4 samples).
-- Platt on the fold's selection block **plus the 120 validation normals**; calibration prevalence
-  **7/127 = 5.5%**; reliability bins [0,.05,.1,.2,.4,.6,.8,1]; any bin under 5 bursts ⇒ label the output
-  "uncalibrated estimated probability".
-- Pooled contingency: **21 abnormal + 3 x 127 = 381 normal = 402 decisions**, prevalence 5.22%; per-fold
-  tables always printed beside it.
-- `v4` is **frozen** for the R2 table; any feature-pool addition goes in a separate table with every arm re-run.
-- A, B(Mahalanobis), LR are deterministic — declared and verified by one rerun, not three identical seeds.
-  `MinCovDet`, IsolationForest, GB report 3 seeds, mean +/- sd.
-- Recall headline at **policy level k/21**, footnoted with the single-check-at-n=4 ceiling 20/21 = 95.2%
-  (burst id 5 has 3 samples). Both numbers printed until the team confirms the wording (see below).
-- **No legal slice reproduces `R_LOW`.** Thresholds are set on validation only; the legal low-amplitude run
-  (sliding 20-burst window in 0–351, lowest median RMS AI0, ties to the lowest start id) only *characterizes*
-  behaviour; every `R_LOW` number is a one-shot test readout at G5. No selection may use any statistic from
-  normal bursts 472–598.
+**Queue agreed with the critic, for the team to approve or re-order:** EXP-010 (§E11 channel removal +
+index-only rival + within-day control + sensitivity split B — clears GR-01, GR-06, < 10 min);
+EXP-003b (corrected per-`n` threshold rule, full n = 2..10 sweep, unified Platt, `distinct_fp_bursts` and
+`degenerate_operating_point` columns — clears GR-02, GR-04, GR-05, GR-07, < 5 min).
+
+**Compliance:** PASS R2a, R6 · REVISE R1, R2b, R2c, T1, Z1 · **BLOCK R3** (no §E11 channel removal yet) ·
+NOT YET DUE R4, R5. Root `README.md` is one line and no ZIP exists — Z1 work before G6.
+
+**Known traps recorded so they are not rediscovered:** the `v_2` covariance is rank 6/15, so **always
+`np.linalg.pinv`, never `inv`** — with `inv` the spurious R_LOW alarms 3/88, 8/88, 14/88 come back and point
+the same way as our prior; the 1/120 operating point is **degenerate** (the shared-`q` threshold equals the
+validation maximum), so `precision = 1.0000` is a threshold artifact and the 6/120 column leads any
+false-alarm discussion; every arm's probability is labelled **"uncalibrated estimated probability"** because
+~7 positives per fold leave thin reliability bins (§6.4 predicted this).
 
 **Two questions still open for the team** (carried from G2, `research/DECISIONS.md`):
 1. Confirm the recall-convention wording clarification to `rules/EVALUATION.md` §E1.
@@ -86,5 +92,5 @@ Decided from data evidence before any model exists, approved by the team once, t
 
 ## Last Gate Decision
 
-**2026-09-28 — G2 APPROVED to proceed** on `research/proposals/PIPELINE_v2.md`, with the C slot left
-empty and two wording questions carried forward. Full entry: `research/DECISIONS.md`.
+**2026-09-28 — G2 APPROVED to proceed** (`research/DECISIONS.md`). **G3 is run and awaiting a decision**;
+no entry is written until the team answers.

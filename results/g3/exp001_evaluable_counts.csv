@@ -1,0 +1,6 @@
+prefix_n,prefix_seconds,normal_evaluable,normal_total,normal_pct,abnormal_evaluable,abnormal_total,abnormal_pct,contract_normal_evaluable,contract_abnormal_evaluable,matches_contract
+2,0.1,590,599,98.5,21,21,100.0,590,21,True
+3,0.2,583,599,97.3,21,21,100.0,583,21,True
+4,0.3,575,599,96.0,20,21,95.2,575,20,True
+5,0.4,570,599,95.2,18,21,85.7,570,18,True
+10,0.9,530,599,88.5,17,21,81.0,530,17,True

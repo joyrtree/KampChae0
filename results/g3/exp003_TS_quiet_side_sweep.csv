@@ -1,0 +1,7 @@
+arm,decision_n,budget,val_policy_alarms,R_LOW_alarms,nonR_LOW_alarms,rate_ratio_RLOW_over_nonRLOW,unit
+TS,4,1/120,0/120,0/88,0/39,0/0 undefined,burst
+TS,4,6/120,5/120,0/88,1/39,0.00x,burst
+TS,4,12/120,11/120,0/88,2/39,0.00x,burst
+TS,4,24/120,23/120,2/88,3/39,0.30x,burst
+TS,4,48/120,47/120,18/88,7/39,1.14x,burst
+TS,4,58/120,57/120,30/88,11/39,1.21x,burst

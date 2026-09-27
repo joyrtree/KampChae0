@@ -1,0 +1,9 @@
+arm,prob_col,decision_n,occupied_bins_per_fold,bins_with_1_to_4_bursts,brier_mean_over_folds,brier_per_fold,E5_label
+A,prob,4,12/21,7,0.022997,"[0.030557, 0.030766, 0.007667]",uncalibrated estimated probability
+B,prob,4,7/21,1,0.008432,"[0.010524, 0.007592, 0.007179]",uncalibrated estimated probability
+B2_IF,prob,4,15/21,11,0.019989,"[0.03185, 0.017412, 0.010704]",uncalibrated estimated probability
+B_MCD,prob,4,8/21,3,0.011868,"[0.013496, 0.014562, 0.007547]",uncalibrated estimated probability
+GB,prob,4,8/21,5,0.03583,"[0.047107, 0.016098, 0.044285]",uncalibrated estimated probability
+LR,prob,4,17/21,9,0.039138,"[0.047173, 0.024837, 0.045403]",uncalibrated estimated probability
+LR,prob_corrected,4,8/21,5,0.036449,"[0.032964, 0.03111, 0.045273]",uncalibrated estimated probability
+TS,prob,4,10/21,6,0.019973,"[0.02994, 0.022234, 0.007746]",uncalibrated estimated probability

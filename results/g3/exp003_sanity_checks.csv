@@ -1,0 +1,46 @@
+check,result,unit
+A @ 1/120: detector not dead (abnormal alarms > 0),TP 14/21,burst
+A @ 6/120: detector not dead (abnormal alarms > 0),TP 14/21,burst
+TS @ 1/120: detector not dead (abnormal alarms > 0),TP 14/21,burst
+TS @ 6/120: detector not dead (abnormal alarms > 0),TP 14/21,burst
+B @ 1/120: detector not dead (abnormal alarms > 0),TP 18/21,burst
+B @ 6/120: detector not dead (abnormal alarms > 0),TP 18/21,burst
+B_MCD @ 1/120: detector not dead (abnormal alarms > 0),TP 17/21,burst
+B_MCD @ 6/120: detector not dead (abnormal alarms > 0),TP 18/21,burst
+B2_IF @ 1/120: detector not dead (abnormal alarms > 0),TP 12/21,burst
+B2_IF @ 6/120: detector not dead (abnormal alarms > 0),TP 16/21,burst
+LR @ 1/120: detector not dead (abnormal alarms > 0),TP 14/21,burst
+LR @ 6/120: detector not dead (abnormal alarms > 0),TP 15/21,burst
+GB @ 1/120: detector not dead (abnormal alarms > 0),TP 8/21,burst
+GB @ 6/120: detector not dead (abnormal alarms > 0),TP 15/21,burst
+A: measured validation policy alarm rate never exceeds its budget (§9 rejection criterion),max 5.00% over folds/budgets; budgets 0.83% and 5.00%; admissible = YES,% of 120
+TS: measured validation policy alarm rate never exceeds its budget (§9 rejection criterion),max 4.17% over folds/budgets; budgets 0.83% and 5.00%; admissible = YES,% of 120
+B: measured validation policy alarm rate never exceeds its budget (§9 rejection criterion),max 5.00% over folds/budgets; budgets 0.83% and 5.00%; admissible = YES,% of 120
+B_MCD: measured validation policy alarm rate never exceeds its budget (§9 rejection criterion),max 5.00% over folds/budgets; budgets 0.83% and 5.00%; admissible = YES,% of 120
+B2_IF: measured validation policy alarm rate never exceeds its budget (§9 rejection criterion),max 5.00% over folds/budgets; budgets 0.83% and 5.00%; admissible = YES,% of 120
+LR: measured validation policy alarm rate never exceeds its budget (§9 rejection criterion),max 5.00% over folds/budgets; budgets 0.83% and 5.00%; admissible = YES,% of 120
+GB: measured validation policy alarm rate never exceeds its budget (§9 rejection criterion),max 5.00% over folds/budgets; budgets 0.83% and 5.00%; admissible = YES,% of 120
+A: scores are not identical (distinct n=4 values among 575 evaluable normal bursts),575 distinct,score value
+TS: scores are not identical (distinct n=4 values among 575 evaluable normal bursts),574 distinct,score value
+B: scores are not identical (distinct n=4 values among 575 evaluable normal bursts),575 distinct,score value
+B_MCD: scores are not identical (distinct n=4 values among 575 evaluable normal bursts),575 distinct,score value
+B2_IF: scores are not identical (distinct n=4 values among 575 evaluable normal bursts),575 distinct,score value
+LR: scores are not identical (distinct n=4 values among 575 evaluable normal bursts),575 distinct,score value
+GB: scores are not identical (distinct n=4 values among 575 evaluable normal bursts),575 distinct,score value
+A: pre-written explanation for a zero test FP — is the validation max above the test max at n=4?,validation max -1.867 vs test max -1.993 -> threshold set above everything in test,score
+TS: pre-written explanation for a zero test FP — is the validation max above the test max at n=4?,validation max 3.048 vs test max 2.398 -> threshold set above everything in test,score
+B: pre-written explanation for a zero test FP — is the validation max above the test max at n=4?,validation max 85.52 vs test max 39.58 -> threshold set above everything in test,score
+B_MCD: pre-written explanation for a zero test FP — is the validation max above the test max at n=4?,validation max 494.5 vs test max 274.9 -> threshold set above everything in test,score
+B2_IF: pre-written explanation for a zero test FP — is the validation max above the test max at n=4?,validation max 0.6495 vs test max 0.5472 -> threshold set above everything in test,score
+LR: pre-written explanation for a zero test FP — is the validation max above the test max at n=4?,validation max 0.892 vs test max 0.4453 -> threshold set above everything in test,score
+GB: pre-written explanation for a zero test FP — is the validation max above the test max at n=4?,validation max 0.02702 vs test max 0.0002842 -> threshold set above everything in test,score
+A: DECLARED deterministic — a second fit+score run reproduces every n=4 score exactly (§6.5 substitute for seeds),True,bool
+TS: DECLARED deterministic — a second fit+score run reproduces every n=4 score exactly (§6.5 substitute for seeds),True,bool
+B: DECLARED deterministic — a second fit+score run reproduces every n=4 score exactly (§6.5 substitute for seeds),True,bool
+LR: DECLARED deterministic — a second fit+score run reproduces every n=4 score exactly (§6.5 substitute for seeds),True,bool
+test slice denominators are a partition: R_LOW + non-R_LOW,88 + 39 = 127,burst
+test slice denominators are a partition: LOAD_A + LOAD_B,105 + 22 = 127,burst
+"B is reproduced unchanged from EXP-004: pooled recall at n=4, 1/120 and 6/120",18/21 and 18/21 (EXP-004 reported 18/21 at both),burst
+§E9 identical-values trip: A and TS report the same pooled contingency at n=4. Are they the same detector? Spearman rank correlation of their n=4 scores,all bursts rho = 0.0537; normal bursts only rho = -0.0016 -> DIFFERENT scores that happen to select the same 14 abnormal bursts at this budget,rank correlation
+"§7: does the two-sided arm TS actually fire in R_LOW, as EXP-004's lower-tail counter-check predicted?","not at 1/120 or 6/120 (0/88 both); first R_LOW alarms at a 24/120 = 20% validation budget (2/88 vs non-R_LOW 3/39), reaching 18/88 = 20.5% vs 7/39 = 17.9% at 48/120",burst
+"§E9 100% trip: B reaches 21/21 recall at decision prefix n=10. Is this a leak, or the sequential policy accumulating checks?","policy checks 9 prefixes (k=2..10); first-alarm prefix distribution {2: 12, 3: 4, 4: 2, 5: 1, 6: 1, 7: 1}; the single check AT n=10 alone gives 17/21 because only 17/21 abnormal bursts are 10 samples long. 21/21 is a POLICY number: every abnormal burst is evaluable at some k in 2..10, so the n=10 policy has no abstention ceiling below 21/21",burst

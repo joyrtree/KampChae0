@@ -1,0 +1,22 @@
+slice,prefix_n,n_evaluable,median,p90,max
+train 0-351 (fit slice),2,348,5.17,11.32,28.97
+train 0-351 (fit slice),3,341,12.01,26.51,116.1
+train 0-351 (fit slice),4,334,12.26,26.84,76.86
+validation 352-471,2,116,5.63,13.12,22.18
+validation 352-471,3,116,14.83,37.55,85.12
+validation 352-471,4,116,14.95,34.86,85.52
+"legal low-amp run 131-150 (FROZEN, inside train)",2,19,4.02,10.65,24.25
+"legal low-amp run 131-150 (FROZEN, inside train)",3,18,10.14,28.01,54.0
+"legal low-amp run 131-150 (FROZEN, inside train)",4,17,14.68,32.35,44.37
+test R_LOW 472-559,2,87,2.71,4.65,5.48
+test R_LOW 472-559,3,87,6.47,11.35,17.02
+test R_LOW 472-559,4,86,7.01,10.16,12.91
+test non-R_LOW 560-598,2,39,4.75,10.13,16.61
+test non-R_LOW 560-598,3,39,11.09,29.95,52.32
+test non-R_LOW 560-598,4,39,10.97,27.23,39.58
+test all 472-598,2,126,2.96,6.44,16.61
+test all 472-598,3,126,7.22,14.69,52.32
+test all 472-598,4,125,7.62,15.05,39.58
+"abnormal (one recording, 21 bursts) [exploratory]",2,21,81.55,417.55,604.47
+"abnormal (one recording, 21 bursts) [exploratory]",3,21,391.37,1113.9,1493.28
+"abnormal (one recording, 21 bursts) [exploratory]",4,20,574.29,1108.52,2590.15

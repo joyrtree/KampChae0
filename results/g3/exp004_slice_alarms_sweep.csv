@@ -1,0 +1,37 @@
+budget_val_alarms,slice,n_bursts,alarms,alarm_rate_pct,abstained,unit
+1/120,train 0-351 (fit slice),352,4,1.14,4,burst
+1/120,validation 352-471,120,0,0.0,4,burst
+1/120,"legal low-amp run 131-150 (FROZEN, inside train)",20,1,5.0,1,burst
+1/120,test R_LOW 472-559,88,0,0.0,1,burst
+1/120,test non-R_LOW 560-598,39,0,0.0,0,burst
+1/120,test all 472-598,127,0,0.0,1,burst
+6/120,train 0-351 (fit slice),352,6,1.7,4,burst
+6/120,validation 352-471,120,6,5.0,4,burst
+6/120,"legal low-amp run 131-150 (FROZEN, inside train)",20,1,5.0,1,burst
+6/120,test R_LOW 472-559,88,0,0.0,1,burst
+6/120,test non-R_LOW 560-598,39,0,0.0,0,burst
+6/120,test all 472-598,127,0,0.0,1,burst
+12/120,train 0-351 (fit slice),352,12,3.41,4,burst
+12/120,validation 352-471,120,11,9.17,4,burst
+12/120,"legal low-amp run 131-150 (FROZEN, inside train)",20,1,5.0,1,burst
+12/120,test R_LOW 472-559,88,0,0.0,1,burst
+12/120,test non-R_LOW 560-598,39,1,2.56,0,burst
+12/120,test all 472-598,127,1,0.79,1,burst
+24/120,train 0-351 (fit slice),352,45,12.78,4,burst
+24/120,validation 352-471,120,24,20.0,4,burst
+24/120,"legal low-amp run 131-150 (FROZEN, inside train)",20,2,10.0,1,burst
+24/120,test R_LOW 472-559,88,0,0.0,1,burst
+24/120,test non-R_LOW 560-598,39,5,12.82,0,burst
+24/120,test all 472-598,127,5,3.94,1,burst
+48/120,train 0-351 (fit slice),352,105,29.83,4,burst
+48/120,validation 352-471,120,47,39.17,4,burst
+48/120,"legal low-amp run 131-150 (FROZEN, inside train)",20,5,25.0,1,burst
+48/120,test R_LOW 472-559,88,0,0.0,1,burst
+48/120,test non-R_LOW 560-598,39,10,25.64,0,burst
+48/120,test all 472-598,127,10,7.87,1,burst
+58/120,train 0-351 (fit slice),352,129,36.65,4,burst
+58/120,validation 352-471,120,58,48.33,4,burst
+58/120,"legal low-amp run 131-150 (FROZEN, inside train)",20,6,30.0,1,burst
+58/120,test R_LOW 472-559,88,0,0.0,1,burst
+58/120,test non-R_LOW 560-598,39,13,33.33,0,burst
+58/120,test all 472-598,127,13,10.24,1,burst

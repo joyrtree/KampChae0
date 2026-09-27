@@ -1,0 +1,9 @@
+slice,n_bursts,slope,intercept,pearson_r,unit
+all normal 0-598,599,0.6873,-5.9941,0.6187,dimensionless power-law exponent; unit = burst
+train 0-351,352,0.4831,-4.9695,0.5842,dimensionless power-law exponent; unit = burst
+train half 1 0-175,176,0.4921,-5.0255,0.5748,dimensionless power-law exponent; unit = burst
+train half 2 176-351,176,0.4717,-4.9019,0.5921,dimensionless power-law exponent; unit = burst
+validation 352-471,120,0.6505,-5.747,0.6202,dimensionless power-law exponent; unit = burst
+R_LOW 472-559,88,1.9257,-11.8824,0.7933,dimensionless power-law exponent; unit = burst
+test non-R_LOW 560-598,39,0.2698,-3.9043,0.3791,dimensionless power-law exponent; unit = burst
+abnormal 0-20 [exploratory],21,-0.3031,0.3656,-0.1506,dimensionless power-law exponent; unit = burst

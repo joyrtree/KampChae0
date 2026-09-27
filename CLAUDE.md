@@ -63,3 +63,109 @@ Strong success criteria let you loop independently. Weak criteria ("make it work
 ---
 
 **These guidelines are working if:** fewer unnecessary changes in diffs, fewer rewrites due to overcomplication, and clarifying questions come before implementation rather than after mistakes.
+
+## 5. KAMP Research Creativity Protocol
+
+This project must not treat "using a more complex model" as research novelty.
+
+The primary source of novelty must be:
+DATA OBSERVATION
+→ HYPOTHESIS
+→ FALSIFIABLE EXPERIMENT
+→ RESULT
+→ ERROR ANALYSIS
+→ INDUSTRIAL INTERPRETATION.
+
+### Before proposing a new method
+
+For every new idea, provide:
+
+1. Observed phenomenon in the actual dataset
+2. Why the existing KAMP pipeline may fail to represent it
+3. A falsifiable hypothesis
+4. The minimum experiment required to test it
+5. A negative control
+6. An ablation experiment
+7. Possible data leakage
+8. What result would DISPROVE the hypothesis
+
+Do not implement an idea merely because it sounds novel.
+
+### Search for hidden structure
+
+Actively investigate:
+
+- signed sensor information
+- relationships between sensors
+- lagged relationships between sensors
+- temporal consistency
+- autocorrelation
+- burst boundaries
+- start/middle/end-of-burst behavior
+- normal operating regimes
+- false-positive clusters
+- false-negative clusters
+- threshold sensitivity
+- anomaly-score persistence
+
+### Relationship-first analysis
+
+Do not analyze each sensor independently only.
+
+Investigate whether normal operation is characterized by
+stable relationships among AI0_Vibration, AI1_Vibration and AI2_Current.
+
+Test whether anomalies correspond to a breakdown of those relationships.
+
+Candidate experiments include:
+
+- signed correlation
+- rolling correlation
+- cross-correlation with small lags
+- covariance
+- RMS ratios
+- sensor-to-sensor prediction residuals
+- vibration-current interaction features
+
+### Negative-control experiments
+
+Whenever a relationship is claimed to matter, attempt to destroy
+that information intentionally.
+
+Examples:
+
+- shuffle time order
+- shuffle sensor pairing across bursts
+- replace signed signals with absolute values
+- connect bursts across temporal gaps
+
+If the claimed information is meaningful, destroying it should
+measurably affect the relevant results.
+
+### Error forensics
+
+Never stop at F1 score.
+
+For every model, identify FP and FN cases and search for recurring
+conditions.
+
+Compare:
+
+- burst position
+- amplitude
+- RMS
+- STD
+- sensor relationship
+- temporal consistency
+- anomaly score
+- distance from threshold
+
+Try to convert error patterns into the next research hypothesis.
+
+### Simplicity rule
+
+Prefer a simple model that reveals a new property of the data
+over a complicated model that only improves the score.
+
+Novelty should come from understanding the manufacturing data,
+not from model-name complexity.

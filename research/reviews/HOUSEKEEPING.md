@@ -4,7 +4,11 @@ Opened 2026-09-28 by the lead, on the team's instruction to keep these out of th
 affects a result, a threshold, a probability or any number in the R2 table. They are repository and
 submission hygiene, to be cleared before G6 (submission 2026-10-04).
 
-## H-01 — `THIRD_PARTY_NOTICES.md` deleted on the remote, still cited by `CLAUDE.md`
+## H-01 — ~~`THIRD_PARTY_NOTICES.md` deleted on the remote~~ — **RESOLVED by the team 2026-09-28**
+
+**The team restored the file in commit `f2ab9b4` (16:20).** `CLAUDE.md` §2's reference resolves again and
+no rule-file edit is needed. Kept below for the record.
+
 
 - **What happened.** Commit `abe4158` ("Delete THIRD_PARTY_NOTICES.md") removed the file on `kampye`. It was
   picked up into this working tree by a rebase during the G2 push.

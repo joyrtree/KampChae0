@@ -3,6 +3,8 @@
 ## Identity
 - Generator version / card version:
 - Track: assumed-normal change / measurement corruption / hypothetical degradation / abnormal-derived exploration
+- Control role: target / counter / assumed-normal / none (independent of Track — `rules/SYNTHETIC.md` §S8)
+- Use mode: stress-test only / training eligible / both
 - Question answered and model failure targeted (link to failure map):
 - Mechanism this scenario favors; paired counter-scenario and assumed-normal card IDs:
 - Priority: ESSENTIAL / RECOMMENDED / OPTIONAL; CPU cost:
@@ -17,6 +19,7 @@
 - Channels changed / channels kept exactly:
 - Formula or algorithm:
 - Severity levels and their train-normal source:
+- Severity grid (severity rows × reported-prefix columns; one denominator per cell — §S8):
 - Seed rule; siblings per source burst:
 - Onset `t0` (first modified sample is t0 or t0+1), ramp, virtual endpoint `t1`:
 - Timestamp and missing-value handling:

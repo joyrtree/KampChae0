@@ -24,7 +24,7 @@ Candidate families from earlier work (question types, not fixed laws; strengths 
 | Vibration-only hypothetical degradation | Change AI0 or AI1 envelope/variance, current kept exactly | Verify current unchanged |
 | Combined | Independent electrical + vibration changes | Report separately |
 
-Ramp candidate: `w(t) = s · clip((t − t0)/(t1 − t0), 0, 1)` within one burst.
+Severity grid (`rules/SYNTHETIC.md` §S8): each severity level `s` is its own scenario card and generation run — do not encode severity as a function of prefix index inside one burst (median burst length makes a within-burst ramp to the decision prefix meaningless). Report first-alarm rate as a severity × prefix grid, one denominator per cell. Write the §S8 kill criterion and the Track B claim-scope sentence on the card before running any severity level.
 
 ## BUILD (approved card IDs only)
 1. Verify raw and split-manifest hashes.

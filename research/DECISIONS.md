@@ -189,6 +189,49 @@ Housekeeping kept separate, as instructed: `research/reviews/HOUSEKEEPING.md`.
 **Compliance:** PASS R2a, R6 · REVISE R1, R2b, R2c, T1, Z1 · **R3 still BLOCK** pending the §E11 interaction
 view · NOT YET DUE R4, R5.
 
+## 2026-09-28 — Synthetic-track rule amendment (team decision, not a G-numbered gate)
+
+- Decision: team instructed promoting synthetic-data-engineer's PLAN from OPTIONAL to a conditional
+  REQUIRED tier, and upgrading the synthetic-track rule content, using ideas adapted (not copied) from
+  1k★+ open-source references — given directly in conversation, not via a `/gate` package, since it is a
+  procedural rule change (the CLAUDE.md §7 `/retro` path: team instruction → one rule file → recorded →
+  applied), not a data/model conclusion requiring the G0–G6 gate sequence.
+- Artifact and version decided on: `research/proposals/G4_SYNTHETIC_HANDOFF_v2.md` (rationale, source list,
+  file-by-file diff), merged into the three owning files below; the proposal itself is not the operative
+  rule text going forward.
+- What changed (protocol, pipeline, scope):
+  - `rules/SYNTHETIC.md` §S0: three-tier condition replacing the flat OPTIONAL — OPTIONAL while R2/R3 are
+    OPEN/BLOCKED; Track B PLAN ESSENTIAL and Track A PLAN RECOMMENDED once **G3 is APPROVEd and R2/R3 are
+    MET**; BUILD stays gated exactly as before, no change to that bullet.
+  - `rules/SYNTHETIC.md` new §S8: severity (`s`) and prefix (`n`) kept as independent axes reported as a
+    severity × prefix grid, instead of mapping severity onto prefix index inside one burst (median normal
+    burst is 37 samples / 3.6 s at 10 Hz — too short for a within-burst ramp to carry "weak→strong"
+    meaning); `Control role` (target/counter/assumed-normal) made a field independent of `Track` (§S1),
+    which they were not in the external draft; a pre-registered kill criterion and a mandatory Track-B
+    claim-scope sentence ("not evidence for the intervention; not a lead-time claim").
+  - `templates/SCENARIO_CARD.md`: added `Control role`, `Use mode`, `Severity grid` fields.
+  - `.claude/skills/kamp-synthetic-data/SKILL.md`: replaced the single within-burst ramp formula with the
+    severity-grid construction and a pointer to the §S8 kill criterion.
+  - `STATE.md`: one line (Schedule consequences) updated to state the new tier.
+  - No change to `COMPETITION.md`, `.claude/agents/synthetic-data-engineer.md`, or any `.claude/commands/`
+    file — the agent already reads `rules/SYNTHETIC.md` in full, so no separate pointer was needed there;
+    this is why the amendment lives in the rule file and not only in the proposal doc.
+- Evidence considered: `results/g1/06_bursts_normal.csv` (burst length), `results/g1/07_bursts_abnormal.csv`,
+  `results/g1/08_prefix_availability.csv`; `STATE.md`'s four measured B failures (misses on ids 3/8/18,
+  EXP-004 quiet-side 6.43x, EXP-010 AI2 dependency with the unresolved date/acquisition rival, RA-03
+  within-day 12.50%) — these, not an invented example, are the only allowed source of Track B mechanism
+  candidates once Pass #2 selects one.
+- Sources checked 2026-09-28, star counts verified live on GitHub, anything under 1k★ discarded (e.g.
+  `sdv-dev/SDMetrics`, 260★, not used): `google-research/tuning_playbook` (30.3k★), `K-Dense-AI/
+  scientific-agent-skills` `experimental-design` skill (46.9k★), `chaos-mesh/chaos-mesh` (7.9k★),
+  `chaostoolkit/chaostoolkit` (2.0k★), `sdv-dev/SDV` (3.6k★).
+- Next experiment(s) approved: none — this is a rule amendment, not an experiment card. The next synthetic
+  action is still gated on G3 APPROVE and remains a Track B PLAN (scenario cards), per §S0/§S8.
+- Result that would reverse this decision: if the G3 re-gate does not clear R2/R3, the tier stays OPTIONAL
+  and nothing here takes effect — the amendment changes the rule text now, not the current gate status.
+- Compliance rows still OPEN: unchanged by this entry — see the 2026-09-28 G3 entry above; R3 is still
+  BLOCK pending the §E11 interaction view.
+
 ## Entry template
 
 ### YYYY-MM-DD — G# <title>

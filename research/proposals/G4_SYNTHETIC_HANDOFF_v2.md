@@ -1,7 +1,6 @@
 # G4 Synthetic Track — Revised Handoff (v2)
 
-Status: **PROPOSAL**, not yet gated. Supersedes `G4_SYNTHETIC_FAULT_LOGIC_HANDOFF.md` (external draft,
-never committed to this repo). Written against the actual state of this repository — `STATE.md`,
+Status: **MERGED (2026-09-28, `research/DECISIONS.md`)** — the operative rule text now lives in `rules/SYNTHETIC.md` §S0/§S8, `templates/SCENARIO_CARD.md`, and `.claude/skills/kamp-synthetic-data/SKILL.md`. This document is kept as the rationale, measured-evidence justification, and source list; it is not itself read by any agent or command. Supersedes `G4_SYNTHETIC_FAULT_LOGIC_HANDOFF.md` (external draft, never committed to this repo). Written against the actual state of this repository — `STATE.md`,
 `rules/SYNTHETIC.md`, `rules/EVALUATION.md`, `rules/CREATIVITY.md`, `templates/SCENARIO_CARD.md`,
 `.claude/skills/kamp-synthetic-data/SKILL.md`, `.claude/agents/synthetic-data-engineer.md`, and the
 measured burst statistics in `results/g1/`.

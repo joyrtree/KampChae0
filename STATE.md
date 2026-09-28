@@ -24,7 +24,7 @@ from `data/raw/`: **86/86 deterministic outputs identical** over two clean-kerne
 | Freeze | 10-02 |
 | G6 report + `/submit-check final` | 10-03 → 10-04 |
 
-Schedule consequences: synthetic data is OPTIONAL unless G4 shows a question real data cannot answer; if G3 slips past 09-30, Pass #2 is cut to the single riskiest-assumption pilot of the chosen intervention; R2 rows must be MET by 10-02.
+Schedule consequences: synthetic scenario PLAN is OPTIONAL while R2/R3 rows are OPEN/BLOCKED, and becomes ESSENTIAL (Track B) / RECOMMENDED (Track A) once G3 is APPROVEd with R2/R3 MET — `rules/SYNTHETIC.md` §S0/§S8, team decision 2026-09-28; if G3 slips past 09-30, Pass #2 is cut to the single riskiest-assumption pilot of the chosen intervention; R2 rows must be MET by 10-02.
 
 ## Current Stage
 

@@ -382,7 +382,7 @@ investigated and explained in §9 above rather than interpreted. Neither turned 
 | CPU time per burst decision | yes | yes, in its own file (determinism) |
 | R2 comparison table with detector/policy columns | yes | yes, 29 columns |
 | selection rationale (R2c) | yes | yes, above |
-| §E9 before interpreting | yes | yes, 49 checks; 3 trips investigated |
+| §E9 before interpreting | yes | yes, 45 checks; 3 trips investigated [CORRECTION 2026-09-29, `research/reviews/G3_corrections_register.md`] was "49"; the artifact has 45 |
 | **not in the card, added** | — | the prefix-RMS algebraic identity check; the TS quiet-side budget sweep (the §7 counter-test made numeric); the A-vs-TS Spearman check; the B-at-n=10 policy-vs-single-check decomposition; LR's class-weight-corrected probability as a second reliability row; the timing/determinism split |
 | **not in the card, changed** | — | four EXP-004 functions gained an optional prefix argument; verified md5-identical EXP-004 outputs (see "Reproduction") |
 

@@ -257,7 +257,12 @@ Both readings imply the same practical caution.
 
 > **This is the PRE-REGISTERED SENSITIVITY SPLIT (§E2), not the headline and not a protocol change.**
 > `split_manifest_v1.csv::split_sensitivity_B` — train 0–399 / val 400–519 / test 520–598 — was
-> pre-registered at G1 and had never been read by any module. Its point is that the R_LOW regime edge
+> pre-registered at G1 and had never been read by any module.
+
+[CORRECTION 2026-09-29, `research/reviews/G3_corrections_register.md`] "never read by any **module**" is true; researchers did read the
+overlapping test block at G2. Sensitivity split B's validation contains primary-test bursts 472–519 and
+its test block is a subset of primary test, so it is a **pre-registered sensitivity check only** — never
+independent confirmation (RA-05). Its point is that the R_LOW regime edge
 > falls **inside validation**, so thresholds see the regime and the test block loses it as a stress case.
 > Denominators differ by construction: FP+TN over 3 × 79 = **237** normal decisions instead of 381;
 > TP+FN over 21 abnormal decisions in both.

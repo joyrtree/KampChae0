@@ -110,6 +110,22 @@ REPORTED_NS = (3, 4, 5, 10)
 BUDGETS = (1, 6)
 SEEDS = (0, 1, 2)
 
+#: Evidence label carried by every row of the headline R2 comparison table (FA-09).
+#: The table's TP/FN come from the abnormal ROTATION REPORT blocks and its FP/TN from
+#: the normal TEST block 472-598; `research/reviews/G2_holdout_consumption_audit.md`
+#: established that both were read at G2 and that those reads changed design, so no
+#: block in this dataset is `untouched` and these rows are retrospective by
+#: construction. `evidence_status` is a constant column here because every row of this
+#: table shares the same status; EXP-011's tables vary it per row.
+EVIDENCE_STATUS_R2 = (
+    "retrospective/report — TP/FN from the abnormal rotation REPORT blocks, FP/TN from "
+    "the normal TEST block 472-598; both were already consumed by design feedback at "
+    "G2 (research/reviews/G2_holdout_consumption_audit.md). Thresholds are still fitted "
+    "on the 120 normal VALIDATION bursts only (no code-level test fitting), but these "
+    "numbers may NOT carry a model-selection argument on their own. The "
+    "selection/development view of the same arms is results/g3/exp011_*.csv."
+)
+
 #: the two threshold rules compared in every table
 RULE_SHARED_Q = "shared_q_historical"
 RULE_AMENDED = "amended_rank_descent"
@@ -414,19 +430,56 @@ def evaluate(arm: str, decision_n: int, budget: int, seed: int, rule: str,
 
 
 # ----------------------------------------------------------------- probability
+def frozen_calib_prevalence(vs: dict[int, pd.DataFrame],
+                            decision_n: int) -> dict[int, str]:
+    """MEASURED prevalence of the FROZEN §E5 Platt calibration set, per rotation fold.
+
+    §E5's normal-only path calibrates on the fold's abnormal SELECTION block plus the
+    120 normal validation bursts, but Platt is fitted on `cal_ok` — only the bursts
+    EVALUABLE at `decision_n` (`kamp.exp004_failure_readout.platt_table`). The nominal
+    string "7/127 = 5.5%" therefore names a set that is never fitted in any fold.
+
+    Evaluability is a property of the burst, not of the arm or of the seed, so this
+    measurement is arm- and seed-independent and is made ONCE here (CLAUDE.md §6, one
+    source per fact). Both the headline R2 table (`calib_meta` below) and
+    `kamp.exp011_backbone_decision.dev_probability` import this function rather than
+    measuring the same quantity twice. Re-audit findings RA-07 / FA-13.
+
+    Unit: bursts. Denominator: the per-fold Platt calibration set (abnormal selection
+    block + 120 normal validation bursts, restricted to bursts evaluable at
+    `decision_n`). Not pooled — one string per fold.
+    """
+    v = vs[decision_n]
+    prev = {}
+    for f, role in FOLDS.items():
+        n_pos = int(((v.recording == "abnormal")
+                     & (v.rotation_block == role["calib"]) & v.evaluable).sum())
+        n_neg = int(((v.recording == "normal") & (v.split == "val") & v.evaluable).sum())
+        prev[f] = (f"{n_pos}/{n_pos + n_neg} = "
+                   f"{n_pos / (n_pos + n_neg) * 100:.2f}% "
+                   f"(evaluable at n = {decision_n}; the nominal 7/127 = 5.5% is NOT the "
+                   "measured set — RA-07)")
+    return prev
+
+
 def calib_meta(arm: str, decision_n: int, vs: dict[int, pd.DataFrame]) -> dict:
     """Per-arm §E5 path description and the prevalence of its OWN calibration set.
 
     GR-07 defect being fixed: the G3 reliability file stamped the Platt set's
     "7/127 = 5.5%" on the supervised rows, where no Platt set exists. The prevalence
     below is per FOLD and is measured, not assumed.
+
+    FA-13 (final re-audit): the normal-only branch used to print the same nominal
+    "7/127 = 5.5%" that EXP-011 measured to be wrong in all three folds. It now calls
+    `frozen_calib_prevalence`, the single measured source.
     """
     if not ARMS[arm]["supervised"]:
         return {"probability_source": "Platt on the score (§E5 normal-only path)",
-                "calib_set": "fold abnormal SELECTION block (7 bursts) + 120 normal "
-                             "validation bursts",
-                "calib_prevalence": {f: "7/127 = 5.5% (Platt calibration set)"
-                                     for f in FOLDS}}
+                "calib_set": "fold abnormal SELECTION block + 120 normal validation "
+                             "bursts, restricted to the bursts EVALUABLE at the "
+                             "decision prefix (`cal_ok`); the unevaluable bursts never "
+                             "enter the Platt fit",
+                "calib_prevalence": frozen_calib_prevalence(vs, decision_n)}
     n_neg = int(len(_train_slice(vs[decision_n])))
     prev = {}
     for f, role in FOLDS.items():
@@ -622,41 +675,93 @@ def main() -> dict:
 
     # ------------------------------------------------- §E5 probability layer
     print("\n[4] §E5 probability layer — DECLARED path per arm, ONE evaluation path.")
-    rel_rows, cal_rows, sens_rows, pred_rows = [], [], [], []
+    rel_rows, cal_rows, sens_rows, pred_rows, bs_rows = [], [], [], [], []
     for arm in ARMS:
+        st = bool(ARMS[arm]["stochastic"])
+        arm_seeds = SEEDS if st else (0,)
         for decision_n in REPORTED_NS:
             meta = calib_meta(arm, decision_n, vs)
-            preds = probabilities(arm, decision_n, 0, vs)
-            rel_rows.append(reliability_unified(preds, arm, decision_n, meta))
-            if arm == "LR":
-                rel_rows.append(reliability_unified(preds, arm, decision_n, meta,
-                                                    "prob_corrected"))
-            keep = ["arm", "decision_n", "seed", "fold", "burst_id", "recording", "burst",
-                    "split", "regime", "load_proxy", "label", "n_samples",
-                    f"score_n{decision_n}", "prob", "prob_corrected", "prob_source"]
-            pred_rows.append(preds[[c for c in keep if c in preds.columns]]
-                             .rename(columns={f"score_n{decision_n}": "score_at_decision_n"}))
-            if ARMS[arm]["supervised"]:
-                sens_rows += uniform_platt_sensitivity(arm, decision_n, 0, vs, cache)
+            # FA-13: the Brier of a stochastic arm is measured on EVERY declared seed
+            # (§E1 rule 10 / §E9 rule 10). The reliability bins and the prediction dump
+            # stay on the first declared seed — they are per-burst diagnostics, not a
+            # ranking number — and say so in their own `seed` / `seeds_note` column.
+            for seed in arm_seeds:
+                preds = probabilities(arm, decision_n, seed, vs)
+                for pc in ("prob",) + (("prob_corrected",) if arm == "LR" else ()):
+                    r = reliability_unified(preds, arm, decision_n, meta, pc)
+                    per_fold = r.groupby("fold").brier_fold.first()
+                    bs_rows.append({
+                        "arm": arm, "decision_n": decision_n, "prob_col": pc,
+                        "seed": seed, "stochastic": st,
+                        "brier_mean_over_folds": round(float(per_fold.mean()), 6),
+                        "brier_per_fold": str([round(x, 6) for x in per_fold.tolist()]),
+                        "n_folds": int(len(per_fold)),
+                        "probability_source": meta["probability_source"],
+                        "unit": "probability (Brier, mean over the 3 rotation folds)"})
+                    if seed == arm_seeds[0]:
+                        rel_rows.append(r)
+                if seed == arm_seeds[0]:
+                    keep = ["arm", "decision_n", "seed", "fold", "burst_id", "recording",
+                            "burst", "split", "regime", "load_proxy", "label",
+                            "n_samples", f"score_n{decision_n}", "prob",
+                            "prob_corrected", "prob_source"]
+                    pred_rows.append(
+                        preds[[c for c in keep if c in preds.columns]]
+                        .rename(columns={f"score_n{decision_n}": "score_at_decision_n"}))
+                    if ARMS[arm]["supervised"]:
+                        sens_rows += uniform_platt_sensitivity(arm, decision_n, seed,
+                                                               vs, cache)
     rel = pd.concat(rel_rows, ignore_index=True)
     rel.to_csv(OUT / "exp003b_reliability.csv", index=False)
     pd.concat(pred_rows, ignore_index=True).to_csv(OUT / "exp003b_predictions.csv",
                                                    index=False)
+    bs = pd.DataFrame(bs_rows)
+    bs["seeds_note"] = (
+        "one row per DECLARED seed. The reliability bins (exp003b_reliability.csv) and "
+        "the per-burst dump (exp003b_predictions.csv) are written for the first "
+        "declared seed only; the headline Brier in the R2 table is the mean ± sd over "
+        "these rows.")
+    bs.to_csv(OUT / "exp003b_brier_seeds.csv", index=False)
     for (arm, dn, pc), g in rel.groupby(["arm", "decision_n", "prob_col"]):
         occ = g[g.n_bursts > 0]
         thin = occ[occ.n_bursts < 5]
+        st = bool(ARMS[arm]["stochastic"])
+        sb = (bs[(bs.arm == arm) & (bs.decision_n == dn) & (bs.prob_col == pc)]
+              .sort_values("seed"))
+        per_seed = sb.brier_mean_over_folds.tolist()
+        mean_over_seeds = float(np.mean(per_seed))
+        sd_over_seeds = (float(np.std(per_seed, ddof=1)) if len(per_seed) > 1
+                         else float("nan"))
         cal_rows.append({
             "arm": arm, "decision_n": dn, "prob_col": pc,
             "probability_source": g.probability_source.iloc[0],
             "calibration_set": g.calibration_set.iloc[0],
+            # one entry per ROTATION FOLD, labelled. The old `.unique()` silently
+            # collapsed folds 1 and 2 for the normal-only arms (their measured Platt
+            # prevalence is the same 7/123) and left the reader unable to tell which
+            # fold a string belonged to — FA-13 / rule 4 (every number carries its
+            # denominator).
             "calib_prevalence": " | ".join(
-                g.sort_values("fold").groupby("fold").calib_prevalence.first().unique()),
+                f"fold {int(f)}: {s}" for f, s in
+                g.sort_values("fold").groupby("fold").calib_prevalence.first().items()),
             "occupied_bins_per_fold": f"{len(occ)}/{3 * (len(RELIABILITY_BINS) - 1)}",
             "bins_with_1_to_4_bursts": len(thin),
-            "brier_mean_over_folds": round(
-                float(g.groupby("fold").brier_fold.first().mean()), 6),
+            "brier_mean_over_folds": round(mean_over_seeds, 6),
+            "brier_sd_over_seeds": ("" if not st else round(sd_over_seeds, 6)),
+            "brier_seeds": str(sb.seed.tolist()),
+            "n_seeds": len(per_seed),
+            "brier_per_seed": str([round(x, 6) for x in per_seed]),
+            "brier_mean_sd_text": (
+                f"{mean_over_seeds:.6f} ± {sd_over_seeds:.6f} (mean ± sd over "
+                f"{len(per_seed)} declared seeds {sb.seed.tolist()}, each a mean over "
+                "the 3 rotation folds)" if st else
+                f"{mean_over_seeds:.6f} (deterministic arm: declared deterministic and "
+                "rerun-verified, so no sd — this is 1 run, not 3 identical seeds)"),
             "brier_per_fold": str([round(x, 6) for x in
                                    g.groupby("fold").brier_fold.first().tolist()]),
+            "brier_per_fold_note": (
+                f"the 3 per-fold values above are seed {int(sb.seed.iloc[0])}; every "
+                "declared seed is in results/g3/exp003b_brier_seeds.csv"),
             "E5_label": "uncalibrated estimated probability" if len(thin)
                         else "calibration checkable"})
     cal = pd.DataFrame(cal_rows)
@@ -969,10 +1074,15 @@ def main() -> dict:
                     "test_LOAD_A_alarms": f"{int(ag.loc['test_LOAD_A', 'alarms'])}/315",
                     "test_LOAD_B_alarms": f"{int(ag.loc['test_LOAD_B', 'alarms'])}/66",
                     "brier_mean": cl.brier_mean_over_folds,
+                    "brier_sd_over_seeds": cl.brier_sd_over_seeds,
+                    "brier_seeds": cl.brier_seeds,
+                    "brier_per_seed": cl.brier_per_seed,
+                    "brier_mean_sd_text": cl.brier_mean_sd_text,
                     "probability_source": cl.probability_source,
                     "calibration_set": cl.calibration_set,
                     "calib_prevalence": cl.calib_prevalence,
                     "probability_status": cl.E5_label,
+                    "evidence_status": EVIDENCE_STATUS_R2,
                     "note": ARM_NOTE[arm],
                     "unit": "burst",
                 })

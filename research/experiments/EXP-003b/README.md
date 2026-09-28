@@ -73,7 +73,10 @@ full-policy alarm fraction stays within the budget"*. A threshold sitting on the
 the most sensitive admissible one, so the shared-`q` construction was **already non-compliant with §E3's own
 wording**. The amendment therefore moves the implementation **towards** §E3 and **changes no frozen value in
 §E1–§E5**: same split, same prefix set, same sequential policy, same budgets (1/120 and 6/120), same causal
-inputs, same test-blind selection.
+inputs, same **validation-only threshold computation**.
+[CORRECTION 2026-09-29, `research/reviews/G3_corrections_register.md`] This README originally said "test-blind selection". The *computation* is validation-only, but the
+**decision** to amend followed a test read (GR-02 was raised once the EXP-003 tables existed), so
+"test-blind selection" overstates. See `research/reviews/G2_holdout_consumption_audit.md`.
 
 > **`fit_policy_amended` (src/kamp/exp003b_r2_table_revised.py).** Step 1: the unchanged shared-`q` search.
 > Step 2: a **validation-only rank descent** — for k = N, N−1, …, 2, lower `thr[k]` to the next lower
@@ -363,8 +366,9 @@ GB 9 → 10, TS 3 → 6 at 6/120), which strengthens rather than weakens the nor
    under the two threshold rules — 0 differing cells over all 804 burst-decision rows**, i.e. exactly the 804
    rows of `results/g3/test_predictions.csv`. Nothing in the Z1 prediction file is wrong; it is only built
    under the older rule, and regenerating it would mean editing EXP-003's module — a lead decision.
-5. **`notebooks/RUN_ALL.ipynb` was not modified.** Wiring EXP-003b into the Run-All (one cell) is a lead
-   decision; the existing manifest globs `exp00*`, so the new files will be hashed by the next Run-All
+5. ~~**`notebooks/RUN_ALL.ipynb` was not modified.**~~ [CORRECTION 2026-09-29, `research/reviews/G3_corrections_register.md`] **Superseded — EXP-003b IS now wired into
+   `notebooks/RUN_ALL.ipynb`**, and the manifest no longer globs `exp00*`: it uses explicit producer
+   groups with a coverage assertion, so no output can silently escape the determinism check.
    either way, and they are deterministic (three runs, 17/17 md5-identical).
 6. **GR-08, GR-09** (the duplicated markdown cell in `RUN_ALL.ipynb`; the "49 checks"/"n = 3" slips in the
    EXP-003 and EXP-005 READMEs) are text fixes in files this experiment must not rewrite.

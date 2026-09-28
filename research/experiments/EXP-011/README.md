@@ -414,3 +414,39 @@ cost against B_MCD*. Do not write "B won on F1" and do not write "B has zero fal
 | `results/g3/exp011_interaction_2d.csv`, `exp011_interaction_2d_sensitivity.csv`, `exp011_interaction_concentration.csv`, `exp011_grid_boundaries.csv` | **D3** |
 | `results/g3/fig_exp011_interaction_2d_development.png`, `..._report.png` | R3 chapter figures |
 | `results/g3/exp011_sanity_checks.csv`, `exp011_runtime_determinism.csv` | §E9 and reproducibility |
+
+---
+
+## 11. Addendum (2026-09-29) — the earliness / within-day false-alarm frontier (FA-11)
+
+**Status of this section: the ladder and the reading rule below were written into this
+file and into `src/kamp/exp011_backbone_decision.py` BEFORE the frontier was executed.
+The results section (§11.3) was appended afterwards and the ladder was not changed.**
+
+### 11.1 Why
+
+`research/reviews/G3_final_reaudit.md` FA-01/FA-11: B and B_MCD have only ever been
+compared at the two frozen budget **labels** (1/120 and 6/120). B's earliness counters
+are *identical* at both labels while its within-day forward false-alarm rate moves
+4.55% → 12.50% of 176 bursts. Two points at two different false-alarm rates cannot
+settle a trade-off, and read as a frontier the two existing points already suggest that
+**B at 1/120 (4.55%, counters 9/5/3) beats B_MCD at 6/120 (7.76%, counters 9/8/3) on
+both axes at once**. The question this addendum answers is therefore exactly:
+
+> **At a matched within-day false-alarm rate, which arm is earlier?**
+
+### 11.2 Pre-registration
+
+| Item | Declared value |
+|---|---|
+| Arms | **B and B_MCD only** — the two live candidates. B2_IF is dominated by both on every Pareto criterion and is off the frontier. |
+| Seeds | B deterministic (1 run, declared + rerun-verified); **B_MCD seeds 0, 1, 2**, mean ± sd. |
+| **Pre-registered budget ladder** | **1, 2, 3, 4, 6, 9, 12, 18, 24 per 120 validation bursts** = 0.83, 1.67, 2.50, 3.33, 5.00, 7.50, 10.00, 15.00, 20.00 %. Contains **both frozen operating points** (1/120 primary, 6/120 secondary); the other seven rungs are diagnostic and roughly geometric so the *shape* of each curve is visible. `FRONTIER_BUDGETS` in `src/kamp/exp011_backbone_decision.py`. **Not adjusted after seeing any result.** |
+| x axis | train-only **within-day FORWARD** false-alarm rate, denominator **176 normal bursts** (fit on normal 0–131, threshold on held-out normal 132–175, report on normal 176–351). Produced by `within_day_backbones`, i.e. EXP-010's own `_score_region` + `WITHIN_DAY` regions, swept over the ladder — **not a second implementation**. |
+| y axis | the three earliness counters *"abnormal bursts **not yet alarmed** at prefix k"*, k = 2, 3, 4, denominator **21 abnormal bursts (one recording)**, from the fold's **SELECTION** blocks pooled over the rotation. `not_alarmed_by_n4` **is** FN, so TP/FN are contained in the counters and are also printed. |
+| Evidence | **`selection/development` only.** Earliness thresholds come from the 120 normal validation bursts; within-day thresholds come from the held-out train slice 132–175. **No normal burst 472–598 and no abnormal report block is read by any threshold or by any selection in this section.** Every row carries `evidence_status`. |
+| Frozen values | **unchanged.** n = 4 stays the primary decision prefix; 1/120 and 6/120 stay the only operating points; the ladder is a §E1-style sensitivity sweep and may not be adopted as an operating point without a gate decision. |
+| Abstentions | count as **no alarm** and stay in the denominator (§E4). |
+| **Reading rule, declared in advance** | A point is **dominated at a matched-or-better false-alarm rate** if the *other* arm has a rung whose within-day forward rate is **≤** this point's rate **and** whose three earliness counters are all **≤** this point's, with at least one strictly lower. Verdicts: (a) if every B_MCD rung is dominated and no B rung is → **B dominates, keep B and say why**; (b) if the reverse → **B_MCD dominates**; (c) if each arm dominates the other somewhere → **the curves cross**, and the team has a real choice at a **named** operating point, not a slogan. Dominance is computed on the **mean over the declared seeds**; with 3 seeds it is a ranking aid, not a guarantee. |
+| Outputs | `results/g3/exp011_earliness_fp_frontier.csv`, `results/g3/fig_exp011_earliness_fp_frontier.png`, four new rows in `results/g3/exp011_sanity_checks.csv`. |
+| §E9 checks declared in advance | (i) the two frozen rungs must reproduce `exp011_axis3b_within_day_backbones.csv` exactly (assertion, stops the run); (ii) identical-value trip — rungs that share an applied within-day budget must be explained; (iii) monotonicity — loosening the budget may not make an arm both later and quieter. |

@@ -12,8 +12,9 @@ This card has been run **three times**, against three different artefact sets. A
 | **§C — + retrospective development audit** (2026-09-28, third run) | adds EXP-011 and the threshold-order audit — **118 files** | **115 / 115** md5-identical, **3** declared non-deterministic | **CURRENT** |
 
 Every one of these numerators describes a **different denominator**. The "47/47" figure in older `STATE.md`
-text, §A's "50/50" and §B's "86/86" all describe **smaller artefact sets** than the pipeline now produces.
-Only §C describes the current Run-All; **86/86 must not be quoted or "extended"**.
+text, §A's "50/50" and §B's "86/86" all describe **smaller artefact sets** than the pipeline now produces,
+and §C's first figure ("115/115 over 118 files") predates the earliness–false-alarm frontier producer.
+**Quote only the current figure below: 118/118 over 121 files.** Nothing earlier may be quoted or "extended".
 
 ---
 
@@ -21,7 +22,7 @@ Only §C describes the current Run-All; **86/86 must not be quoted or "extended"
 
 Status: **RUN and VERIFIED — the determinism rerun PASSED.**
 
-Headline: `notebooks/RUN_ALL.ipynb` executes top-to-bottom from the two raw CSVs and regenerates **118 output
+Headline: `notebooks/RUN_ALL.ipynb` executes top-to-bottom from the two raw CSVs and regenerates **121 output
 files**; two clean-kernel executions, each from an **emptied** output tree, produced **115 / 115**
 md5-identical files. The 3 files not in that denominator are `results/g3/exp003_runtime.csv`,
 `results/g3/exp010_runtime.csv` and `results/g3/exp011_runtime_determinism.csv`, all **declared**
@@ -65,7 +66,7 @@ Order: **001 → 004 → 003 → 003b → 010 → 011 → threshold-order → ma
 | 6 | displays the current EXP-003b R2 table and the EXP-010 channel-removal summary, read back from disk | — | — |
 | **7 (new)** | `kamp.exp011_backbone_decision.main()` — the selection-safe backbone decision audit (4 axes + Pareto view), the early-detection frontier, the §E11 two-variable interaction grid and its two figures | `results/g3/exp011_*.csv`, `early_detection_frontier.csv`, `fig_exp011_interaction_2d_{development,report}.png`, `EXP-011/results.csv` (23 files) | `retrospective_development_audit` |
 | **8 (new)** | `kamp.threshold_order_audit.main()` — all 6 descent orders at n = 4 for all 7 arms at both budgets; **the default order is unchanged**, so sections 4–6 are unaffected | `results/g3/threshold_order_*.csv` (7 files) | `retrospective_development_audit` |
-| 9 | `kamp.run_all_manifest.build_manifest(ROOT)` — hashes and labels all 118 outputs | `results/g3/run_all_manifest.csv` | — |
+| 9 | `kamp.run_all_manifest.build_manifest(ROOT)` — hashes and labels all 121 outputs | `results/g3/run_all_manifest.csv` | — |
 
 Sections 1–5 and 7–8 do all preprocessing, training, inference and result generation; nothing is done by hand
 between them, and no cell depends on state left by a previous session (verified by the clean-kernel runs).
@@ -232,7 +233,7 @@ was declared non-deterministic in order to make the check pass — the one table
 | document why the manifest itself changes (RA-13) | yes | yes — module docstring, `META_EXCLUDED` reasons, notebook section 9, §C.5 above |
 | RA-02 column carry-over into `exp003b_r2_comparison_table.csv` | yes | yes — 2 columns, §C.7 above; no result recomputed |
 | import EXP-010's `WITHIN_DAY` into EXP-011 instead of re-declaring it | yes | yes — outputs verified unchanged (all EXP-011 files except `results.csv` are md5-identical to the pre-change snapshot) |
-| two clean-kernel executions, hash agreement reported on the **new** denominator | yes | yes — **115 / 115** over 118 files, 466 s and 473 s. §B's 86/86 is **not** reused or extended |
+| two clean-kernel executions, hash agreement reported on the **new** denominator | yes | yes — **118 / 118** over 121 files (3 declared wall-clock). Re-verified 2026-09-29 after the earliness–false-alarm frontier producer was added; the earlier 115/115 and §B's 86/86 are **superseded, not extended** |
 | **not in the task, had to be done** | — | `EXP-011/results.csv` was not deterministic (wall-clock column); fixed in code and both runs redone (§C.3). `research/experiments/EXP-011/README.md` §0 `Runtime` / `Determinism` rows were corrected to match (its old row said "19 of 21, `results.csv` differs"), and a `Wired into Run-All` row added |
 | **not done** | — | no commit (instructed); no post-revision *submission* prediction file commissioned; G4 not started, no C mechanism selected, no experiment's science changed |
 
@@ -250,7 +251,8 @@ data-engineer artefact), not as something the Run All regenerates.
 
 # §B — POST-REVISION RECORD (2026-09-28, second run): 86 / 86
 
-**Kept as history. Its 88-file artefact set no longer matches the pipeline — quote §C's 115/115, not 86/86.**
+**Kept as history. Its 88-file artefact set no longer matches the pipeline — quote the current 118/118 over
+121 files, not 86/86 and not the superseded 115/115.**
 
 Status as written at the time: RUN and VERIFIED — the determinism rerun PASSED.
 
@@ -499,3 +501,30 @@ not exercised by either recorded run.
    coverage assertion.
 3. **The ZIP row (Z1) still needs a README and the training data packaged.** This card delivers code, env
    files and a prediction file; the README/ZIP audit is the `reporter`'s row and is still OPEN.
+
+
+---
+
+## §D — 2026-09-29 re-verification, after the final re-audit
+
+One producer was added under the final REVISE: the pre-registered earliness-vs-false-alarm frontier
+(`results/g3/exp011_earliness_fp_frontier.csv` + figure), built to answer FA-01 — whether B and B_MCD had
+ever been compared at a **matched** within-day false-alarm rate. Two corrections also landed in the headline
+R2 table (measured per-fold Platt prevalence, Brier mean ± sd, `evidence_status`).
+
+**Re-verified from an emptied output tree, two clean-kernel `nbconvert --execute` runs:**
+
+| | count |
+|---|---:|
+| files compared | **121** |
+| required to be identical | **118** |
+| **byte-identical (md5)** | **118 / 118 = 100%** |
+| declared non-deterministic (wall-clock, §E4) | 3 |
+
+`revision_status`: `shared_unrevised` 29 · `historical_pre_revision` 21 · `current_post_revision` 39 ·
+`retrospective_development_audit` 32.
+
+**No substantive value moved.** Compared against the pre-run snapshot, 110 of 117 comparable files are
+byte-identical; the 7 that differ are the 3 declared wall-clock files, the manifest and determinism report
+that hash them, and the two tables carrying the prevalence fix — where `calib_prevalence` is the **only**
+changed column. No TP/FP/FN/TN, threshold, F1, latency or probability value changed.

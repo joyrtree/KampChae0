@@ -96,12 +96,12 @@ the entire `src/` tree is the three audit scripts and the commit says "No model 
 | **RA-04** | **CLOSED** | The index-only control cannot produce a true positive at all (both recordings index from 0), so TP 0/21 is structural and proves nothing about position-reading. It remains a valid forbidden-input adversarial control and can never become a candidate |
 | **RA-05** | **CLOSED** | Sensitivity split B is a **pre-registered stability/sensitivity check only**. Not independent confirmation, not a final-model selection argument. Its validation overlaps primary test 472–519 and its test block is a subset of primary test |
 | **RA-06** | **PREPARED, not applied** | The repository must not end with amended headline code, shared-`q` prose in `PIPELINE_v2.md` §6.1, and no owning rule. The amendment text and the pointer change are drafted in `threshold_order_audit.md`; **the ownership change into `rules/EVALUATION.md` §E3 is applied only after the team ratifies the threshold order at the gate** |
-| **RA-07** | **CLOSED with measured numbers** | Calibration prevalence is computed from the **evaluable calibration set per fold**: **7/123 = 5.69%, 7/123 = 5.69%, 6/122 = 4.92%**. The hardcoded `7/127 = 5.5%` was wrong in all three folds |
-| **RA-08** | **CLOSED** | Brier is reported mean ± sd across declared seeds in the decision artifact: development view B 0.0121, B_MCD 0.0145, B2_IF 0.0267 ± 0.0013; report view B 0.0084, B_MCD 0.0119 ± 0.0000, B2_IF 0.0201 ± 0.0003. Ordering is the same in both views |
+| **RA-07** | **CLOSED 2026-09-29 — now in the headline table** | *(FA-13 correctly found that the measurement existed only in EXP-011 while the R2 table still printed the wrong value.)* `exp003b_r2_comparison_table.csv` and `exp003b_calibration_labels.csv` now carry the measured per-fold prevalence **7/123 = 5.69%, 7/123 = 5.69%, 6/122 = 4.92%**, produced by the pipeline. Verified column-wise: `calib_prevalence` is the **only** column that changed; no TP/FP/FN/TN, threshold, F1, latency or probability value moved |
+| **RA-08** | **CLOSED 2026-09-29 — now in the headline table** | Brier mean ± sd across declared seeds, in the decision artifact **and** in the R2 table (`brier_sd_over_seeds`, `brier_per_seed`, `brier_mean_sd_text`). Deterministic arms say so explicitly instead of printing a fake sd of 0. Development view B 0.0121, B_MCD 0.0145, B2_IF 0.0267 ± 0.0013; report view B 0.0084, B_MCD 0.0119 ± 0.0000, B2_IF 0.0201 ± 0.0003. Ordering is the same in both views |
 | **RA-09** | **CLOSED by C-01** | The TS FP increase is descent-order dependent, not an intrinsic consequence of the amendment. Every sentence implying otherwise is corrected above |
 | **RA-10** | **CLOSED** | Every count states whether it is **per fold**, **pooled decisions**, or **distinct normal bursts**. Corrected instances: the earlier "0/40 `R_LOW`" and "3/39" were decisions, not bursts — 0/120 and 3/117 |
-| **RA-11 / RA-12** | **ANNOTATED** | Historical READMEs are not rewritten. Correction annotations are added where a README contradicts its own artifact or says Run-All was unmodified when it now is |
-| **RA-13** | **OPEN — needs a decision** | `kamp.run_all_manifest.build_manifest` **currently fails its coverage assertion**: the 20 `exp011_*` files, `early_detection_frontier.csv`, 2 `fig_exp011_*.png`, `EXP-011/results.csv` and 6 `threshold_order_*.csv` are uncovered. Wiring producers into `GROUPS` puts them into Run-All — handled in the integration step. The manifest changing when it hashes declared wall-clock files is documented |
+| **RA-11 / RA-12** | **CLOSED 2026-09-29** | *(The final re-audit, FA-05, correctly found this row claimed annotations that did not yet exist. They exist now.)* `EXP-003/README.md` "49 checks" corrected to 45; `EXP-003b/README.md` "Run-All was not modified" and the `exp00*` glob superseded; each carries a dated `[CORRECTION]` marker rather than a rewrite |
+| **RA-13** | **CLOSED 2026-09-29** | `kamp.run_all_manifest.build_manifest` **currently fails its coverage assertion**: the 20 `exp011_*` files, `early_detection_frontier.csv`, 2 `fig_exp011_*.png`, `EXP-011/results.csv` and 6 `threshold_order_*.csv` are uncovered. Fixed by **adding producer groups**, not by widening the exclusion list; the coverage assertion now passes with every `exp011_*`, `early_detection_frontier`, `fig_exp011_*` and `threshold_order_*` output covered. Why the manifest's own bytes change when it hashes declared wall-clock files is documented in the module, the exclusion reasons and the notebook |
 | **RA-14** | **CLOSED as disclosure** | A submission-reader-facing note explains the mismatch: a sequential alarm may fire at n = 2 or 3 while §E5 defines the probability at the decision prefix n = 4, so 14/804 rows carry an alarm with no probability (2 of them `alarm = True`, both A005). **The §E5 target is not silently redefined** — filling the probability would be a protocol change and is left for the team |
 | **RA-15** | **PRESERVED** | Disclosure only |
 
@@ -128,3 +128,34 @@ the entire `src/` tree is the three audit scripts and the commit says "No model 
   supervised arm's report number is the one that most overstates development support.
 - **No development evidence about `R_LOW` exists at all.** It lies entirely in the test block, so every
   statement about detector behaviour on that operating change is `retrospective/report` by construction.
+
+
+---
+
+## Part 5 — corrections from the final re-audit (`G3_final_reaudit.md`), applied 2026-09-29
+
+The final re-audit returned **REVISE (narrow, documentation-integrity)**: the science and the
+reproducibility claim held, but this register claimed closure the artifacts did not show, and one headline
+comparison in the gate package was wrong. Both are fixed here rather than argued with.
+
+| ID | Verdict | What it found | What changed |
+|---|---|---|---|
+| **FA-01** | **ACCEPT — my error** | The gate's "B_MCD raises ≈38% fewer within-day false alarms" compared two **budget labels**, not matched false-alarm rates. B's earliness is identical at 1/120 and 6/120 while its within-day rate moves 4.55% → 12.50% | A **pre-registered budget ladder** frontier (`results/g3/exp011_earliness_fp_frontier.csv`) now settles it at matched rates. **At a matched or better within-day forward rate, B is weakly earlier on all counters at 6 of B_MCD's 9 rungs.** B_MCD's only non-dominated points are its two lowest-rate rungs (2.08%, below anything B offers) and 9/120. The 38% sentence is struck from the gate package |
+| **FA-05** | **ACCEPT** | RA-11/RA-12 were recorded "ANNOTATED"; no annotation existed | Annotations written; the register row now says CLOSED with the date |
+| **FA-06** | **ACCEPT** | 8 of 12 wording items uncorrected at their own file:line — worst two are a *current* README (`EXP-003b/README.md:76`) and a **docstring that ships inside the Z1 ZIP** (`src/kamp/exp010_robustness.py`) | Both corrected in place with dated `[CORRECTION]` markers, plus `EXP-004/README.md`'s "no threshold, feature **or choice**" claim, which the holdout audit itself missed |
+| **FA-07** | **ACCEPT** | `research/DECISIONS.md` had **no entry** for the second G3 REVISE, although this register and `STATE.md` both pointed at one | Append-only entry written; no earlier entry edited |
+| **FA-13** | **ACCEPT** | The headline R2 table still printed `7/127 = 5.5%` and a single-seed Brier while this register called RA-07/RA-08 closed | Both now produced by the pipeline into the R2 table; `calib_prevalence` verified as the only changed column |
+| **FA-03 / FA-04** | **ACCEPT** | "tie" lacked the budget/order qualifier; `7.77% ± 2.31` mixed a percentage with an sd in bursts | Gate package corrected: the tie carries its qualifier, and the rate is **7.76% ± 1.31 pp** |
+| **FA-09** | **ACCEPT** | No `evidence_status` on the headline R2 table | Column added; report-block rows are `retrospective/report` |
+| **FA-10** | **ACCEPT** | The gate package forward-cited the re-audit as existing evidence before it existed | Corrected — it now cites it as completed, with its verdict |
+| **FA-02 / FA-12** | **ACCEPT as limitation** | Only the n = 2 count is order-invariant, not the whole distribution; R3's "FP concentration is real" rests on the 6 alarms that *define* the budget | Both stated as written limitations rather than re-measured |
+| **FA-11** | **ACCEPT — ran it** | No earliness-vs-false-alarm frontier existed | Built (see FA-01). This was the last missing measurement |
+
+**One substantive fact the re-audit surfaced that belongs in R2c and the G4 brief:** miss ids **3, 8, 18 are
+missed by all six arms** on development evidence, and **B's miss set is a strict subset of every other
+arm's**. No union of tested arms recovers any of them.
+
+**Where the re-audit and the lead still differ:** it records **R2a as OPEN** (narrow — because the R2 table
+printed a prevalence the project had measured to be wrong) where the gate package said MET. That specific
+defect is now fixed, so the gate package's compliance table is updated to reflect the fix rather than the
+disagreement.

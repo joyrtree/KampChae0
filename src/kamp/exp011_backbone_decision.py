@@ -67,7 +67,12 @@ from kamp.exp003_r2_table import (
     probabilities,
     score_arm,
 )
-from kamp.exp003b_r2_table_revised import RULE_AMENDED, RULE_TEXT, fit_policy_amended
+from kamp.exp003b_r2_table_revised import (
+    RULE_AMENDED,
+    RULE_TEXT,
+    fit_policy_amended,
+    frozen_calib_prevalence,
+)
 from kamp.exp004_failure_readout import (
     FOLDS,
     RELIABILITY_BINS,
@@ -89,6 +94,27 @@ BACKBONES = ("B", "B_MCD", "B2_IF")
 #: rival and the supervised arm (D2). GB is out of scope for this card.
 FRONTIER_ARMS = ("B", "B_MCD", "B2_IF", "A", "TS", "LR")
 BUDGETS = (1, 6)
+
+# --------------------- FA-11: the earliness / false-alarm frontier, PRE-REGISTERED
+#: PRE-REGISTERED validation-budget ladder for the earliness-vs-within-day-false-alarm
+#: frontier (final re-audit FA-11). Declared in `research/experiments/EXP-011/README.md`
+#: §11 BEFORE any frontier number was read, and not adjusted afterwards. It contains
+#: both FROZEN operating points (1/120 primary, 6/120 secondary) plus seven diagnostic
+#: rungs, chosen to be roughly geometric so the SHAPE of each arm's curve is visible.
+#:
+#: IT CHANGES NO FROZEN VALUE. n = 4 stays the primary decision prefix and 1/120 and
+#: 6/120 stay the only operating points; the other rungs are a §E1-style sensitivity
+#: sweep and may not be adopted as an operating point without a gate decision.
+FRONTIER_BUDGETS = (1, 2, 3, 4, 6, 9, 12, 18, 24)
+#: only the two LIVE candidates. B2_IF is dominated by both on every Pareto criterion
+#: (exp011_pareto_verdict.csv) and is therefore not on this frontier.
+FRONTIER_PAIR = ("B", "B_MCD")
+#: the within-day direction the frontier reads (fit early, report late). Both
+#: directions stay in axis 3b; the frontier uses the forward one because that is the
+#: number the gate package quotes.
+WD_FORWARD = "forward_fit_early_report_late"
+#: the stochastic-dominance earliness counters, in prefix order. Lower is earlier.
+EARLINESS_COUNTERS = ("not_alarmed_by_n2", "not_alarmed_by_n3", "not_alarmed_by_n4")
 SEEDS = (0, 1, 2)
 RULE = RULE_AMENDED
 SWEEP_NS = tuple(range(2, 11))
@@ -326,7 +352,8 @@ def _agg(pooled: pd.DataFrame, cols: list[str], keys=("arm", "budget",
 
 
 # ----------------------------------------------------- axis 3b: within-day FP
-def within_day_backbones(vs: dict[int, pd.DataFrame]) -> pd.DataFrame:
+def within_day_backbones(vs: dict[int, pd.DataFrame], arms=BACKBONES,
+                         budgets=BUDGETS, directions=None) -> pd.DataFrame:
     """Train-only within-day false-alarm control for the three backbones.
 
     Logic identical to `kamp.exp010_robustness.within_day_control` (the scoring driver
@@ -334,13 +361,19 @@ def within_day_backbones(vs: dict[int, pd.DataFrame]) -> pd.DataFrame:
     A, TS, B and B2_IF but NOT for B_MCD, so the backbone comparison was missing its
     only independent development-side false-alarm number. Validation (352-471) and
     test (472-598) are never read.
+
+    `arms`, `budgets` and `directions` exist so the SAME control can be swept over the
+    pre-registered budget ladder for the FA-11 frontier without a second implementation
+    (CLAUDE.md §6). Their defaults reproduce axis 3b exactly.
     """
     from kamp.exp010_robustness import _score_region, assert_no_test_read
 
     pns = policy_ns(PRIMARY_N)
+    specs = (WITHIN_DAY if directions is None
+             else {d: WITHIN_DAY[d] for d in directions})
     rows = []
-    for direction, spec in WITHIN_DAY.items():
-        for arm in BACKBONES:
+    for direction, spec in specs.items():
+        for arm in arms:
             for seed in arm_seeds(arm):
                 with warnings.catch_warnings():
                     warnings.simplefilter("ignore")
@@ -353,7 +386,7 @@ def within_day_backbones(vs: dict[int, pd.DataFrame]) -> pd.DataFrame:
                                & (scored.burst <= spec["report"][1])]
                 assert_no_test_read(thr_f, f"exp011_within_day/{direction}/{arm}")
                 assert_no_test_read(rep_f, f"exp011_within_day_report/{direction}/{arm}")
-                for budget in BUDGETS:
+                for budget in budgets:
                     n_thr = len(thr_f)
                     b = int(np.floor(budget / 120 * n_thr))
                     pol = fit_policy_amended(thr_f, b, pns)
@@ -377,6 +410,208 @@ def within_day_backbones(vs: dict[int, pd.DataFrame]) -> pd.DataFrame:
                         "thr_at_decision_n": round(pol["thresholds"][PRIMARY_N], 6),
                         "unit": "burst", "reads_validation_or_test": False})
     return pd.DataFrame(rows)
+
+
+# ------------------------------- FA-11: earliness vs within-day false-alarm frontier
+def earliness_fp_frontier(vs: dict[int, pd.DataFrame], cache: dict) -> pd.DataFrame:
+    """The measurement the backbone decision needs: ONE curve per arm, not two points.
+
+    The final re-audit (FA-01 / FA-11) objected that B and B_MCD had only ever been
+    compared at the two frozen budget LABELS, and that B's earliness is identical at
+    1/120 and 6/120 while its within-day false-alarm rate nearly triples — so a
+    same-label comparison cannot settle the trade-off. This function sweeps the
+    PRE-REGISTERED ladder `FRONTIER_BUDGETS` and reports, per arm and per rung:
+
+      x  the train-only within-day FORWARD false-alarm rate, denominator **176 normal
+         bursts** (fit 0-131, threshold on held-out 132-175, report on 176-351) —
+         computed by `within_day_backbones`, i.e. by EXP-010's own control logic;
+      y  the earliness counters "abnormal bursts not yet alarmed at prefix k", k = 2,
+         3, 4, denominator **21 abnormal bursts** (one recording), from the fold's
+         SELECTION blocks, plus TP/FN (the k = 4 counter IS FN).
+
+    Evidence: `selection/development` only. Thresholds come from the 120 normal
+    VALIDATION bursts (earliness axis) and from the held-out train slice 132-175
+    (within-day axis). Normal bursts 472-598 are never read by either axis.
+
+    Nothing frozen moves: `PRIMARY_N` stays 4, and 1/120 and 6/120 stay the operating
+    points. The extra rungs exist only to expose the SHAPE of each curve.
+    """
+    wd = within_day_backbones(vs, arms=FRONTIER_PAIR, budgets=FRONTIER_BUDGETS,
+                              directions=(WD_FORWARD,))
+    rows = []
+    for arm in FRONTIER_PAIR:
+        seeds = arm_seeds(arm)
+        for rank, budget in enumerate(FRONTIER_BUDGETS, start=1):
+            bstr = f"{budget}/120 = {budget / N_VAL * 100:.2f}%"
+            g = pd.DataFrame([evaluate(arm, PRIMARY_N, budget, s, EV_DEV, vs, cache)
+                              ["pooled"] for s in seeds])
+            w = wd[(wd.arm == arm) & (wd.nominal_budget == bstr)].sort_values("seed")
+            rate = w.report_alarm_rate_pct.to_numpy(float)
+            alarms = w.report_alarms.to_numpy(float)
+            row = {
+                "detector": arm,
+                "detector_formula": ARM_FORMULA[arm],
+                "stochastic": bool(ARMS[arm]["stochastic"]),
+                "seeds": str(list(seeds)), "n_seeds": len(seeds),
+                "decision_prefix_n": PRIMARY_N,
+                "decision_prefix_seconds": round((PRIMARY_N - 1) * DT_S, 2),
+                "threshold_rule": RULE,
+                "ladder_budget": bstr, "ladder_rank": rank,
+                "ladder_is_pre_registered": True,
+                "frozen_operating_point": (
+                    "PRIMARY (frozen §E1)" if budget == 1 else
+                    "SECONDARY (frozen §E1)" if budget == 6 else
+                    "diagnostic rung — NOT an operating point"),
+                "evidence_status": EV_DEV,
+                "evidence_text": EVIDENCE[EV_DEV]["text"],
+                # ---- x axis: the independent development false-alarm number
+                "within_day_direction": WD_FORWARD,
+                "within_day_split_scheme": w.split_scheme.iloc[0],
+                "within_day_budget_applied": " | ".join(
+                    sorted(set(w.budget_applied.tolist()))),
+                "within_day_exposure_bursts": int(w.report_bursts.iloc[0]),
+                "within_day_thr_at_decision_n": str(
+                    [round(float(x), 6) for x in w.thr_at_decision_n.tolist()]),
+                "within_day_forward_alarms_of_176": _ms_int(alarms.tolist()),
+                "within_day_forward_fp_rate_pct": _ms(rate.tolist()),
+                "within_day_forward_fp_rate_pct_mean": round(float(rate.mean()), 4),
+                "within_day_forward_fp_rate_pct_sd": (
+                    round(float(rate.std(ddof=1)), 4) if len(rate) > 1 else ""),
+                "within_day_fp_rate_per_seed": str([round(float(x), 2) for x in rate]),
+                # ---- y axis: earliness, full counters
+                "first_alarm_at_n2": _ms_int(g.first_alarm_at_n2.tolist()),
+                "first_alarm_at_n3": _ms_int(g.first_alarm_at_n3.tolist()),
+                "first_alarm_at_n4": _ms_int(g.first_alarm_at_n4.tolist()),
+                "TP_of_21": _ms_int(g.TP.tolist()),
+                "FN_of_21": _ms_int(g.FN.tolist()),
+                "recall_pct": round(float(g.recall.mean()) * 100, 2),
+                "abnormal_exposure_bursts": N_ABN,
+                # ---- validation side, for completeness (budget-constrained)
+                "distinct_validation_bursts_alarmed_of_120": _ms_int(
+                    g.distinct_normal_bursts_alarmed.tolist()),
+                "abstained_abnormal_decisions": int(
+                    g.abstained_abnormal_decisions.iloc[0]),
+                "abstention_rule": "an abstaining burst counts as NO ALARM and stays "
+                                   "in the denominator (§E4)",
+                "unit": "burst",
+            }
+            for c in EARLINESS_COUNTERS:
+                row[c] = _ms_int(g[c].tolist())
+                row[f"{c}_mean"] = round(float(g[c].mean()), 4)
+            rows.append(row)
+    fr = pd.DataFrame(rows)
+
+    # ---- the matched-rate reading, computed rather than asserted --------------
+    # For each point, look at the OTHER arm's rungs whose within-day forward rate is
+    # <= this point's rate (i.e. AT LEAST AS FEW false alarms) and ask whether any of
+    # them is weakly earlier on all three counters and strictly earlier on one. If so,
+    # this point is dominated AT A MATCHED-OR-BETTER FALSE-ALARM RATE.
+    cmean = [f"{c}_mean" for c in EARLINESS_COUNTERS]
+    dom, by, reading = [], [], []
+    for r in fr.itertuples():
+        other = fr[fr.detector != r.detector]
+        cand = other[other.within_day_forward_fp_rate_pct_mean
+                     <= r.within_day_forward_fp_rate_pct_mean + 1e-9]
+        mine = np.array([getattr(r, c) for c in cmean], dtype=float)
+        hits = []
+        for o in cand.itertuples():
+            theirs = np.array([getattr(o, c) for c in cmean], dtype=float)
+            if (theirs <= mine + 1e-9).all() and (theirs < mine - 1e-9).any():
+                hits.append((o.detector, o.ladder_budget,
+                             o.within_day_forward_fp_rate_pct_mean, theirs))
+        if hits:
+            h = min(hits, key=lambda x: (tuple(x[3]), x[2]))
+            dom.append(True)
+            by.append(f"{h[0]} @ {h[1]}")
+            reading.append(
+                f"DOMINATED at a matched-or-better false-alarm rate: {h[0]} at "
+                f"{h[1]} raises {h[2]:.2f}% within-day forward false alarms "
+                f"(<= this row's {r.within_day_forward_fp_rate_pct_mean:.2f}%) and is "
+                f"earlier on the counters "
+                f"{[int(x) if float(x).is_integer() else x for x in h[3]]} vs "
+                f"{[int(x) if float(x).is_integer() else x for x in mine]}")
+        else:
+            dom.append(False)
+            by.append("")
+            reading.append(
+                "not dominated: no rung of the other arm attains a within-day forward "
+                "rate <= this row's while being weakly earlier on all three counters")
+    fr["dominated_at_matched_or_better_fp_rate"] = dom
+    fr["dominating_point"] = by
+    fr["matched_rate_reading"] = reading
+    fr["counter_note"] = (
+        "earliness counters are 'abnormal bursts NOT yet alarmed at prefix k' out of "
+        "21 (one recording); lower = earlier. not_alarmed_by_n4 IS FN, so detection is "
+        "contained in the counters. Dominance is computed on the mean over the declared "
+        "seeds; with 3 seeds it is a ranking aid, not a guarantee.")
+    fr["frozen_values_note"] = (
+        "diagnostic sweep only. n = 4 remains the primary prefix; 1/120 and 6/120 "
+        "remain the only operating points; no threshold, scaler or calibrator in this "
+        "table reads normal bursts 472-598 or any abnormal report block.")
+    fr["within_day_caveat"] = (
+        "the within-day rate is fitted on 132 normal bursts (a third of the train "
+        "block), so it is NOT a field false-alarm rate; a 176-burst half-recording is "
+        "one acquisition, not independent trials (§E8). Label it within-day "
+        "NON-STATIONARITY, not a time trend.")
+    return fr
+
+
+def _rate_plateaus(fr: pd.DataFrame) -> str:
+    """§E9 identical-value trip: same within-day rate, different applied budget.
+
+    Two rungs that floor to the same integer within-day budget share a threshold and
+    must agree; that is construction. Two rungs with DIFFERENT applied budgets that
+    still report the same rate are a plateau in the report half's score distribution,
+    and the differing thresholds are printed so a reader can check it is not a stuck
+    search.
+    """
+    out = []
+    for (arm, rate), g in fr.groupby(["detector",
+                                      "within_day_forward_fp_rate_pct_mean"]):
+        if g.within_day_budget_applied.nunique() > 1:
+            out.append(f"{arm} {rate:.2f}% at {sorted(g.ladder_budget)} "
+                       f"(applied {sorted(set(g.within_day_budget_applied))}, "
+                       f"thresholds at n = {PRIMARY_N} "
+                       f"{sorted(set(g.within_day_thr_at_decision_n))})")
+    return "; ".join(out)
+
+
+def frontier_figure(fr: pd.DataFrame, path) -> None:
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+
+    fig, axes = plt.subplots(1, 3, figsize=(15, 4.6), sharey=False)
+    colors = {"B": "tab:blue", "B_MCD": "tab:orange"}
+    for j, c in enumerate(EARLINESS_COUNTERS):
+        ax = axes[j]
+        for arm in FRONTIER_PAIR:
+            g = fr[fr.detector == arm].sort_values(
+                "within_day_forward_fp_rate_pct_mean")
+            ax.plot(g.within_day_forward_fp_rate_pct_mean, g[f"{c}_mean"],
+                    marker="o", color=colors[arm], label=arm)
+            fz = g[g.frozen_operating_point.str.contains("frozen")]
+            ax.scatter(fz.within_day_forward_fp_rate_pct_mean, fz[f"{c}_mean"],
+                       s=150, facecolors="none", edgecolors=colors[arm], linewidths=2)
+            for r in fz.itertuples():
+                ax.annotate(r.ladder_budget.split(" ")[0],
+                            (r.within_day_forward_fp_rate_pct_mean,
+                             getattr(r, f"{c}_mean")),
+                            textcoords="offset points", xytext=(6, 6), fontsize=8,
+                            color=colors[arm])
+        ax.set_xlabel("within-day FORWARD false-alarm rate (% of 176 normal bursts)")
+        ax.set_ylabel(f"{c} (of 21 abnormal bursts) — lower = earlier")
+        ax.set_title(f"({'abc'[j]}) {c}", fontsize=10)
+        ax.grid(alpha=0.3)
+        ax.legend(fontsize=8)
+    fig.suptitle(
+        "EXP-011 FA-11 — earliness vs within-day false alarms, pre-registered budget "
+        f"ladder {[f'{b}/120' for b in FRONTIER_BUDGETS]}\n"
+        "development evidence only · n = 4 · circled points are the two FROZEN "
+        "operating points · B_MCD mean over seeds (0,1,2)", fontsize=10)
+    fig.tight_layout(rect=(0, 0, 1, 0.88))
+    fig.savefig(path, dpi=150)
+    plt.close(fig)
 
 
 # --------------------------------------------------- axis 4: probability layer
@@ -408,6 +643,11 @@ def dev_probability(arm: str, decision_n: int, seed: int,
     its own column and is never substituted for the frozen path.
     """
     ecol, scol = f"eval_n{decision_n}", f"score_n{decision_n}"
+    #: the FROZEN §E5 calibration set's prevalence, MEASURED per fold (RA-07 / FA-13).
+    #: Imported from kamp.exp003b_r2_table_revised so that the headline R2 table and
+    #: this audit quote ONE measurement of the same fact (CLAUDE.md §6); it is
+    #: arm- and seed-independent because evaluability is a property of the burst.
+    frozen_prev = frozen_calib_prevalence(vs, decision_n)
     rows = []
     for fold, role in FOLDS.items():
         scored = get_scored(cache, arm, decision_n, fold, seed, vs)
@@ -444,11 +684,6 @@ def dev_probability(arm: str, decision_n: int, seed: int,
         occupied = int(len(np.unique(idx)))
         thin = int(sum(1 for b in range(len(RELIABILITY_BINS) - 1)
                        if 0 < int((idx == b).sum()) < 5))
-        # the FROZEN §E5 calibration set, prevalence MEASURED per fold (RA-07)
-        f_nrm = scored[(scored.recording == "normal") & (scored.split == "val")
-                       & scored[ecol]]
-        f_abn = scored[(scored.recording == "abnormal")
-                       & (scored.rotation_block == role["calib"]) & scored[ecol]]
         rows.append({
             "arm": arm, "decision_n": decision_n, "seed": seed, "fold": fold,
             "evidence_status": EV_DEV,
@@ -464,11 +699,7 @@ def dev_probability(arm: str, decision_n: int, seed: int,
             "brier_dev_heldout": round(brier, 6),
             "dev_occupied_bins": f"{occupied}/{len(RELIABILITY_BINS) - 1}",
             "dev_bins_with_1_to_4_bursts": thin,
-            "frozen_E5_calib_prevalence_measured":
-                f"{len(f_abn)}/{len(f_abn) + len(f_nrm)} = "
-                f"{len(f_abn) / (len(f_abn) + len(f_nrm)) * 100:.2f}% "
-                f"(evaluable at n = {decision_n}; the nominal 7/127 = 5.5% is NOT the "
-                "measured set — RA-07)",
+            "frozen_E5_calib_prevalence_measured": frozen_prev[fold],
             "unit": "probability",
         })
     return rows
@@ -1074,6 +1305,20 @@ def main() -> None:
     print(ver[["budget", "pair", "verdict", "criteria_where_first_is_better",
                "criteria_where_second_is_better"]].to_string(index=False))
 
+    # ----------------- FA-11: earliness vs within-day false-alarm frontier
+    print("\n[FA-11] earliness / within-day false-alarm frontier, PRE-REGISTERED "
+          f"ladder {[f'{b}/120' for b in FRONTIER_BUDGETS]} ...")
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore")
+        front = earliness_fp_frontier(vs, cache)
+    front.to_csv(OUT / "exp011_earliness_fp_frontier.csv", index=False)
+    frontier_figure(front, OUT / "fig_exp011_earliness_fp_frontier.png")
+    print(front[["detector", "ladder_budget", "frozen_operating_point",
+                 "within_day_forward_alarms_of_176", "within_day_forward_fp_rate_pct",
+                 "not_alarmed_by_n2", "not_alarmed_by_n3", "not_alarmed_by_n4",
+                 "TP_of_21", "dominated_at_matched_or_better_fp_rate",
+                 "dominating_point"]].to_string(index=False))
+
     # ------------------------------------------------ D2: frontier + sweep
     print("\n[D2] early-detection frontier ...")
     fr = []
@@ -1298,6 +1543,69 @@ def main() -> None:
                   f"{len(wday) - ntot} new rows (B_MCD)",
         "unit": "table row"})
     assert nsame == ntot, "within-day control diverged from EXP-010"
+    # (f2) the FA-11 frontier's two frozen rungs must reproduce axis 3b exactly — the
+    #      ladder is the same control, swept, not a second implementation
+    nsame = ntot = 0
+    for _, r in front.iterrows():
+        if "frozen" not in r.frozen_operating_point:
+            continue
+        m = wday[(wday.arm == r.detector) & (wday.direction == WD_FORWARD)
+                 & (wday.nominal_budget == r.ladder_budget)]
+        ntot += 1
+        nsame += int(_ms_int(m.sort_values("seed").report_alarms.tolist())
+                     == r.within_day_forward_alarms_of_176)
+    checks.append({
+        "check": "FA-11 frontier: at the two FROZEN rungs (1/120, 6/120) the ladder "
+                 "reproduces exp011_axis3b_within_day_backbones.csv exactly",
+        "result": f"{nsame}/{ntot} arm x frozen-rung rows identical on "
+                  "within-day forward alarms out of 176 bursts",
+        "unit": "table row"})
+    assert nsame == ntot, "the frontier ladder diverged from axis 3b at a frozen rung"
+    # (f3) §E9 identical-value trip on the frontier's x axis
+    ties = (front.groupby(["detector", "within_day_budget_applied"])
+            .ladder_budget.apply(lambda s: sorted(set(s))))
+    checks.append({
+        "check": "§E9 identical-value trip on the FA-11 frontier: several ladder rungs "
+                 "return the SAME within-day rate. Bug or construction?",
+        "result": "construction, not a bug: the within-day threshold slice holds "
+                  f"{int(wday[wday.direction == WD_FORWARD].thr_slice_bursts.iloc[0])} "
+                  "bursts, and the applied budget is floor(budget/120 x that), an "
+                  "INTEGER, so rungs that floor to the same integer share a threshold. "
+                  "Rungs sharing an applied budget: "
+                  + "; ".join(f"{d} {b} <- {v}" for (d, b), v in ties.items())
+                  + ". Rungs with the SAME rate but DIFFERENT applied budgets (so the "
+                    "thresholds really differ and the equality is a plateau in the "
+                    "report half, not a stuck search): "
+                  + ("none" if not _rate_plateaus(front) else _rate_plateaus(front)),
+        "unit": "ladder rung"})
+    # (f4) monotonicity of both frontier axes in the budget
+    bad = []
+    for arm in FRONTIER_PAIR:
+        g = front[front.detector == arm].sort_values("ladder_rank")
+        if (g.within_day_forward_fp_rate_pct_mean.diff().dropna() < -1e-9).any():
+            bad.append(f"{arm}: within-day rate decreases as the budget loosens")
+        for c in EARLINESS_COUNTERS:
+            if (g[f"{c}_mean"].diff().dropna() > 1e-9).any():
+                bad.append(f"{arm}: {c} increases as the budget loosens")
+    checks.append({
+        "check": "FA-11 frontier monotonicity: loosening the budget may not make an arm "
+                 "both later AND quieter (that would indicate a threshold-search bug)",
+        "result": "monotone on every rung and both axes" if not bad
+                  else "VIOLATIONS: " + "; ".join(bad),
+        "unit": "ladder rung"})
+    # (f5) the frontier's answer, as a measured statement
+    for arm in FRONTIER_PAIR:
+        g = front[front.detector == arm]
+        checks.append({
+            "check": f"FA-11 frontier: is {arm} dominated at a matched-or-better "
+                     "within-day false-alarm rate by the other arm at any rung?",
+            "result": f"{int(g.dominated_at_matched_or_better_fp_rate.sum())}/{len(g)} "
+                      "rungs dominated"
+                      + ("" if not g.dominated_at_matched_or_better_fp_rate.any()
+                         else "; dominating points " + str(sorted(
+                             set(g.loc[g.dominated_at_matched_or_better_fp_rate,
+                                       "dominating_point"])))),
+            "unit": "ladder rung"})
     # (g) the dt convention
     man = pd.read_csv(ROOT / "data" / "processed" / "split_manifest_v1.csv")
     bad = int((np.abs(man.duration_s - (man.n_samples - 1) * DT_S) > 1e-9).sum())
@@ -1397,7 +1705,7 @@ def main() -> None:
             "a4": a4, "wday": wday, "prob": prob, "rep": rep, "par": par, "ver": ver,
             "frontier": frdf, "sweep": sw, "grid": grid, "edges": edges,
             "sgrid": sgrid, "conc": conc, "checks": chk, "runtime": rt,
-            "results": resdf}
+            "results": resdf, "earliness_fp_frontier": front}
 
 
 if __name__ == "__main__":

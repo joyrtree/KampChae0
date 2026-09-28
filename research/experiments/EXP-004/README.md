@@ -46,7 +46,11 @@ is taken. The full admissible-q ladder is printed so the chosen row is auditable
 **1/116 = 0.86%**, because validation bursts 370, 382, 394, 416 are 1 sample long (verified in EXP-001).
 Bursts evaluable at no check abstain → no alarm, and stay in the denominator (§E4).
 
-**Test-read discipline.** No threshold, feature or choice uses any statistic of normal bursts 472–598. The
+**Test-read discipline.** No threshold or feature uses any statistic of normal bursts 472–598.
+[CORRECTION 2026-09-29, `research/reviews/G3_corrections_register.md`] The original sentence also claimed no **choice** did. That is not
+supportable: this experiment's own position at the front of the queue was chosen after a G2 prototype read
+of that block (`research/reviews/G2_holdout_consumption_audit.md`, events 1–2). Code-level test-blindness
+holds; researcher-level design-feedback consumption does not. The
 test block is scored once to produce the tables below; the R_LOW breakdown is a one-shot readout under §7's
 restatement of the budget.
 

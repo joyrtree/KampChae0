@@ -185,8 +185,15 @@ def sensitivity_split_protocol():
 
     `split_sensitivity_B` (train 0-399 / val 400-519 / test 520-598) was pre-registered
     in `data/processed/split_manifest_v1.csv` at G1 (§E2) and has never been read by any
-    module. Patching the two protocol constants is what lets the identical arm, policy
+    MODULE. Patching the two protocol constants is what lets the identical arm, policy
     and evaluation code run under it. This is a SENSITIVITY split, never the headline.
+
+    CORRECTION 2026-09-29 (research/reviews/G3_corrections_register.md): "never read by
+    any module" is true of modules only. Researchers read the overlapping test block at
+    G2 (research/reviews/G2_holdout_consumption_audit.md). This split's validation
+    (400-519) contains primary-test bursts 472-519 and its test block is a subset of
+    primary test, so it is a PRE-REGISTERED SENSITIVITY CHECK ONLY -- never independent
+    confirmation and never a final-model selection argument (RA-05).
     """
     old_train, old_test = e3.TRAIN, e3b.N_TEST
     e3.TRAIN, e3b.N_TEST = (0, 399), 79

@@ -232,6 +232,66 @@ view · NOT YET DUE R4, R5.
 - Compliance rows still OPEN: unchanged by this entry — see the 2026-09-28 G3 entry above; R3 is still
   BLOCK pending the §E11 interaction view.
 
+## 2026-09-28 — G3 (second) — **REVISE**, holdout governance + early-detection mandate
+
+- **Decision (team's words):** `REVISE`. Written instruction: audit historical holdout consumption before any
+  G4 work; decide the backbone on allowed development evidence prioritising **early detection, fewer misses
+  and fewer normal-condition false alarms** rather than F1; close R3; audit the threshold order and return
+  the procedural choice to the team; do not start G4, Pass #2 or C.
+- **Artifact decided on:** the G3 package at `fcbc667`/`82f5614`, with `research/reviews/G3_reaudit.md`.
+- **Gate package for the re-gate:** `research/gates/G3_2026-09-28.md`.
+
+### Holdout-consumption finding (`research/reviews/G2_holdout_consumption_audit.md`)
+All four suspected events **CONFIRMED**, plus a fifth. The G2 diagnostic prototype read the whole frozen
+normal test block 472–598 and all three abnormal rotation blocks; those reads changed experiment ordering,
+the C-slot status and the arm roster. `fit_policy_amended` was itself chosen after test reads — the
+computation is validation-only, the **decision** was not, so "test-blind selection" overstates.
+**No block in this dataset is `untouched`.** No code-level test fitting was found; this is researcher-level
+design-feedback consumption, and the two are kept separate everywhere. No prototype code survives, so the
+G2 pivot rests on an unreproducible measurement.
+**G1 is not reopened** — every §E1–§E5 value traces to a descriptive statistic.
+
+### Backbone, on development evidence (EXP-011 + the frontier)
+B and B_MCD tie on detection (both 18/21, identical miss set `[3, 8, 18]`); B2_IF is dominated and is out.
+The earlier "B_MCD raises ≈38% fewer within-day false alarms" comparison was **between two different budget
+labels, not at a matched false-alarm rate** (final re-audit FA-01). The pre-registered frontier settles it:
+**at a matched or better within-day forward false-alarm rate, B is weakly earlier on all counters at 6 of
+B_MCD's 9 rungs.** B_MCD's only non-dominated points are its two lowest-rate rungs (2.08%, below anything B
+offers) and 9/120. **Misses ids 3, 8, 18 are missed by all six arms** and B's miss set is a strict subset of
+every other arm's.
+
+### What was corrected under this decision
+Three claims were **order-dependent, not consequences of the amendment** (`threshold_order_audit.md`):
+TS 3→6 FP, "B_MCD ties B at 0.9231" (18/21 only under k = 4-first; otherwise 17/21, F1 0.8947), GB 8→13.
+Model B is invariant across all six descent orders. RA-07 closed with measured per-fold Platt prevalence
+**7/123, 7/123, 6/122** (the hardcoded 7/127 was wrong in all three folds) and RA-08 with Brier mean ± sd —
+both now produced by the pipeline into the headline R2 table. AI2 wording narrowed to *"among the tested
+arms"*. C slot reset to genuinely EMPTY with A1 retired to ordinary-candidate status. All corrections are
+append-only in `research/reviews/G3_corrections_register.md`; no audit record and no earlier decision entry
+was edited.
+
+### R3 closed
+§E11 two-variable interaction view for B and B_MCD, grid predeclared from normal train 0–351. FP concentrate
+in one cell (HIGH current × HIGH vibration, 6/38 = 15.79% vs 0/78 outside, exploratory per §E7). FN
+concentration is **not demonstrable** — three misses in three different cells, no abnormal cell reaching 10
+bursts.
+
+### Reproducibility
+`notebooks/RUN_ALL.ipynb` regenerates the package from `data/raw/`. Two clean-kernel runs from an emptied
+output tree: **121 files compared, 118 required identical, 118/118 match**, 3 declared wall-clock. The
+earlier 86/86 and 115/115 claims are superseded, not extended.
+
+### Still open at the re-gate
+1. **Threshold-order ratification** — `RATIFY N→2` or `AUTHORIZE AN EARLY-PRIORITY TIE-BREAK`. A choice of
+   principle; B is order-invariant, so continuity is cheap.
+2. **RA-06** — the owning §E3 rule text is drafted but applied only after that ratification.
+3. `test_predictions.csv` still comes from the pre-revision path; commission it before G6.
+4. **A005** — 14/804 rows carry an alarm with no probability; §E5 is not silently redefined.
+5. Carried from G2: §E1 recall-convention wording; §K9 (default: no).
+6. `research/reviews/GOVERNANCE_NOTE_for_retro.md` — three lessons drafted, not applied; needs `/retro`.
+
+**Compliance:** MET R2b, R3, R6 · OPEN R1, R2a (narrow), R2c, T1, Z1 · NOT YET DUE R4, R5.
+
 ## Entry template
 
 ### YYYY-MM-DD — G# <title>

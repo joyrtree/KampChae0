@@ -3,7 +3,7 @@
 Updated: 2026-09-28 — **G3 FINAL REVISE performed; awaiting the re-gate decision.** A holdout-consumption
 audit confirmed the nominal test block and all abnormal rotation blocks were read at G2 and changed design:
 **no block in this dataset is `untouched`.** Backbone re-decided on development evidence (EXP-011).
-Run-All: **118 outputs, 115/115 deterministic identical**, 3 declared wall-clock. G4 not started.
+Run-All: **121 files, 118/118 deterministic identical**, 3 declared wall-clock. G4 not started.
 
 ## Calendar (7 days from setup to deadline — plan for one improvement loop, not several)
 
@@ -52,15 +52,22 @@ rotation blocks**, and those reads changed experiment ordering, the C-slot statu
   file:line. Corrections are append-only in `research/reviews/G3_corrections_register.md`.
 
 ### Backbone decision on development evidence (EXP-011)
-B and B_MCD **tie on detection** — both 18/21, identical miss set `[3, 8, 18]`. B2_IF is **dominated** by
-both and is out. The two split on exactly two axes:
+B and B_MCD **tie on detection** — both 18/21, identical miss set `[3, 8, 18]` — **but the tie is
+order-dependent**: B_MCD reaches 18/21 only under a descent order visiting k = 4 first, else 17/21.
+**Ids 3, 8, 18 are missed by all six arms, and B's miss set is a strict subset of every other arm's.**
+B2_IF is **dominated** by both and is out. The two split on:
 - **B better — earliness.** Median hides it (both n = 2). Distribution, 21 bursts:
   B `n2 12 | n3 4 | n4 2 | none 3` vs B_MCD `n2 12 | n3 1 | n4 5 | none 3` — **B moves 3 bursts 0.1 s
   earlier at identical TP**. Also Brier 0.0121 vs 0.0145 (development view) and closed-form determinism.
-- **B_MCD better — normal false alarms under non-stationarity**, the only independent development FP
-  number: within-day forward control, exposure 176 bursts, **B_MCD 7.77% ± 2.31 vs B 12.50%** at the
-  6/120-equivalent point (**≈38% fewer**), and 2.08% vs 4.55% at 1/120. **B_MCD is the only backbone without
-  the forward/backward asymmetry** (1.05× vs B's 4.40×).
+- **False alarms — settled at a MATCHED rate, not at matching budget labels.** The earlier "≈38% fewer"
+  reading compared two budget *labels* and was wrong (final re-audit FA-01). B's earliness is identical at
+  1/120 and 6/120 while its within-day rate moves 4.55% → 12.50%. The pre-registered ladder
+  (`results/g3/exp011_earliness_fp_frontier.csv`) gives: **at a matched or better within-day forward rate,
+  B is weakly earlier on every counter at 6 of B_MCD's 9 rungs** (B@2/120 4.55%/n3=5 dominates
+  B_MCD@6/120 7.76%/n3=8). **B_MCD's only non-dominated points** are its two lowest rungs at **2.08%** —
+  below anything B offers — and 9/120. It is also the only backbone without the forward/backward asymmetry
+  (1.05× vs B's 4.40×). So: B is earlier at matched rates almost everywhere; B_MCD is the choice only if
+  the team wants the lowest attainable rate and will pay 0.1 s on 3 of 21 bursts.
 - **Earliness ≠ waiting longer.** Within the frozen 0.3 s policy, detections are 18/21 at every decision
   prefix from 4 to 10; every extra detection at n ≥ 5 is the *same three bursts* found later. **B's
   F1 = 1.0 at n = 7/8 is later detection, not better early detection.**
@@ -107,7 +114,9 @@ on those bursts and must be reported separately; and **no development evidence a
 5. Carried from G2, unanswered: §E1 recall-convention wording; §K9 (default: no).
 6. `research/reviews/GOVERNANCE_NOTE_for_retro.md` — three lessons drafted, **not applied**; needs `/retro`.
 
-**Compliance:** PASS R2a, R2b, **R3**, R6 · REVISE R1, R2c, T1, Z1 · NOT YET DUE R4, R5.
+**Compliance:** MET R2a, R2b, **R3**, R6 · OPEN R1, R2c, T1, Z1 · NOT YET DUE R4, R5.
+Final re-audit verdict **REVISE (narrow, documentation-integrity)**; every FA item accepted and applied —
+`research/reviews/G3_corrections_register.md` Part 5.
 Housekeeping separate: `research/reviews/HOUSEKEEPING.md`.
 
 ### Known traps — do not rediscover

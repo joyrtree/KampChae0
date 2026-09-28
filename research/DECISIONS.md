@@ -99,6 +99,96 @@ Only the team decides. Claude records decisions verbatim after `/gate`. Never ed
 - **Compliance rows still OPEN:** R1 (evidence exists, chapter unwritten), R2a, R2b, R2c, R3, R4, R5, R6,
   T1, Z1 — all OPEN. No row moves to MET at G2.
 
+## 2026-09-28 — G3 (first submission) — **REVISE**, and the revision performed under it
+
+- **Decision (team's words):** `REVISE`. Written instruction archived as the gate input: preserve and
+  strengthen the G2 record; turn the accepted critic findings into formal reproducible artifacts rather than
+  prose corrections; do not start G4, do not perform Pass #2, do not propose or implement the final C
+  intervention; stop again at the G3 gate.
+- **Artifact decided on:** the G3 package at commit `3aaeb3b` — EXP-001, EXP-004, EXP-003, EXP-005 — with
+  `research/reviews/G3_audit.md` (critic, verdict REVISE) and `research/reviews/G3_critique_response.md`
+  (lead).
+- **Critique IDs:** GR-01 … GR-07, all ACCEPT. This entry does not rewrite that response; it records what was
+  built under the REVISE, in `research/reviews/G3_revision_response.md`.
+
+### Amendment authorized by this decision — threshold construction
+
+The G2 implementation (`PIPELINE_v2.md` §6.1) used one shared quantile level `q` across checked prefixes.
+GR-02 verified this places every per-`n` threshold exactly on the **validation maximum** for all 7 arms, so
+the frozen 1/120 operating point was degenerate (0/120 validation alarms spent) and `precision = 1.0000` was
+a threshold artifact. That construction was **already non-compliant with `rules/EVALUATION.md` §E3's own
+wording** ("the most sensitive threshold whose full-policy alarm fraction stays within the budget").
+
+**Amended rule (`fit_policy_amended`), authorized here as a G3 revision:** after the shared-`q` search,
+descend the empirical validation score grid one distinct value at a time while the full-policy validation
+alarm count still meets the budget; take the most sensitive admissible configuration. Upper tail; strict `>`
+so ties do not alarm. It preserves the G1-frozen split, prefix set, alarm budget, causal-input rules and
+test-blind selection; uses validation normal bursts only; is applied identically to every arm; and every
+affected comparison was re-run under it. **No value in §E1–§E5 was changed.** Historical EXP-003 is preserved
+and EXP-003b reproduces its numbers 104/104 on TP/FP/FN/TN under the old rule before reporting the new ones.
+
+Effect: degenerate arm-seed rows at 1/120 go from **11/13 to 0/13**.
+
+### What changed in the reading
+
+- **B's F1 lead at the primary operating point was an artifact of the degenerate threshold.** Under the
+  amended rule B_MCD rises 17/21 → 18/21 and ties B at F1 0.9231. Three arms have zero test false alarms at
+  both operating points (B, B_MCD, B2_IF), which also corrects GR-03.
+- **R2c selection rationale is therefore rewritten:** B is chosen among three zero-false-alarm arms on Brier
+  (0.0084 vs 0.0119 vs 0.0200), determinism and the absence of rank-deficiency warnings — **not** on F1, and
+  **not** on "detects the fault earlier".
+- **Model B's channel dependence, reproduced formally (EXP-010, amended rule, n = 4):** all three channels
+  18/21 F1 0.9231; −AI0 18/21; −AI1 18/21; **−AI2_Current 16/21, 3 FP, F1 0.8000**. Required framing, which
+  must not be softened: *B obtains additional separation from the current channel, but with one normal
+  acquisition and one abnormal acquisition on different dates, this dataset cannot determine whether that
+  separation is true fault information or an acquisition/date difference.* A rival explanation and a
+  limitation — not proof of leakage, not proof of a fault mechanism. The dependence is **specific to B**:
+  B2_IF loses nothing without AI2, LR's largest loss is AI1.
+- **§E5 was protected.** The lead's earlier GR-07 response ("every arm through the same Platt path") would
+  have silently changed a frozen protocol. Corrected: supervised arms keep `predict_proba`, normal-only arms
+  keep Platt, and only the evaluation code path was unified, with a `probability_source` column per arm.
+
+### Two reproductions that disagree with the audit — for the team to rule on
+
+1. **The AI2 effect is −2/21 under the amended rule, not −4/21.** The audit's figures reproduce exactly
+   under the historical shared-`q` rule. Under the amended rule B-without-AI2 catches 16/21 and its missed
+   set is a strict subset of A/TS's, so "falls to the amplitude baseline" is an F1 statement only.
+2. **The within-day control is one-sided, not symmetric.** Size-matched (fit 132 / threshold 44 / report
+   176, all inside train 0–351) gives 10 of 12 arm-seed-budget cells one-sided — B 22/176 = 12.50% forward
+   vs 5/176 = 2.84% backward (4.4×). By the card's own rule that indicates a within-day time trend, which
+   would be a new limitation sentence. The audit's unequal-report-region design read it as noise.
+
+### Reproducibility
+
+EXP-003b and EXP-010 wired into `notebooks/RUN_ALL.ipynb` in dependency order. The old 47/47 claim is
+discarded. From an emptied output tree, two clean-kernel runs produce **88 output files, 86 required
+identical, 86/86 match**; the two exceptions are wall-clock timing files declared with reasons. The manifest
+carries `revision_status` so historical (21), current post-revision (38) and shared unrevised (29) outputs
+are distinguishable.
+
+### Also produced under this decision
+
+`research/reviews/G2_gate_summary.md` — the G2 reasoning chain reconstructed using only artifacts that
+existed at `f8d2a59`, with the critic's diagnostic prototype numbers kept as `[VERIFIED-critic/provisional]`
+and the later formal reproduction confined to a separated retrospective provenance note.
+`research/proposals/PIPELINE_v2.md` received a gate-status annotation only; its design content is unchanged.
+
+### Open at the G3 re-gate
+
+1. **R3 not yet cleared** — §E11's two-variable interaction view with exposure was outside the EXP-010 scope
+   the team wrote and was not run. It is the remaining gap to PASS, and it is cheap.
+2. The within-day design ruling (above).
+3. `results/g3/test_predictions.csv` is still written by the pre-revision path; verified identical for B at
+   n = 4 across all 804 rows, but the submission file should be commissioned post-revision before G6.
+4. A005's blank probability (14/804 rows; 2 carry `alarm = True`) — reported, not patched, because changing
+   it is a protocol change needing a gate decision.
+5. Carried from G2 and still unanswered: the §E1 recall-convention wording clarification, and §K9.
+
+Housekeeping kept separate, as instructed: `research/reviews/HOUSEKEEPING.md`.
+
+**Compliance:** PASS R2a, R6 · REVISE R1, R2b, R2c, T1, Z1 · **R3 still BLOCK** pending the §E11 interaction
+view · NOT YET DUE R4, R5.
+
 ## Entry template
 
 ### YYYY-MM-DD — G# <title>

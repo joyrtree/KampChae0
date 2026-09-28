@@ -5,7 +5,10 @@
   serving **R2 (40)** primarily and **R3 (15) / R5 (10)** secondarily — **excluding** any selection of the
   final novel mechanism (Pass #2 at G4, against a measured failure map, `rules/CREATIVITY.md` §K1) and
   excluding synthetic data (`rules/SYNTHETIC.md` §S0).
-- **Days left to freeze:** 4 · **Status: PROPOSED — awaiting the team's G2 decision.**
+- **Days left to freeze:** 4 · **Status as written: PROPOSED — awaiting the team's G2 decision.**
+- **Gate disposition (annotation added after the decision; the design content below is unchanged):**
+  **G2 APPROVED on 2026-09-28 — see `research/DECISIONS.md`.** Narrative record of the pass:
+  `research/reviews/G2_gate_summary.md`.
 
 > **What changed from v1, in one line.** The critic ran a cheap prototype of A and B and found that
 > **`R_LOW` raises zero false alarms in either** — the failure four idea cards targeted does not exist in the

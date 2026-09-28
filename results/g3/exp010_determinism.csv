@@ -1,0 +1,8 @@
+arm,declared,max_abs_score_diff_on_rerun,n_scored,seed_used,unit
+A,deterministic (1 run + rerun check),0.0,595,0,score
+TS,deterministic (1 run + rerun check),0.0,595,0,score
+B,deterministic (1 run + rerun check),0.0,595,0,score
+B_MCD,"stochastic (3 seeds, mean +- sd)",0.0,595,0,score
+B2_IF,"stochastic (3 seeds, mean +- sd)",0.0,595,0,score
+LR,deterministic (1 run + rerun check),0.0,595,0,score
+GB,"stochastic (3 seeds, mean +- sd)",0.0,595,0,score

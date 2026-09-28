@@ -1,8 +1,8 @@
 # Project State (read first; keep under ~80 lines)
 
-Updated: 2026-09-28 — **G3 run, awaiting the team's gate decision.** A/B/B2/LR/GB compared under the
-frozen protocol, Run-All notebook reproduces everything (47/47 files md5-identical), so the project is
-**submittable from now on**. Critic verdict: **REVISE**, one BLOCKER that changes the headline reading.
+Updated: 2026-09-28 — **G3 REVISE performed; awaiting the re-gate decision.** The critic findings are now
+formal reproducible artifacts (EXP-003b, EXP-010), not prose corrections. Run-All regenerates the package
+from `data/raw/`: **86/86 deterministic outputs identical** over two clean-kernel runs. G4 not started.
 
 ## Calendar (7 days from setup to deadline — plan for one improvement loop, not several)
 
@@ -28,52 +28,70 @@ Schedule consequences: synthetic data is OPTIONAL unless G4 shows a question rea
 
 ## Current Stage
 
-**G3 — RUN, waiting for the team's gate decision (`APPROVE` / `REVISE: reason` / `BLOCK`).**
-Package: `research/reviews/G3_audit.md` (critic) + `research/reviews/G3_critique_response.md` (lead).
+**G3 — revised, waiting for the team's re-gate decision (`APPROVE` / `REVISE: reason` / `BLOCK`).**
+**Do not start G4, do not run Pass #2, do not select a C mechanism.** G0–G2 closed.
 
-G0, G1, G2 closed. EXP-001, EXP-004, EXP-003, EXP-005 are run and recorded in `research/experiments/`;
-outputs in `results/g3/`. EXP-002 did **not** run — its premise was withdrawn (below).
+Package in reading order: `research/reviews/` → `G3_audit.md` (original audit, **do not edit**) →
+`G3_critique_response.md` → `G3_revision_response.md` (built under the REVISE) → `G3_reaudit.md`
+(fresh re-audit, **REVISE (narrow)**) → `G3_reaudit_response.md`. G2 narrative: `G2_gate_summary.md`.
+Re-audit verified on the new code: no leakage, no fabricated number, no test tuning, no irreproducible
+result, **no frozen value changed**; its own Run-All gave 88/91 identical (the 3 are 2 declared wall-clock
+files + the manifest hashing them). Both lead-vs-audit disagreements ruled **for the revision**.
 
-**R2 comparison, n = 4, pooled 21 abnormal + 3x127 = 381 normal = 402 decisions, prevalence 5.22%:**
-B (Mahalanobis on `v4`) 18/21, F1 0.9231, 0 test FP at both operating points, median first alarm n = 2,
-folds 6/7 6/7 6/7 · B_MCD 17-18/21 · B2_IF 13.3-15/21 · A and TS 14/21, F1 0.8000 · LR 14-15/21 ·
-GB 8-15/21, folds swinging 2/7 to 7/7. Lowest Brier: B, 0.0084.
+### Threshold amendment (authorized by the REVISE gate — `research/DECISIONS.md`)
+Shared-`q` put every per-`n` threshold on the **validation maximum**, so the frozen 1/120 point was
+degenerate and `precision = 1.0000` was an artifact — **already non-compliant with §E3** ("the most
+sensitive threshold within the budget"). `fit_policy_amended` descends the empirical **validation** grid
+one distinct value at a time while the full-policy validation count still meets the budget. Validation-only,
+identical for every arm, **no §E1–§E5 value changed**. Degenerate rows at 1/120: **11/13 → 0/13**.
+Use **6/120 for substantive false-alarm comparison**; 1/120 stays frozen and is flagged
+`degenerate_operating_point` in the tables.
 
-**The two findings that matter more than the table.**
-1. **EXP-004 — B does NOT concentrate false alarms in the low-amplitude regime.** 0/88 R_LOW at every
-   budget up to 58/120; the first R_LOW alarm appears only at a 54.2% validation alarm rate. The regime
-   effect is real and strong but sits on the **quiet** side: flipping the direction gives 29/88 = 33.0% vs
-   2/39 = 5.13%, **6.43x**, close to the transmitted 7.2x. `[TRANSMITTED]` H1 was right about the regime and
-   **mis-signed for this detector**. This is the R3 story and it needs no new mechanism.
-   **Consequence: the C one-spoon slot stays EMPTY, EXP-002 is cancelled, F4 and P4 premises are withdrawn,
-   and Pass #2 must re-open from B's MISSES — abnormal ids 3, 8, 18 (id 3 is missed by all seven arms at
-   every budget).**
-2. **BLOCKER GR-01 — B's margin is carried by the current channel.** Channel removal: without AI0 or
-   without AI1, B stays 18/21; **without `AI2_Current` it is 14/21, F1 0.8000 — the amplitude baseline.**
-   AI2's prefix-mean median moves monotonically in the label direction (train −7.90 / val −0.15 /
-   test +23.54 / abnormal +60.65). Not evidence of leakage, but `rules/DATA.md` §D2.1 warns the two
-   acquisitions' current *scale* may differ and nothing in this data can separate the two. **B's row must
-   carry the same date-confound caveat as GB and LR, and the R2c sentence is "B extracts more from the
-   current channel", not "B detects the fault earlier".**
+### The R2c sentence must respect three measured constraints
+1. **Not "best F1"** — once the degenerate threshold goes, B_MCD rises to 18/21 and **ties B at 0.9231**.
+   B is chosen among three zero-FP arms (B, B_MCD, B2_IF) on Brier (0.0084 / 0.0119 / 0.0200), determinism
+   and no rank-deficiency warnings.
+2. **Not "detects the fault earlier".** EXP-010, amended rule, n = 4, pooled 21 abnormal / 381 normal:
+   all channels 18/21 F1 0.9231 · −AI0 18/21 · −AI1 18/21 · **−AI2_Current 16/21, 3 FP, F1 0.8000**.
+   > B obtains additional separation from the current channel, but with one normal acquisition and one
+   > abnormal acquisition on different dates, this dataset cannot determine whether that separation is true
+   > fault information or an acquisition/date difference.
+   A rival explanation and a limitation — **not** proof of leakage, **not** of a fault mechanism. The
+   dependence is **specific to B**: B2_IF loses nothing without AI2, LR's largest loss is AI1.
+3. **Not "zero false alarms", unqualified** — 0/381 describes this test block. On a normal block outside its
+   fit region B alarmed at **22/176 = 12.50%** (RA-03). Call it **within-day non-stationarity**, not a time
+   trend, and do not compare that rate to 0/127 (different fit size).
 
-**Queue agreed with the critic, for the team to approve or re-order:** EXP-010 (§E11 channel removal +
-index-only rival + within-day control + sensitivity split B — clears GR-01, GR-06, < 10 min);
-EXP-003b (corrected per-`n` threshold rule, full n = 2..10 sweep, unified Platt, `distinct_fp_bursts` and
-`degenerate_operating_point` columns — clears GR-02, GR-04, GR-05, GR-07, < 5 min).
+### EXP-004 stands (unchanged by the revision)
+B does **not** concentrate false alarms in the low-amplitude regime — 0/88 at every budget to 58/120, first
+`R_LOW` alarm only at 54.2%. The effect is real but on the **quiet** side (lower-tail 29/88 = 33.0% vs
+2/39 = 5.13%, **6.43x**): `[TRANSMITTED]` H1 was right about the regime and **mis-signed** for this
+detector. **C slot stays EMPTY; Pass #2 re-opens from B's misses — ids 3, 8, 18.**
 
-**Compliance:** PASS R2a, R6 · REVISE R1, R2b, R2c, T1, Z1 · **BLOCK R3** (no §E11 channel removal yet) ·
-NOT YET DUE R4, R5. Root `README.md` is one line and no ZIP exists — Z1 work before G6.
+### Open at the re-gate
+1. **R3 BLOCK — RA-01 is the only reason.** §E11 also wants a **two-variable interaction view with exposure
+   in a 2-D proxy grid**; outside the EXP-010 scope the team wrote. Minutes of work; first thing on APPROVE.
+2. **RA-02** row-level caveat says only "non-degenerate" though B's threshold still sits above the whole
+   test block; **RA-06** `PIPELINE_v2.md` §6.1 still describes shared-`q`. RA-07…RA-15 MINOR. **None changes
+   a headline number.**
+3. `test_predictions.csv` still comes from the pre-revision path (verified identical for B at n = 4 across
+   all 804 rows); commission it post-revision before G6.
+4. **A005** — 14/804 rows have no probability, 2 carry `alarm = True`; §E5 defines it at n = 4 while §E3 may
+   alarm at n = 2–3. Reported, **not patched**: a protocol change needs a gate decision.
+5. Carried from G2, unanswered: §E1 recall-convention wording; §K9 (default: no).
 
-**Known traps recorded so they are not rediscovered:** the `v_2` covariance is rank 6/15, so **always
-`np.linalg.pinv`, never `inv`** — with `inv` the spurious R_LOW alarms 3/88, 8/88, 14/88 come back and point
-the same way as our prior; the 1/120 operating point is **degenerate** (the shared-`q` threshold equals the
-validation maximum), so `precision = 1.0000` is a threshold artifact and the 6/120 column leads any
-false-alarm discussion; every arm's probability is labelled **"uncalibrated estimated probability"** because
-~7 positives per fold leave thin reliability bins (§6.4 predicted this).
+**Compliance (re-audit):** PASS R2a, **R2b**, R6 · REVISE R1, R2c, T1, Z1 · **BLOCK R3** (RA-01) ·
+NOT YET DUE R4, R5. Housekeeping separate: `research/reviews/HOUSEKEEPING.md`.
 
-**Two questions still open for the team** (carried from G2, `research/DECISIONS.md`):
-1. Confirm the recall-convention wording clarification to `rules/EVALUATION.md` §E1.
-2. §K9 — add a prior example from `research/HYPOTHESES.md` §B to the registry? Default: no.
+### Known traps — do not rediscover
+`v_2` covariance is rank 6/15 → always `np.linalg.pinv`, never `inv` (with `inv` the spurious `R_LOW`
+alarms 3/88, 8/88, 14/88 return, pointing the same way as our prior). Every arm's probability is labelled
+**"uncalibrated estimated probability"** (~7 positives per fold → thin bins). **§E5 is FROZEN and outranks a
+critic response:** supervised arms keep `predict_proba`, normal-only keep Platt; only the *evaluation* path
+is unified. The **index-only rival is an adversarial control with a forbidden input** — and it cannot
+produce a true positive at all, since both recordings index from 0 (RA-04), so it proves nothing about
+position-reading. **Sensitivity split B overlaps the primary test block** — pre-registered and legal, but
+never independent confirmation (RA-05). Historical EXP-003 artifacts are evidence — never overwrite them.
 
 ## Settled At G1
 
@@ -92,5 +110,5 @@ Decided from data evidence before any model exists, approved by the team once, t
 
 ## Last Gate Decision
 
-**2026-09-28 — G2 APPROVED to proceed** (`research/DECISIONS.md`). **G3 is run and awaiting a decision**;
-no entry is written until the team answers.
+**2026-09-28 — G3 REVISE**, with the threshold amendment authorized under it. Full entry and the
+amendment record: `research/DECISIONS.md`. The revised package awaits the team's re-gate decision.

@@ -1,8 +1,9 @@
 # Project State (read first; keep under ~80 lines)
 
-Updated: 2026-09-28 — **G3 REVISE performed; awaiting the re-gate decision.** The critic findings are now
-formal reproducible artifacts (EXP-003b, EXP-010), not prose corrections. Run-All regenerates the package
-from `data/raw/`: **86/86 deterministic outputs identical** over two clean-kernel runs. G4 not started.
+Updated: 2026-09-28 — **G3 FINAL REVISE performed; awaiting the re-gate decision.** A holdout-consumption
+audit confirmed the nominal test block and all abnormal rotation blocks were read at G2 and changed design:
+**no block in this dataset is `untouched`.** Backbone re-decided on development evidence (EXP-011).
+Run-All: **118 outputs, 115/115 deterministic identical**, 3 declared wall-clock. G4 not started.
 
 ## Calendar (7 days from setup to deadline — plan for one improvement loop, not several)
 
@@ -28,70 +29,95 @@ Schedule consequences: synthetic scenario PLAN is OPTIONAL while R2/R3 rows are 
 
 ## Current Stage
 
-**G3 — revised, waiting for the team's re-gate decision (`APPROVE` / `REVISE: reason` / `BLOCK`).**
-**Do not start G4, do not run Pass #2, do not select a C mechanism.** G0–G2 closed.
+**G3 — final revision done, waiting for the team (`APPROVE` / `REVISE: reason` / `BLOCK`),
+plus a separate ratification: `RATIFY N→2 THRESHOLD ORDER` / `AUTHORIZE EARLY-PRIORITY TIE-BREAK`.**
+Gate package: `research/gates/G3_2026-09-28.md`. **Do not start G4, Pass #2, or design C.**
 
-Package in reading order: `research/reviews/` → `G3_audit.md` (original audit, **do not edit**) →
-`G3_critique_response.md` → `G3_revision_response.md` (built under the REVISE) → `G3_reaudit.md`
-(fresh re-audit, **REVISE (narrow)**) → `G3_reaudit_response.md`. G2 narrative: `G2_gate_summary.md`.
-Re-audit verified on the new code: no leakage, no fabricated number, no test tuning, no irreproducible
-result, **no frozen value changed**; its own Run-All gave 88/91 identical (the 3 are 2 declared wall-clock
-files + the manifest hashing them). Both lead-vs-audit disagreements ruled **for the revision**.
+### Evidence governance — the finding that reframes everything
+`research/reviews/G2_holdout_consumption_audit.md`: all four suspected events **CONFIRMED**, plus a fifth.
+The G2 diagnostic prototype read the **whole frozen normal test block 472–598** and **all three abnormal
+rotation blocks**, and those reads changed experiment ordering, the C-slot status and the arm roster. The
+`fit_policy_amended` rule was itself *chosen* after test reads — computation is validation-only, the
+**decision** was not, so "test-blind selection" overstates.
+- **`untouched`: none.** Test 472–598 (both halves), abnormal blocks 0–20 and sensitivity split B's
+  overlapping portions are **`retrospective/report already consumed by design feedback`**. Train 0–351 and
+  validation 352–471 are `selection/development`. `R_LOW` is a **pre-identified, model-held-out** regime —
+  never "blind" or "unseen".
+- **No code-level test fitting** was found; this is *researcher-level design-feedback consumption*. Keep the
+  two separate in every statement.
+- **G1 is not reopened.** Every §E1–§E5 value traces to a descriptive statistic; at `b08fab1` no model code
+  existed. *G1 remains valid as a data/protocol contract; the problem begins with later holdout consumption.*
+- No prototype code survives, so the G2 pivot rests on an **unreproducible measurement**.
+- 9 unsupported "blind / untouched / independent" instances + 3 needing a qualifier are listed with
+  file:line. Corrections are append-only in `research/reviews/G3_corrections_register.md`.
 
-### Threshold amendment (authorized by the REVISE gate — `research/DECISIONS.md`)
-Shared-`q` put every per-`n` threshold on the **validation maximum**, so the frozen 1/120 point was
-degenerate and `precision = 1.0000` was an artifact — **already non-compliant with §E3** ("the most
-sensitive threshold within the budget"). `fit_policy_amended` descends the empirical **validation** grid
-one distinct value at a time while the full-policy validation count still meets the budget. Validation-only,
-identical for every arm, **no §E1–§E5 value changed**. Degenerate rows at 1/120: **11/13 → 0/13**.
-Use **6/120 for substantive false-alarm comparison**; 1/120 stays frozen and is flagged
-`degenerate_operating_point` in the tables.
+### Backbone decision on development evidence (EXP-011)
+B and B_MCD **tie on detection** — both 18/21, identical miss set `[3, 8, 18]`. B2_IF is **dominated** by
+both and is out. The two split on exactly two axes:
+- **B better — earliness.** Median hides it (both n = 2). Distribution, 21 bursts:
+  B `n2 12 | n3 4 | n4 2 | none 3` vs B_MCD `n2 12 | n3 1 | n4 5 | none 3` — **B moves 3 bursts 0.1 s
+  earlier at identical TP**. Also Brier 0.0121 vs 0.0145 (development view) and closed-form determinism.
+- **B_MCD better — normal false alarms under non-stationarity**, the only independent development FP
+  number: within-day forward control, exposure 176 bursts, **B_MCD 7.77% ± 2.31 vs B 12.50%** at the
+  6/120-equivalent point (**≈38% fewer**), and 2.08% vs 4.55% at 1/120. **B_MCD is the only backbone without
+  the forward/backward asymmetry** (1.05× vs B's 4.40×).
+- **Earliness ≠ waiting longer.** Within the frozen 0.3 s policy, detections are 18/21 at every decision
+  prefix from 4 to 10; every extra detection at n ≥ 5 is the *same three bursts* found later. **B's
+  F1 = 1.0 at n = 7/8 is later detection, not better early detection.**
 
-### The R2c sentence must respect three measured constraints
-1. **Not "best F1"** — once the degenerate threshold goes, B_MCD rises to 18/21 and **ties B at 0.9231**.
-   B is chosen among three zero-FP arms (B, B_MCD, B2_IF) on Brier (0.0084 / 0.0119 / 0.0200), determinism
-   and no rank-deficiency warnings.
-2. **Not "detects the fault earlier".** EXP-010, amended rule, n = 4, pooled 21 abnormal / 381 normal:
-   all channels 18/21 F1 0.9231 · −AI0 18/21 · −AI1 18/21 · **−AI2_Current 16/21, 3 FP, F1 0.8000**.
-   > B obtains additional separation from the current channel, but with one normal acquisition and one
-   > abnormal acquisition on different dates, this dataset cannot determine whether that separation is true
-   > fault information or an acquisition/date difference.
-   A rival explanation and a limitation — **not** proof of leakage, **not** of a fault mechanism. The
-   dependence is **specific to B**: B2_IF loses nothing without AI2, LR's largest loss is AI1.
-3. **Not "zero false alarms", unqualified** — 0/381 describes this test block. On a normal block outside its
-   fit region B alarmed at **22/176 = 12.50%** (RA-03). Call it **within-day non-stationarity**, not a time
-   trend, and do not compare that rate to 0/127 (different fit size).
+### Threshold order — open procedural question for the team
+All 6 descent orders at n = 4: the outcome is decided by **which prefix descends first**, and 17 of 26
+development cells admit more than one threshold vector. The rule guarantees a **deterministic,
+coordinate-wise maximal configuration under its declared order** — not *the* most sensitive §E3 solution.
+**B is invariant across all six orders** on every axis, so continuity is cheap. But three claims were
+order-dependent, not consequences of the amendment: **TS 3→6 FP** (6 only when k = 4 descends first),
+**"B_MCD ties B at 0.9231"** (18/21 only under k = 4-first; otherwise 17/21, F1 0.8947 — *no tie*), and
+GB 8→13. See `research/reviews/threshold_order_audit.md`.
 
-### EXP-004 stands (unchanged by the revision)
-B does **not** concentrate false alarms in the low-amplitude regime — 0/88 at every budget to 58/120, first
-`R_LOW` alarm only at 54.2%. The effect is real but on the **quiet** side (lower-tail 29/88 = 33.0% vs
-2/39 = 5.13%, **6.43x**): `[TRANSMITTED]` H1 was right about the regime and **mis-signed** for this
-detector. **C slot stays EMPTY; Pass #2 re-opens from B's misses — ids 3, 8, 18.**
+### R3 closed (RA-01)
+`results/g3/exp011_interaction_2d.csv`, for **B and B_MCD**, grid predeclared from normal train 0–351.
+**FP concentrate in one cell** — HIGH current × HIGH vibration, 6/38 = 15.79% inside vs 0/78 outside
+(exploratory per §E7). **FN concentration is not demonstrable**: B's three misses land in three different
+cells and no abnormal cell reaches 10 bursts — the honest answer for 21 bursts over 8 cells.
+
+### The R2c sentence must respect all of this
+Probability quality → misses → **earliest-alarm distribution inside the frozen n = 4 policy** → normal false
+alarms **including within-day robustness** → complexity/determinism → the date/acquisition limitation.
+Not "best F1" (the tie is order-dependent), not "detects the fault earlier" (see below), not "zero false
+alarms" unqualified (0/381 is this test block; B alarms 12.50% outside its fit region).
+
+**AI2 wording, narrowed:** *Among the tested arms, B's detection behaviour is particularly sensitive to the
+`AI2_Current` channel.* With the standing limitation: B gains separation from current-channel features, but
+the two recordings differ in date and the data cannot distinguish fault information from an
+acquisition/date difference. No physical fault mechanism may be inferred.
+
+### C slot — genuinely EMPTY
+A1 (load-conditioned residual) is **retired to ordinary-candidate status**; it keeps no privileged status.
+Required G4 logic: **measured failure → competing hypotheses → discriminating check → supported hypothesis →
+C design**. Two constraints: miss ids 3, 8, 18 were read at G2, so a C built against them gains **in-sample**
+on those bursts and must be reported separately; and **no development evidence about `R_LOW` exists at all**.
 
 ### Open at the re-gate
-1. **R3 BLOCK — RA-01 is the only reason.** §E11 also wants a **two-variable interaction view with exposure
-   in a 2-D proxy grid**; outside the EXP-010 scope the team wrote. Minutes of work; first thing on APPROVE.
-2. **RA-02** row-level caveat says only "non-degenerate" though B's threshold still sits above the whole
-   test block; **RA-06** `PIPELINE_v2.md` §6.1 still describes shared-`q`. RA-07…RA-15 MINOR. **None changes
-   a headline number.**
-3. `test_predictions.csv` still comes from the pre-revision path (verified identical for B at n = 4 across
-   all 804 rows); commission it post-revision before G6.
-4. **A005** — 14/804 rows have no probability, 2 carry `alarm = True`; §E5 defines it at n = 4 while §E3 may
-   alarm at n = 2–3. Reported, **not patched**: a protocol change needs a gate decision.
+1. **Threshold-order ratification** (above) — the team's choice of principle, not a measurement.
+2. **RA-06** — the owning rule text for §E3 is drafted but **applied only after ratification**;
+   `PIPELINE_v2.md` §6.1 carries a retrospective annotation meanwhile.
+3. `test_predictions.csv` is still the pre-revision file; commission it post-revision before G6.
+4. **A005** — 14/804 rows carry an alarm with no probability (2 `alarm = True`). Disclosure note added; the
+   §E5 target is **not** silently redefined. Filling it is a protocol change for the team.
 5. Carried from G2, unanswered: §E1 recall-convention wording; §K9 (default: no).
+6. `research/reviews/GOVERNANCE_NOTE_for_retro.md` — three lessons drafted, **not applied**; needs `/retro`.
 
-**Compliance (re-audit):** PASS R2a, **R2b**, R6 · REVISE R1, R2c, T1, Z1 · **BLOCK R3** (RA-01) ·
-NOT YET DUE R4, R5. Housekeeping separate: `research/reviews/HOUSEKEEPING.md`.
+**Compliance:** PASS R2a, R2b, **R3**, R6 · REVISE R1, R2c, T1, Z1 · NOT YET DUE R4, R5.
+Housekeeping separate: `research/reviews/HOUSEKEEPING.md`.
 
 ### Known traps — do not rediscover
-`v_2` covariance is rank 6/15 → always `np.linalg.pinv`, never `inv` (with `inv` the spurious `R_LOW`
-alarms 3/88, 8/88, 14/88 return, pointing the same way as our prior). Every arm's probability is labelled
-**"uncalibrated estimated probability"** (~7 positives per fold → thin bins). **§E5 is FROZEN and outranks a
-critic response:** supervised arms keep `predict_proba`, normal-only keep Platt; only the *evaluation* path
-is unified. The **index-only rival is an adversarial control with a forbidden input** — and it cannot
-produce a true positive at all, since both recordings index from 0 (RA-04), so it proves nothing about
-position-reading. **Sensitivity split B overlaps the primary test block** — pre-registered and legal, but
-never independent confirmation (RA-05). Historical EXP-003 artifacts are evidence — never overwrite them.
+`v_2` covariance is rank 6/15 → always `np.linalg.pinv`, never `inv`. Every arm's probability is labelled
+**"uncalibrated estimated probability"** (~7 positives per fold). **§E5 is FROZEN and outranks a critic
+response:** supervised keep `predict_proba`, normal-only keep Platt; only the *evaluation* path is unified.
+Platt prevalence is **7/123, 7/123, 6/122 per fold** — the old hardcoded 7/127 was wrong in all three.
+The **index-only rival cannot produce a true positive at all** (both recordings index from 0), so it proves
+nothing about position-reading. **Sensitivity split B overlaps primary test** — pre-registered, never
+independent confirmation. Historical EXP-003/EXP-004 artifacts are evidence — never overwrite them.
 
 ## Settled At G1
 
@@ -110,5 +136,6 @@ Decided from data evidence before any model exists, approved by the team once, t
 
 ## Last Gate Decision
 
-**2026-09-28 — G3 REVISE**, with the threshold amendment authorized under it. Full entry and the
-amendment record: `research/DECISIONS.md`. The revised package awaits the team's re-gate decision.
+**2026-09-28 — G3 REVISE (second)**, under which the holdout-consumption audit, EXP-011, the
+threshold-order audit and the R3 interaction view were produced. Full record: `research/DECISIONS.md`.
+The revised package awaits the team's decision plus the threshold-order ratification.

@@ -6,11 +6,7 @@ This module owns two things so that the entry notebook keeps no logic of its own
    hash each one, and label it with
 
    * ``producer``        — which `src/kamp` module writes it;
-   * ``revision_status`` — ``historical_pre_revision`` (the G3 artefacts produced
-     BEFORE the G3 REVISE gate decision, kept on disk unchanged as evidence),
-     ``current_post_revision`` (EXP-003b / EXP-010, produced after it), or
-     ``shared_unrevised`` (EXP-001 / EXP-004, unchanged by the revision and consumed
-     by both);
+   * ``revision_status`` — see :data:`REVISION_STATUS` below;
    * ``determinism``     — ``must_be_identical`` or ``declared_non_deterministic``,
      with a written reason for every declared file.
 
@@ -24,7 +20,19 @@ a group pattern nor listed in :data:`META_EXCLUDED`. A new output therefore cann
 past the determinism check by being forgotten.
 
 Nothing here is ever hand-edited; ``run_all_manifest.csv`` is itself a regenerated
-output and is sorted by path so that it is byte-stable.
+output and is sorted by path so that its row ORDER is stable.
+
+Why the manifest file itself is not byte-stable (RA-13)
+-------------------------------------------------------
+``run_all_manifest.csv`` stores the md5 of every row, including the files declared
+non-deterministic in :data:`NON_DETERMINISTIC`. Those md5s change between two clean
+kernel runs by construction, so the manifest changes too. That is the intended
+behaviour — a manifest that hashed only the reproducible files would hide the declared
+ones — but it means the manifest can never be a row of itself, and it is why
+``run_all_manifest.csv`` sits in :data:`META_EXCLUDED` rather than in a group. The
+determinism claim is therefore made over the manifest's ROWS, by
+:func:`compare_manifests`, and never over the manifest file's own bytes. The same
+applies to ``exp005_determinism_rerun.csv``, which copies those md5 pairs.
 """
 
 from __future__ import annotations
@@ -35,7 +43,35 @@ import sys
 
 import pandas as pd
 
-#: Ordered groups of Run-All outputs. Order here is the order the notebook runs them.
+#: The `revision_status` vocabulary, with the meaning that goes into the report. Three
+#: generations of artefact live in `results/g3/` at once and a reader must be able to
+#: tell them apart from the CSV alone.
+REVISION_STATUS: dict[str, str] = {
+    "shared_unrevised":
+        "EXP-001 / EXP-004 — preprocessing, features and model B's failure readout. "
+        "Unchanged by the G3 REVISE decision and consumed by every later generation.",
+    "historical_pre_revision":
+        "EXP-003 — the R2 table AS SUBMITTED to the G3 gate, under the shared-`q` "
+        "threshold rule. Kept verbatim so research/reviews/G3_audit.md stays checkable; "
+        "EXP-003b diffs against it. Not the current headline.",
+    "current_post_revision":
+        "EXP-003b / EXP-010 — the current headline R2 table under the amended "
+        "validation-only rank-descent rule authorized by the G3 REVISE decision, plus "
+        "the robustness artefacts. These are the numbers the report quotes.",
+    "retrospective_development_audit":
+        "EXP-011 / the threshold-order audit — DEVELOPMENT EVIDENCE produced AFTER "
+        "research/reviews/G2_holdout_consumption_audit.md established that no block in "
+        "this dataset is untouched. They re-derive how a choice was made (which "
+        "backbone; how much of the amended rule is its arbitrary descent order) using "
+        "selection/development evidence only, and every row carries its own "
+        "`evidence_status`. They change NO headline number and set no threshold: they "
+        "are audit artefacts about the development history, not a third R2 result.",
+}
+
+#: Ordered groups of Run-All outputs. Order here is the order the notebook runs them,
+#: which is a DEPENDENCY order: EXP-003b reads an EXP-003 file; EXP-010, EXP-011 and the
+#: threshold-order audit all import from `kamp.exp003b_r2_table_revised`; EXP-011 also
+#: imports EXP-010's WITHIN_DAY constant.
 GROUPS: tuple[dict, ...] = (
     {
         "producer": "kamp.exp001_pipeline",
@@ -69,6 +105,19 @@ GROUPS: tuple[dict, ...] = (
         "patterns": ("results/g3/exp010_*.csv",
                      "research/experiments/EXP-010/results.csv"),
     },
+    {
+        "producer": "kamp.exp011_backbone_decision",
+        "revision_status": "retrospective_development_audit",
+        "patterns": ("results/g3/exp011_*.csv",
+                     "results/g3/early_detection_frontier.csv",
+                     "results/g3/fig_exp011_*.png",
+                     "research/experiments/EXP-011/results.csv"),
+    },
+    {
+        "producer": "kamp.threshold_order_audit",
+        "revision_status": "retrospective_development_audit",
+        "patterns": ("results/g3/threshold_order_*.csv",),
+    },
 )
 
 #: Files DECLARED non-deterministic, each with the reason. They are listed in the
@@ -82,6 +131,13 @@ NON_DETERMINISTIC: dict[str, str] = {
         "wall-clock runtime of the EXP-010 pass (rules/EVALUATION.md §E4), plus the "
         "declared seeds. Only the `wall_seconds` column varies; the seed columns "
         "(`seeds_stochastic_arms`, `perm_seed`, `perm_repeats`) are fixed constants.",
+    "results/g3/exp011_runtime_determinism.csv":
+        "wall-clock fit/score time per fold and per burst decision for the three "
+        "backbones (rules/EVALUATION.md §E4). The non-timing columns "
+        "(`declared_stochastic`, `rerun_reproduces_scores_exactly`, "
+        "`determinism_note`) are fixed; only the four second/millisecond columns vary. "
+        "No substantive EXP-011 table carries a timing — `EXP-011/results.csv` points "
+        "at this file instead of quoting a number, the same split EXP-003 made.",
 }
 
 #: Run-All meta-outputs that are deliberately NOT rows of the manifest, with the reason.
@@ -89,9 +145,14 @@ NON_DETERMINISTIC: dict[str, str] = {
 #: by the harness AFTER both executions, so it is not an output of either execution.
 META_EXCLUDED: dict[str, str] = {
     "results/g3/run_all_manifest.csv":
-        "the manifest itself — it cannot contain its own hash",
+        "the manifest itself — it cannot contain its own hash, and because it stores the "
+        "md5 of the DECLARED non-deterministic files its own bytes change between two "
+        "clean-kernel runs by construction (RA-13). The determinism claim is made over "
+        "its rows by compare_manifests(), never over this file's bytes.",
     "results/g3/exp005_determinism_rerun.csv":
-        "written by compare_manifests() after both clean-kernel runs, not by either run",
+        "written by compare_manifests() after both clean-kernel runs, not by either run; "
+        "it copies the declared files' differing md5 pair, so it is not byte-stable "
+        "either (RA-13)",
     "results/g3/exp005_determinism_rerun_pre_revision.csv":
         "frozen copy of the PRE-REVISION (2026-09-28, 50/50) determinism comparison, "
         "kept as the historical record; not regenerated by any run",
@@ -135,6 +196,7 @@ def build_manifest(root: pathlib.Path, write: bool = True) -> pd.DataFrame:
                     "md5": _md5(path),
                     "producer": group["producer"],
                     "revision_status": group["revision_status"],
+                    "revision_status_meaning": REVISION_STATUS[group["revision_status"]],
                     "determinism": DECLARED_ND if nd_reason else IDENTICAL,
                     "determinism_reason": nd_reason or
                         "deterministic by construction; must be md5-identical across "
@@ -168,6 +230,8 @@ def summarise(man: pd.DataFrame) -> str:
     k = int((man.determinism == IDENTICAL).sum())
     nd = n - k
     by_rev = man.revision_status.value_counts().to_dict()
+    unknown = sorted(set(by_rev) - set(REVISION_STATUS))
+    assert not unknown, f"undocumented revision_status label(s): {unknown}"
     parts = ", ".join(f"{v} {kk}" for kk, v in sorted(by_rev.items()))
     return (f"{n} output files regenerated ({parts}); "
             f"{k} of {n} must be md5-identical across two clean-kernel Run Alls, "

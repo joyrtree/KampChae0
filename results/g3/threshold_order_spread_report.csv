@@ -1,0 +1,27 @@
+arm,budget,seed,FP_min,FP_max,TP_min,TP_max,f1_min,f1_max,FP_spread,TP_spread,evidence_status,unit,caveat
+A,1/120 = 0.83%,0,0,0,14,14,0.8,0.8,0,0,retrospective/report,burst,retrospective/report — printed for completeness; these blocks are consumed and may not rank a descent order
+A,6/120 = 5.00%,0,3,3,14,14,0.7368,0.7368,0,0,retrospective/report,burst,retrospective/report — printed for completeness; these blocks are consumed and may not rank a descent order
+B,1/120 = 0.83%,0,0,0,18,18,0.9231,0.9231,0,0,retrospective/report,burst,retrospective/report — printed for completeness; these blocks are consumed and may not rank a descent order
+B,6/120 = 5.00%,0,0,0,18,18,0.9231,0.9231,0,0,retrospective/report,burst,retrospective/report — printed for completeness; these blocks are consumed and may not rank a descent order
+B2_IF,1/120 = 0.83%,0,0,0,12,15,0.7273,0.8333,0,3,retrospective/report,burst,retrospective/report — printed for completeness; these blocks are consumed and may not rank a descent order
+B2_IF,1/120 = 0.83%,1,0,0,14,14,0.8,0.8,0,0,retrospective/report,burst,retrospective/report — printed for completeness; these blocks are consumed and may not rank a descent order
+B2_IF,1/120 = 0.83%,2,0,0,14,14,0.8,0.8,0,0,retrospective/report,burst,retrospective/report — printed for completeness; these blocks are consumed and may not rank a descent order
+B2_IF,6/120 = 5.00%,0,0,0,16,16,0.8649,0.8649,0,0,retrospective/report,burst,retrospective/report — printed for completeness; these blocks are consumed and may not rank a descent order
+B2_IF,6/120 = 5.00%,1,0,0,14,14,0.8,0.8,0,0,retrospective/report,burst,retrospective/report — printed for completeness; these blocks are consumed and may not rank a descent order
+B2_IF,6/120 = 5.00%,2,0,0,15,15,0.8333,0.8333,0,0,retrospective/report,burst,retrospective/report — printed for completeness; these blocks are consumed and may not rank a descent order
+B_MCD,1/120 = 0.83%,0,0,0,17,18,0.8947,0.9231,0,1,retrospective/report,burst,retrospective/report — printed for completeness; these blocks are consumed and may not rank a descent order
+B_MCD,1/120 = 0.83%,1,0,0,17,18,0.8947,0.9231,0,1,retrospective/report,burst,retrospective/report — printed for completeness; these blocks are consumed and may not rank a descent order
+B_MCD,1/120 = 0.83%,2,0,0,17,18,0.8947,0.9231,0,1,retrospective/report,burst,retrospective/report — printed for completeness; these blocks are consumed and may not rank a descent order
+B_MCD,6/120 = 5.00%,0,0,0,18,18,0.9231,0.9231,0,0,retrospective/report,burst,retrospective/report — printed for completeness; these blocks are consumed and may not rank a descent order
+B_MCD,6/120 = 5.00%,1,0,0,18,18,0.9231,0.9231,0,0,retrospective/report,burst,retrospective/report — printed for completeness; these blocks are consumed and may not rank a descent order
+B_MCD,6/120 = 5.00%,2,0,0,18,18,0.9231,0.9231,0,0,retrospective/report,burst,retrospective/report — printed for completeness; these blocks are consumed and may not rank a descent order
+GB,1/120 = 0.83%,0,2,5,8,13,0.5161,0.6667,3,5,retrospective/report,burst,retrospective/report — printed for completeness; these blocks are consumed and may not rank a descent order
+GB,1/120 = 0.83%,1,2,5,8,13,0.5161,0.6667,3,5,retrospective/report,burst,retrospective/report — printed for completeness; these blocks are consumed and may not rank a descent order
+GB,1/120 = 0.83%,2,2,5,8,13,0.5161,0.6667,3,5,retrospective/report,burst,retrospective/report — printed for completeness; these blocks are consumed and may not rank a descent order
+GB,6/120 = 5.00%,0,9,15,15,15,0.5882,0.6667,6,0,retrospective/report,burst,retrospective/report — printed for completeness; these blocks are consumed and may not rank a descent order
+GB,6/120 = 5.00%,1,9,15,15,15,0.5882,0.6667,6,0,retrospective/report,burst,retrospective/report — printed for completeness; these blocks are consumed and may not rank a descent order
+GB,6/120 = 5.00%,2,9,15,15,15,0.5882,0.6667,6,0,retrospective/report,burst,retrospective/report — printed for completeness; these blocks are consumed and may not rank a descent order
+LR,1/120 = 0.83%,0,4,5,14,14,0.7,0.7179,1,0,retrospective/report,burst,retrospective/report — printed for completeness; these blocks are consumed and may not rank a descent order
+LR,6/120 = 5.00%,0,13,13,15,15,0.6122,0.6122,0,0,retrospective/report,burst,retrospective/report — printed for completeness; these blocks are consumed and may not rank a descent order
+TS,1/120 = 0.83%,0,0,0,14,14,0.8,0.8,0,0,retrospective/report,burst,retrospective/report — printed for completeness; these blocks are consumed and may not rank a descent order
+TS,6/120 = 5.00%,0,3,6,14,14,0.6829,0.7368,3,0,retrospective/report,burst,retrospective/report — printed for completeness; these blocks are consumed and may not rank a descent order

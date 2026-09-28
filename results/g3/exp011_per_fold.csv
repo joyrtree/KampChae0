@@ -1,0 +1,121 @@
+arm,decision_n,budget,seed,evidence_status,fold,abnormal_block_evaluated,abnormal_block_role,pos_train_block,normal_block_evaluated,val_policy_alarms,TP,FN,abnormal_exposure_bursts,FP,normal_exposure_bursts,fp_burst_ids,missed_abnormal_ids,abstained_abnormal,abstained_normal,thr_at_decision_n,unit
+B,4,1/120,0,selection/development,1,B,calib,A,val,1/120,6,1,7,1,120,[422],[8],0,4,82.968981,burst
+B,4,1/120,0,selection/development,2,C,calib,B,val,1/120,6,1,7,1,120,[422],[18],0,4,82.968981,burst
+B,4,1/120,0,selection/development,3,A,calib,C,val,1/120,6,1,7,1,120,[422],[3],0,4,82.968981,burst
+B,4,1/120,0,retrospective/report,1,C,report,A,test,1/120,6,1,7,0,127,[],[18],0,1,82.968981,burst
+B,4,1/120,0,retrospective/report,2,A,report,B,test,1/120,6,1,7,0,127,[],[3],0,1,82.968981,burst
+B,4,1/120,0,retrospective/report,3,B,report,C,test,1/120,6,1,7,0,127,[],[8],0,1,82.968981,burst
+B,4,6/120,0,selection/development,1,B,calib,A,val,6/120,6,1,7,6,120,"[359, 367, 403, 420, 422, 453]",[8],0,4,71.130379,burst
+B,4,6/120,0,selection/development,2,C,calib,B,val,6/120,6,1,7,6,120,"[359, 367, 403, 420, 422, 453]",[18],0,4,71.130379,burst
+B,4,6/120,0,selection/development,3,A,calib,C,val,6/120,6,1,7,6,120,"[359, 367, 403, 420, 422, 453]",[3],0,4,71.130379,burst
+B,4,6/120,0,retrospective/report,1,C,report,A,test,6/120,6,1,7,0,127,[],[18],0,1,71.130379,burst
+B,4,6/120,0,retrospective/report,2,A,report,B,test,6/120,6,1,7,0,127,[],[3],0,1,71.130379,burst
+B,4,6/120,0,retrospective/report,3,B,report,C,test,6/120,6,1,7,0,127,[],[8],0,1,71.130379,burst
+B_MCD,4,1/120,0,selection/development,1,B,calib,A,val,1/120,6,1,7,1,120,[420],[8],0,4,419.432626,burst
+B_MCD,4,1/120,0,selection/development,2,C,calib,B,val,1/120,6,1,7,1,120,[420],[18],0,4,419.432626,burst
+B_MCD,4,1/120,0,selection/development,3,A,calib,C,val,1/120,6,1,7,1,120,[420],[3],0,4,419.432626,burst
+B_MCD,4,1/120,0,retrospective/report,1,C,report,A,test,1/120,6,1,7,0,127,[],[18],0,1,419.432626,burst
+B_MCD,4,1/120,0,retrospective/report,2,A,report,B,test,1/120,6,1,7,0,127,[],[3],0,1,419.432626,burst
+B_MCD,4,1/120,0,retrospective/report,3,B,report,C,test,1/120,6,1,7,0,127,[],[8],0,1,419.432626,burst
+B_MCD,4,6/120,0,selection/development,1,B,calib,A,val,6/120,6,1,7,6,120,"[367, 369, 403, 405, 420, 422]",[8],0,4,391.119084,burst
+B_MCD,4,6/120,0,selection/development,2,C,calib,B,val,6/120,6,1,7,6,120,"[367, 369, 403, 405, 420, 422]",[18],0,4,391.119084,burst
+B_MCD,4,6/120,0,selection/development,3,A,calib,C,val,6/120,6,1,7,6,120,"[367, 369, 403, 405, 420, 422]",[3],0,4,391.119084,burst
+B_MCD,4,6/120,0,retrospective/report,1,C,report,A,test,6/120,6,1,7,0,127,[],[18],0,1,391.119084,burst
+B_MCD,4,6/120,0,retrospective/report,2,A,report,B,test,6/120,6,1,7,0,127,[],[3],0,1,391.119084,burst
+B_MCD,4,6/120,0,retrospective/report,3,B,report,C,test,6/120,6,1,7,0,127,[],[8],0,1,391.119084,burst
+B_MCD,4,1/120,1,selection/development,1,B,calib,A,val,1/120,6,1,7,1,120,[420],[8],0,4,419.432626,burst
+B_MCD,4,1/120,1,selection/development,2,C,calib,B,val,1/120,6,1,7,1,120,[420],[18],0,4,419.432626,burst
+B_MCD,4,1/120,1,selection/development,3,A,calib,C,val,1/120,6,1,7,1,120,[420],[3],0,4,419.432626,burst
+B_MCD,4,1/120,1,retrospective/report,1,C,report,A,test,1/120,6,1,7,0,127,[],[18],0,1,419.432626,burst
+B_MCD,4,1/120,1,retrospective/report,2,A,report,B,test,1/120,6,1,7,0,127,[],[3],0,1,419.432626,burst
+B_MCD,4,1/120,1,retrospective/report,3,B,report,C,test,1/120,6,1,7,0,127,[],[8],0,1,419.432626,burst
+B_MCD,4,6/120,1,selection/development,1,B,calib,A,val,6/120,6,1,7,6,120,"[367, 369, 403, 405, 420, 422]",[8],0,4,391.119084,burst
+B_MCD,4,6/120,1,selection/development,2,C,calib,B,val,6/120,6,1,7,6,120,"[367, 369, 403, 405, 420, 422]",[18],0,4,391.119084,burst
+B_MCD,4,6/120,1,selection/development,3,A,calib,C,val,6/120,6,1,7,6,120,"[367, 369, 403, 405, 420, 422]",[3],0,4,391.119084,burst
+B_MCD,4,6/120,1,retrospective/report,1,C,report,A,test,6/120,6,1,7,0,127,[],[18],0,1,391.119084,burst
+B_MCD,4,6/120,1,retrospective/report,2,A,report,B,test,6/120,6,1,7,0,127,[],[3],0,1,391.119084,burst
+B_MCD,4,6/120,1,retrospective/report,3,B,report,C,test,6/120,6,1,7,0,127,[],[8],0,1,391.119084,burst
+B_MCD,4,1/120,2,selection/development,1,B,calib,A,val,1/120,6,1,7,1,120,[420],[8],0,4,419.432626,burst
+B_MCD,4,1/120,2,selection/development,2,C,calib,B,val,1/120,6,1,7,1,120,[420],[18],0,4,419.432626,burst
+B_MCD,4,1/120,2,selection/development,3,A,calib,C,val,1/120,6,1,7,1,120,[420],[3],0,4,419.432626,burst
+B_MCD,4,1/120,2,retrospective/report,1,C,report,A,test,1/120,6,1,7,0,127,[],[18],0,1,419.432626,burst
+B_MCD,4,1/120,2,retrospective/report,2,A,report,B,test,1/120,6,1,7,0,127,[],[3],0,1,419.432626,burst
+B_MCD,4,1/120,2,retrospective/report,3,B,report,C,test,1/120,6,1,7,0,127,[],[8],0,1,419.432626,burst
+B_MCD,4,6/120,2,selection/development,1,B,calib,A,val,6/120,6,1,7,6,120,"[367, 369, 403, 405, 420, 422]",[8],0,4,391.119084,burst
+B_MCD,4,6/120,2,selection/development,2,C,calib,B,val,6/120,6,1,7,6,120,"[367, 369, 403, 405, 420, 422]",[18],0,4,391.119084,burst
+B_MCD,4,6/120,2,selection/development,3,A,calib,C,val,6/120,6,1,7,6,120,"[367, 369, 403, 405, 420, 422]",[3],0,4,391.119084,burst
+B_MCD,4,6/120,2,retrospective/report,1,C,report,A,test,6/120,6,1,7,0,127,[],[18],0,1,391.119084,burst
+B_MCD,4,6/120,2,retrospective/report,2,A,report,B,test,6/120,6,1,7,0,127,[],[3],0,1,391.119084,burst
+B_MCD,4,6/120,2,retrospective/report,3,B,report,C,test,6/120,6,1,7,0,127,[],[8],0,1,391.119084,burst
+B2_IF,4,1/120,0,selection/development,1,B,calib,A,val,1/120,6,1,7,1,120,[386],[8],0,4,0.580749,burst
+B2_IF,4,1/120,0,selection/development,2,C,calib,B,val,1/120,3,4,7,1,120,[386],"[15, 18, 19, 20]",0,4,0.580749,burst
+B2_IF,4,1/120,0,selection/development,3,A,calib,C,val,1/120,6,1,7,1,120,[386],[3],0,4,0.580749,burst
+B2_IF,4,1/120,0,retrospective/report,1,C,report,A,test,1/120,3,4,7,0,127,[],"[15, 18, 19, 20]",0,1,0.580749,burst
+B2_IF,4,1/120,0,retrospective/report,2,A,report,B,test,1/120,6,1,7,0,127,[],[3],0,1,0.580749,burst
+B2_IF,4,1/120,0,retrospective/report,3,B,report,C,test,1/120,6,1,7,0,127,[],[8],0,1,0.580749,burst
+B2_IF,4,6/120,0,selection/development,1,B,calib,A,val,6/120,7,0,7,6,120,"[359, 386, 400, 403, 422, 453]",[],0,4,0.577257,burst
+B2_IF,4,6/120,0,selection/development,2,C,calib,B,val,6/120,3,4,7,6,120,"[359, 386, 400, 403, 422, 453]","[15, 18, 19, 20]",0,4,0.577257,burst
+B2_IF,4,6/120,0,selection/development,3,A,calib,C,val,6/120,6,1,7,6,120,"[359, 386, 400, 403, 422, 453]",[3],0,4,0.577257,burst
+B2_IF,4,6/120,0,retrospective/report,1,C,report,A,test,6/120,3,4,7,0,127,[],"[15, 18, 19, 20]",0,1,0.577257,burst
+B2_IF,4,6/120,0,retrospective/report,2,A,report,B,test,6/120,6,1,7,0,127,[],[3],0,1,0.577257,burst
+B2_IF,4,6/120,0,retrospective/report,3,B,report,C,test,6/120,7,0,7,0,127,[],[],0,1,0.577257,burst
+B2_IF,4,1/120,1,selection/development,1,B,calib,A,val,1/120,6,1,7,1,120,[386],[8],0,4,0.60298,burst
+B2_IF,4,1/120,1,selection/development,2,C,calib,B,val,1/120,3,4,7,1,120,[386],"[15, 18, 19, 20]",0,4,0.60298,burst
+B2_IF,4,1/120,1,selection/development,3,A,calib,C,val,1/120,5,2,7,1,120,[386],"[2, 3]",0,4,0.60298,burst
+B2_IF,4,1/120,1,retrospective/report,1,C,report,A,test,1/120,3,4,7,0,127,[],"[15, 18, 19, 20]",0,1,0.60298,burst
+B2_IF,4,1/120,1,retrospective/report,2,A,report,B,test,1/120,5,2,7,0,127,[],"[2, 3]",0,1,0.60298,burst
+B2_IF,4,1/120,1,retrospective/report,3,B,report,C,test,1/120,6,1,7,0,127,[],[8],0,1,0.60298,burst
+B2_IF,4,6/120,1,selection/development,1,B,calib,A,val,6/120,6,1,7,6,120,"[386, 405, 420, 422, 444, 453]",[8],0,4,0.575549,burst
+B2_IF,4,6/120,1,selection/development,2,C,calib,B,val,6/120,3,4,7,6,120,"[386, 405, 420, 422, 444, 453]","[15, 18, 19, 20]",0,4,0.575549,burst
+B2_IF,4,6/120,1,selection/development,3,A,calib,C,val,6/120,5,2,7,6,120,"[386, 405, 420, 422, 444, 453]","[2, 3]",0,4,0.575549,burst
+B2_IF,4,6/120,1,retrospective/report,1,C,report,A,test,6/120,3,4,7,0,127,[],"[15, 18, 19, 20]",0,1,0.575549,burst
+B2_IF,4,6/120,1,retrospective/report,2,A,report,B,test,6/120,5,2,7,0,127,[],"[2, 3]",0,1,0.575549,burst
+B2_IF,4,6/120,1,retrospective/report,3,B,report,C,test,6/120,6,1,7,0,127,[],[8],0,1,0.575549,burst
+B2_IF,4,1/120,2,selection/development,1,B,calib,A,val,1/120,6,1,7,1,120,[386],[8],0,4,0.598617,burst
+B2_IF,4,1/120,2,selection/development,2,C,calib,B,val,1/120,3,4,7,1,120,[386],"[15, 18, 19, 20]",0,4,0.598617,burst
+B2_IF,4,1/120,2,selection/development,3,A,calib,C,val,1/120,5,2,7,1,120,[386],"[2, 3]",0,4,0.598617,burst
+B2_IF,4,1/120,2,retrospective/report,1,C,report,A,test,1/120,3,4,7,0,127,[],"[15, 18, 19, 20]",0,1,0.598617,burst
+B2_IF,4,1/120,2,retrospective/report,2,A,report,B,test,1/120,5,2,7,0,127,[],"[2, 3]",0,1,0.598617,burst
+B2_IF,4,1/120,2,retrospective/report,3,B,report,C,test,1/120,6,1,7,0,127,[],[8],0,1,0.598617,burst
+B2_IF,4,6/120,2,selection/development,1,B,calib,A,val,6/120,6,1,7,6,120,"[359, 386, 403, 422, 453, 455]",[8],0,4,0.576643,burst
+B2_IF,4,6/120,2,selection/development,2,C,calib,B,val,6/120,3,4,7,6,120,"[359, 386, 403, 422, 453, 455]","[15, 18, 19, 20]",0,4,0.576643,burst
+B2_IF,4,6/120,2,selection/development,3,A,calib,C,val,6/120,6,1,7,6,120,"[359, 386, 403, 422, 453, 455]",[3],0,4,0.576643,burst
+B2_IF,4,6/120,2,retrospective/report,1,C,report,A,test,6/120,3,4,7,0,127,[],"[15, 18, 19, 20]",0,1,0.576643,burst
+B2_IF,4,6/120,2,retrospective/report,2,A,report,B,test,6/120,6,1,7,0,127,[],[3],0,1,0.576643,burst
+B2_IF,4,6/120,2,retrospective/report,3,B,report,C,test,6/120,6,1,7,0,127,[],[8],0,1,0.576643,burst
+A,4,1/120,0,selection/development,1,B,calib,A,val,1/120,6,1,7,1,120,[386],[8],0,4,-1.946228,burst
+A,4,1/120,0,selection/development,2,C,calib,B,val,1/120,3,4,7,1,120,[386],"[15, 18, 19, 20]",0,4,-1.946228,burst
+A,4,1/120,0,selection/development,3,A,calib,C,val,1/120,5,2,7,1,120,[386],"[2, 3]",0,4,-1.946228,burst
+A,4,1/120,0,retrospective/report,1,C,report,A,test,1/120,3,4,7,0,127,[],"[15, 18, 19, 20]",0,1,-1.946228,burst
+A,4,1/120,0,retrospective/report,2,A,report,B,test,1/120,5,2,7,0,127,[],"[2, 3]",0,1,-1.946228,burst
+A,4,1/120,0,retrospective/report,3,B,report,C,test,1/120,6,1,7,0,127,[],[8],0,1,-1.946228,burst
+A,4,6/120,0,selection/development,1,B,calib,A,val,6/120,6,1,7,6,120,"[383, 386, 400, 403, 437, 453]",[8],0,4,-2.103859,burst
+A,4,6/120,0,selection/development,2,C,calib,B,val,6/120,3,4,7,6,120,"[383, 386, 400, 403, 437, 453]","[15, 18, 19, 20]",0,4,-2.103859,burst
+A,4,6/120,0,selection/development,3,A,calib,C,val,6/120,5,2,7,6,120,"[383, 386, 400, 403, 437, 453]","[2, 3]",0,4,-2.103859,burst
+A,4,6/120,0,retrospective/report,1,C,report,A,test,6/120,3,4,7,1,127,[569],"[15, 18, 19, 20]",0,1,-2.103859,burst
+A,4,6/120,0,retrospective/report,2,A,report,B,test,6/120,5,2,7,1,127,[569],"[2, 3]",0,1,-2.103859,burst
+A,4,6/120,0,retrospective/report,3,B,report,C,test,6/120,6,1,7,1,127,[569],[8],0,1,-2.103859,burst
+TS,4,1/120,0,selection/development,1,B,calib,A,val,1/120,6,1,7,1,120,[386],[8],0,4,2.630701,burst
+TS,4,1/120,0,selection/development,2,C,calib,B,val,1/120,3,4,7,1,120,[386],"[15, 18, 19, 20]",0,4,2.630701,burst
+TS,4,1/120,0,selection/development,3,A,calib,C,val,1/120,5,2,7,1,120,[386],"[2, 3]",0,4,2.630701,burst
+TS,4,1/120,0,retrospective/report,1,C,report,A,test,1/120,3,4,7,0,127,[],"[15, 18, 19, 20]",0,1,2.630701,burst
+TS,4,1/120,0,retrospective/report,2,A,report,B,test,1/120,5,2,7,0,127,[],"[2, 3]",0,1,2.630701,burst
+TS,4,1/120,0,retrospective/report,3,B,report,C,test,1/120,6,1,7,0,127,[],[8],0,1,2.630701,burst
+TS,4,6/120,0,selection/development,1,B,calib,A,val,6/120,6,1,7,6,120,"[383, 386, 400, 403, 422, 437]",[8],0,4,2.190709,burst
+TS,4,6/120,0,selection/development,2,C,calib,B,val,6/120,3,4,7,6,120,"[383, 386, 400, 403, 422, 437]","[15, 18, 19, 20]",0,4,2.190709,burst
+TS,4,6/120,0,selection/development,3,A,calib,C,val,6/120,5,2,7,6,120,"[383, 386, 400, 403, 422, 437]","[2, 3]",0,4,2.190709,burst
+TS,4,6/120,0,retrospective/report,1,C,report,A,test,6/120,3,4,7,2,127,"[569, 594]","[15, 18, 19, 20]",0,1,2.190709,burst
+TS,4,6/120,0,retrospective/report,2,A,report,B,test,6/120,5,2,7,2,127,"[569, 594]","[2, 3]",0,1,2.190709,burst
+TS,4,6/120,0,retrospective/report,3,B,report,C,test,6/120,6,1,7,2,127,"[569, 594]",[8],0,1,2.190709,burst
+LR,4,1/120,0,selection/development,1,B,calib,A,val,1/120,4,3,7,1,120,[453],"[7, 8, 10]",0,4,0.818189,burst
+LR,4,1/120,0,selection/development,2,C,calib,B,val,1/120,3,4,7,1,120,[354],"[15, 18, 19, 20]",0,4,0.591006,burst
+LR,4,1/120,0,selection/development,3,A,calib,C,val,1/120,4,3,7,1,120,[371],"[0, 3, 5]",0,4,0.348152,burst
+LR,4,1/120,0,retrospective/report,1,C,report,A,test,1/120,7,0,7,1,127,[575],[],0,1,0.818189,burst
+LR,4,1/120,0,retrospective/report,2,A,report,B,test,1/120,5,2,7,0,127,[],"[3, 5]",0,1,0.591006,burst
+LR,4,1/120,0,retrospective/report,3,B,report,C,test,1/120,2,5,7,3,127,"[560, 576, 581]","[8, 9, 10, 11, 13]",0,1,0.348152,burst
+LR,4,6/120,0,selection/development,1,B,calib,A,val,6/120,4,3,7,6,120,"[376, 406, 414, 427, 440, 453]","[7, 8, 10]",0,4,0.561588,burst
+LR,4,6/120,0,selection/development,2,C,calib,B,val,6/120,3,4,7,6,120,"[354, 359, 373, 376, 437, 440]","[15, 18, 19, 20]",0,4,0.058809,burst
+LR,4,6/120,0,selection/development,3,A,calib,C,val,6/120,4,3,7,6,120,"[371, 373, 376, 392, 440, 460]","[0, 3, 5]",0,4,0.324058,burst
+LR,4,6/120,0,retrospective/report,1,C,report,A,test,6/120,7,0,7,2,127,"[575, 583]",[],0,1,0.561588,burst
+LR,4,6/120,0,retrospective/report,2,A,report,B,test,6/120,5,2,7,8,127,"[560, 574, 576, 581, 587, 590, 592, 593]","[3, 5]",0,1,0.058809,burst
+LR,4,6/120,0,retrospective/report,3,B,report,C,test,6/120,3,4,7,3,127,"[560, 576, 581]","[8, 9, 10, 11]",0,1,0.324058,burst

@@ -1,5 +1,26 @@
 # Pipeline Proposal v2 — KAMP 2026, Design Pass #1 (G2)
 
+> **RETROSPECTIVE ANNOTATION — 2026-09-28, added after the G3 gate. The design content below is unchanged
+> and is preserved as the record of what was decided at the time.**
+>
+> A later holdout-consumption audit (`research/reviews/G2_holdout_consumption_audit.md`) established that
+> **§7's test-read budget in this document forbids exactly what §1's evidence row E13 records having done**:
+> the diagnostic prototype read the whole frozen normal test block 472–598 (R_LOW 0/86 *and* "the rest of
+> test" 0/39) and all three abnormal rotation blocks, and those reads changed the experiment ordering, the
+> C-slot status and the composition of the comparison set. This document is **not** rewritten to hide that.
+>
+> Consequences for any reader:
+> - **No block in this dataset is `untouched`.** Test 472–598 and the abnormal blocks are
+>   `retrospective/report data already consumed by design feedback`; train 0–351 and validation 352–471 are
+>   `selection/development`.
+> - §6.1's **shared-`q` threshold description is superseded** by `fit_policy_amended`, a G3 revision
+>   authorized in `research/DECISIONS.md`. The owning rule text is drafted in
+>   `research/reviews/threshold_order_audit.md` and will live in `rules/EVALUATION.md` §E3 once the team
+>   ratifies the descent order at the G3 re-gate (RA-06).
+> - Corrections to specific claims are registered append-only in
+>   `research/reviews/G3_corrections_register.md`.
+
+
 - **Date / pass / previous version:** 2026-09-28 · Pass #1 · supersedes `PIPELINE_v1.md` (kept)
 - **Request lock:** Fixing candidates **A / B / B2 / LR** and the R2 probability plan for the whole project,
   serving **R2 (40)** primarily and **R3 (15) / R5 (10)** secondarily — **excluding** any selection of the

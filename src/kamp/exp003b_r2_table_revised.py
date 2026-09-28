@@ -154,21 +154,52 @@ def _alarm_count(S: np.ndarray, E: np.ndarray, thr: list[float]) -> int:
     return int(alarm.sum())
 
 
-def fit_policy_amended(val: pd.DataFrame, budget: int,
-                       pns: tuple[int, ...]) -> dict:
+#: the DEFAULT descent order of the amendment: checks taken k = N, N-1, ..., 2.
+DESCENT_ORDER_DEFAULT = "desc_N_to_2"
+
+
+def descent_index_sequence(pns: tuple[int, ...], order) -> tuple[int, ...]:
+    """Which checked prefixes the rank descent visits, in which order.
+
+    `order` is either one of the two named strings or an explicit tuple of checked
+    prefixes (a permutation of `pns`). The return value is the corresponding sequence
+    of column indices into `pns`.
+
+    DIAGNOSTIC PARAMETER. `DESCENT_ORDER_DEFAULT` reproduces the headline behaviour
+    exactly and is the only value used by any headline table; the alternatives exist
+    for `research/reviews/threshold_order_audit.md` (re-audit finding RA-09).
+    """
+    if order == DESCENT_ORDER_DEFAULT:
+        return tuple(range(len(pns) - 1, -1, -1))
+    if order == "asc_2_to_N":
+        return tuple(range(len(pns)))
+    seq = tuple(order)
+    if sorted(seq) != sorted(pns):
+        raise ValueError(f"explicit descent order {seq} is not a permutation of {pns}")
+    return tuple(pns.index(k) for k in seq)
+
+
+def fit_policy_amended(val: pd.DataFrame, budget: int, pns: tuple[int, ...],
+                       order=DESCENT_ORDER_DEFAULT) -> dict:
     """Validation-only, non-degenerate thresholds for the sequential policy.
 
     Step 1 — the unchanged shared-`q` search (`kamp.exp004_failure_readout.fit_policy`).
     Step 2 — rank descent, checks taken in order k = N, N-1, ..., 2: lower thr[k] to
     the next lower distinct validation score as long as the FULL-POLICY validation
     alarm count stays <= budget. Alarms are monotone non-decreasing in every lowering,
-    so the search is well defined and the end state is locally maximal: no single
-    threshold can be lowered one rank without breaking the budget.
+    so the search is well defined and the end state is COORDINATE-WISE / LOCALLY
+    MAXIMAL **under the order it was given**: no single threshold can be lowered one
+    rank without breaking the budget. It is NOT a unique maximum over the joint
+    threshold grid, and a different visiting order can end somewhere else — measured in
+    `research/reviews/threshold_order_audit.md`.
 
     Direction: upper tail. Tie rule: strict `>` at the threshold value, so validation
     bursts tied at the threshold do NOT alarm (the conservative side, identical to the
     shared-`q` rule's `method='higher'`). Resolution: the empirical validation grid at
     each checked prefix (at most one distinct score per evaluable validation burst).
+
+    `order` is a DIAGNOSTIC parameter; its default is the headline behaviour and every
+    headline table calls this function without it.
 
     Only the 120 normal VALIDATION bursts are read. No abnormal burst and no normal
     burst 472-598 touches any threshold.
@@ -178,7 +209,7 @@ def fit_policy_amended(val: pd.DataFrame, budget: int,
     S, E = _val_arrays(val, pns)
     grids = [np.sort(np.unique(S[E[:, j], j]))[::-1] for j in range(len(pns))]
     lowered = [0] * len(pns)
-    for j in range(len(pns) - 1, -1, -1):
+    for j in descent_index_sequence(pns, order):
         while True:
             below = grids[j][grids[j] < thr[j]]
             if below.size == 0:
@@ -195,6 +226,7 @@ def fit_policy_amended(val: pd.DataFrame, budget: int,
     assert val_alarms == _alarm_count(S, E, thr), "search helper disagrees with policy_alarm"
     assert val_alarms <= budget, "amended policy exceeds the budget (§E3)"
     return {"q": float("nan"), "thresholds": thresholds, "val_alarms": val_alarms,
+            "descent_order": (order if isinstance(order, str) else str(tuple(order))),
             "ranks_lowered": {k: lowered[j] for j, k in enumerate(pns)},
             "shared_q": float(base["q"]),
             "shared_q_thresholds": dict(base["thresholds"]),
@@ -824,6 +856,28 @@ def main() -> dict:
     agg["unit"] = "burst"
     agg.to_csv(OUT / "exp003b_test_slice_alarms_pooled.csv", index=False)
 
+    # RA-02 carry-over: the threshold-placement caveat, computed once per R2 row so a
+    # reader of exp003b_r2_comparison_table.csv ALONE can see that `degenerate_operating
+    # _point = False` is a statement about VALIDATION only, and that a zero report/test
+    # FP may still be threshold placement rather than proved robustness. Reporting only:
+    # the test block is read here to describe the row, never to fit or select anything.
+    def _thr_placement(arm: str, rule: str, budget: int, seed: int) -> tuple[str, str]:
+        pns = policy_ns(PRIMARY_N)
+        above = {k: 0 for k in pns}
+        for fold in FOLDS:
+            scored = get_scored(cache, arm, PRIMARY_N, fold, seed, vs)
+            val = scored[(scored.recording == "normal") & (scored.split == "val")]
+            thr = fit_policy_rule(rule, val, budget, pns)["thresholds"]
+            test = scored[(scored.recording == "normal") & (scored.split == "test")]
+            for k in pns:
+                tm = float(test.loc[test[f"eval_n{k}"], f"score_n{k}"].max())
+                above[k] += int(thr[k] >= tm)
+        per_check = " | ".join(
+            f"k={k}: thr above the whole normal test block in {above[k]}/{N_FOLDS} folds"
+            for k in pns)
+        n_all = sum(1 for k in pns if above[k] == N_FOLDS)
+        return per_check, n_all
+
     r2 = []
     for arm in ARMS:
         for rule in RULES:
@@ -839,6 +893,24 @@ def main() -> dict:
                               & (latency.threshold_rule == rule)
                               & (latency.budget == f"{budget}/120") & latency.alarm]
                 st = ARMS[arm]["stochastic"]
+                seed0 = int(sub.seed.iloc[0])
+                thr_place, n_above_all = _thr_placement(arm, rule, budget, seed0)
+                fp_pooled = int(round(sub.FP.mean()))
+                deg_val = bool(sub.degenerate_operating_point.all())
+                zero_fp_reading = (
+                    (f"FP = {fp_pooled}/381 on THIS test block. "
+                     f"degenerate_operating_point = {deg_val} is a VALIDATION-only "
+                     "statement (\u00a7E3, 120 validation bursts); it does not certify "
+                     "the point on the report/test block. The threshold still sits "
+                     f"above the ENTIRE normal test block at {n_above_all}/"
+                     f"{len(policy_ns(PRIMARY_N))} checked prefixes in all {N_FOLDS} "
+                     "folds, so a zero report FP here must NOT be read as proved "
+                     "robustness. Out-of-fit-region false alarms are reported "
+                     "separately by EXP-010's within-day control.")
+                    if fp_pooled == 0 else
+                    (f"FP = {fp_pooled}/381 on this test block; "
+                     f"degenerate_operating_point = {deg_val} is a VALIDATION-only "
+                     "statement. See threshold_vs_test_max_per_check for placement."))
                 r2.append({
                     "detector": arm,
                     "detector_family": "supervised" if ARMS[arm]["supervised"] else "normal-only",
@@ -884,6 +956,8 @@ def main() -> dict:
                     "checks_at_validation_max": "/".join(
                         sorted(set(sub.checks_at_validation_max))),
                     "precision_interpretation": sub.precision_interpretation.iloc[0],
+                    "threshold_vs_test_max_per_check": thr_place,
+                    "zero_report_fp_reading": zero_fp_reading,
                     "missed_abnormal_ids": sub.missed_abnormal_ids.iloc[0],
                     "latency_median_prefix_samples": (float(lat.first_alarm_n.median())
                                                       if len(lat) else np.nan),

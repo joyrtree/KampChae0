@@ -292,6 +292,61 @@ earlier 86/86 and 115/115 claims are superseded, not extended.
 
 **Compliance:** MET R2b, R3, R6 · OPEN R1, R2a (narrow), R2c, T1, Z1 · NOT YET DUE R4, R5.
 
+## 2026-09-29 — G3 re-gate — **APPROVE**, with G4 held
+
+- **Decision (team's words, verbatim):** "g3 approve이지만 g4를 실행시키진 만" — **G3 APPROVE; do not execute
+  G4.** Recorded as APPROVE of the revised G3 package, with execution of G4 explicitly withheld.
+- **Artifact approved:** `research/gates/G3_2026-09-28.md` at commit `9e45363`, covering EXP-001, EXP-003
+  (historical), EXP-003b, EXP-004, EXP-005, EXP-010, EXP-011, the threshold-order audit, and
+  `notebooks/RUN_ALL.ipynb`.
+- **Evidence considered:** `research/reviews/` — `G2_holdout_consumption_audit.md`, `G2_gate_summary.md`,
+  `G3_audit.md`, `G3_critique_response.md`, `G3_revision_response.md`, `G3_reaudit.md`,
+  `G3_reaudit_response.md`, `threshold_order_audit.md`, `G3_corrections_register.md`,
+  `G3_final_reaudit.md`.
+- **Critic verdicts across the three rounds:** REVISE → REVISE (narrow) → REVISE (narrow,
+  documentation-integrity). Every GR, RA and FA item was accepted; none rejected. The final re-audit
+  confirmed no leakage, no fabricated number, no test-set tuning, no unreproducible result and no frozen
+  value changed, and reproduced the determinism run itself from a separate directory.
+
+### What this APPROVE fixes as the G3 baseline
+- **Backbone: B** — normal-only Mahalanobis on the frozen 15-feature `v4`. 18/21 under the frozen n = 4
+  policy, miss set `[3, 8, 18]`, Brier 0.0084 (report) / 0.0121 (development), deterministic.
+- **The rationale that travels with it**, in the required order: probability quality → misses → earliest-alarm
+  distribution inside the frozen policy → normal false alarms including within-day robustness →
+  complexity/determinism → the date/acquisition limitation. Not "best F1", not "detects the fault earlier",
+  not "zero false alarms" unqualified.
+- **Matched-rate finding:** at a matched or better within-day forward false-alarm rate, B is weakly earlier
+  on every counter at 6 of B_MCD's 9 rungs. B_MCD keeps the single lowest attainable rate (2.08%).
+- **R3 closed**; **R2a, R2b, R6 MET**; reproducibility 118/118 over 121 files.
+- **Evidence governance stands:** no block in this dataset is `untouched`; test 472–598 and the abnormal
+  rotation blocks are retrospective/report data already consumed by design feedback.
+
+### Two items this decision does NOT settle
+1. **The threshold-order ratification was not answered.** The gate asked separately for
+   `RATIFY CURRENT N→2` or `AUTHORIZE AN EARLY-PRIORITY TIE-BREAK`; the team's reply covers only the
+   APPROVE. **`fit_policy_amended` therefore continues as the working rule unchanged**, and **RA-06 stays
+   open** — the owning rule text for `rules/EVALUATION.md` §E3 is drafted but is **not** applied, and
+   `PIPELINE_v2.md` §6.1 keeps its retrospective annotation. Nothing is re-run and nothing is re-worded on
+   this axis without that ratification.
+2. **`rules/SYNTHETIC.md` §S0's tier condition is NOT triggered.** It promotes a Track B PLAN to ESSENTIAL
+   "once G3 is APPROVEd **and R2/R3 are MET**". G3 is now APPROVEd and R2a/R2b/R3 are MET, but **R2c is
+   OPEN**, so the condition is not satisfied and synthetic work **stays OPTIONAL**. Recorded here so the
+   promotion is not read into this APPROVE by a later session. BUILD remains gated regardless of tier.
+
+### Next action
+**G4 is approved as the next gate but is explicitly NOT started, by team instruction.** No `/failure-map`,
+no Pass #2, no C design, no synthetic PLAN. The C slot stays genuinely EMPTY with A1 retired to
+ordinary-candidate status (`research/HYPOTHESES.md` §C-slot). When the team releases G4, the required logic
+is: measured failure → competing hypotheses → discriminating check → supported hypothesis → C design.
+
+### Still open, carried forward
+Threshold-order ratification (above) · RA-06 · `test_predictions.csv` still from the pre-revision path ·
+A005's 14/804 blank probabilities (a protocol change, for the team) · §E1 recall-convention wording · §K9
+(default: no) · `GOVERNANCE_NOTE_for_retro.md`'s three lessons, drafted and not applied ·
+`HOUSEKEEPING.md` (one-line root README, no ZIP, GUI Restart-and-Run-All not demonstrated).
+
+**Compliance at APPROVE:** MET R2a, R2b, R3, R6 · OPEN R1, R2c, T1, Z1 · NOT YET DUE R4, R5.
+
 ## Entry template
 
 ### YYYY-MM-DD — G# <title>

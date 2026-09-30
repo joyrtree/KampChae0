@@ -1,0 +1,7 @@
+set,tercile,alarms,exposure,rate
+validation B 6/120,T1_low,1,11,0.09090909090909091
+validation B 6/120,T2_mid,4,19,0.21052631578947367
+validation B 6/120,T3_high,1,16,0.0625
+within-day forward B 2/44,T1_low,3,22,0.13636363636363635
+within-day forward B 2/44,T2_mid,7,15,0.4666666666666667
+within-day forward B 2/44,T3_high,7,17,0.4117647058823529

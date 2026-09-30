@@ -69,3 +69,33 @@ common rule above, with the ON arm and rival fixed here.
 
 Both full reads use the common rule (K1–K4) with the ON arm and rival fixed in the premise table. Within-day
 reads refit every train-fitted quantity (ω, σ_r, LOO reference) on the within-day fit region only.
+
+## Full-read results — 2026-09-30 (`research/g4/iter/out/full_reads.csv`, `full_verdicts.csv`, rerun md5-identical)
+
+Unit = burst; non-target = 18 abnormal bursts outside {3, 8, 18} (selection view of consumed bursts, not fresh);
+within-day = development. B reference: first alarm k2/k3/k4 = 12/4/2; forward 8/176 and 22/176; backward 2/176 and 5/176.
+
+| Arm | Budget | Non-target TP | First alarm k2/k3/k4 | Earlier / later-or-lost | Fwd | Bwd | In-sample 3/8/18 |
+|---|---|---|---|---|---|---|---|
+| I3 ON annihilator | 1/120 | 18/18 | 12/4/2 | none / none | 8 | 1 | 8 caught at k4 |
+| | 6/120 | 18/18 | 12/4/2 | none / none | 21 | **7** (B 5) | 8 caught at k4 |
+| I3 rival raw 4 current samples | 1/120 | 18/18 | 12/4/2 | none / none | 5 | 0 | 8 at k4 |
+| | 6/120 | 18/18 | 12/4/2 | none / none | 24 | 10 | 8, 18 at k4 |
+| I5 ON jackknife-min | 1/120 | **13/18** | 12/0/1 | none / **2, 4, 13, 15, 19, 20** (5 lost) | 7 | 0 | none |
+| | 6/120 | **14/18** | 13/0/1 | 2 / 4, 13, 15, 19, 20 (4 lost) | 18 | 8 | none |
+| I5 rival drop sample 1 | 1/120 | 18/18 | 12/1/5 | none / 2, 4, 19 | 11 | 1 | 8 at k4 |
+| | 6/120 | 18/18 | 12/2/4 | none / 2, 4 | 22 | 4 | 8 at k4 |
+
+## Ledger — every iteration closed
+
+| Iter | Failure addressed (status) | Mechanism | Rival / no-change | Check (registered first) | Result | Decision |
+|---|---|---|---|---|---|---|
+| 0 | late current-first alarms; HIGH-current FPs | C-UNION channel-marginal union | B at a looser budget | DX-1..3 | along the curve | KILL (first round, unchanged) |
+| I1 | within-day / validation high-current FPs (development) | log-geometry load conditioning (F1 / P-D / P-A) | log-B; collapsed load axis | premise (a)+(b) | load axis carries a median 0.23 of D² in high-current forward alarms; vibration spread does not grow with load | **KILL** at premise; cost 0 |
+| I2 | same | operating-mode gate (F2) | B | premise | 2-sample mode misassignment 0.486 | **KILL** at premise |
+| I3 | high-current FPs; current dependence (aggregate) | Prony annihilator on current at k = 4 (F3; P-B folded) | B + raw 4 current samples | premise ✔ → full read | no non-target detection or timing change; forward 8→8, 22→21; **backward 5→7 at 6/120** (K2 fails); only change is in-sample id 8 at k4, which the rival also gets | **KILL** (no real gain; K2 fails) |
+| I4 | k = 2 rank 6; late alarms (aggregate) | ordered raw-sample innovation distance (P-C) | B | premise | standardized-error ratio high/low current 2.35 (> 2) | **KILL** at premise |
+| I5 | thresholds set by single extreme validation bursts (development) | jackknife-min leverage guard at k = 3, 4 (F4) | always drop sample 1 | premise ✔ → full read | premise true (top validation scores are single-sample driven) but **4–5 non-target detections lost** — abnormal evidence is itself single-sample at k ≤ 4; rival makes 2–3 bursts later | **KILL** (K1 fails) |
+
+**Outcome: 5 of 5 additional iterations used and closed; no surviving C.** Per the team directive: close G4 with
+**C = EMPTY, B retained**, no further search, and an explicit R5 risk statement (revised gate package).

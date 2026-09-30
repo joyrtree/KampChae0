@@ -39,6 +39,28 @@ the frozen n = 4 policy; 3 of 21 abnormal bursts are not alarmed by n = 3; false
 HIGH current × HIGH vibration cell (6/38 = 15.79% development, exploratory); B shows one-sided within-day
 non-stationarity (4.40×) where B_MCD does not (1.05×).
 
+### G4 competing hypotheses — registered 2026-09-30, read rules fixed BEFORE any G4-DX check ran
+
+Source: `research/experiments/EXP-003b/failure_map.md` (commit `07ebea5`). Checks run only on development
+evidence: normal train 0–351, normal validation 352–471, and the 21 abnormal bursts as fold selection-block
+reads. No normal test burst is read. Ids 3, 8, 18 are **in-sample** (read at G2) and are reported apart from
+every read rule below. No hypothesis claims anything about `R_LOW`. Date/acquisition (map H4) is a standing
+rival to every current-led result and has no in-data check. Script: `research/g4/g4_discriminating_checks.py`.
+
+| ID | Failure class (map §) | Hypothesis `[HYPOTHESIS]` | Discriminating check | SUPPORTED if (all) | NOT SUPPORTED if |
+|---|---|---|---|---|---|
+| G4-H1 | late current-first alarms 5/21 and FN 8 (map H3) | A departure confined to one channel is diluted in B's isotropic 15-feature distance; judging each channel's 5-feature marginal distance from the **same** fit, under one validation-only budget, alarms earlier | **DX-1:** union policy over 3 channels × k = 2..4 (9 checks), marginal distance from the frozen B fit's 5×5 covariance block (pinv), thresholds by the §E3 rank descent (from each check's validation max, order k 4→2, channel AI0→AI1→AI2) on the 120 validation bursts at 1/120 and 6/120. Same construction on the EXP-010 within-day forward split (fit 0–131, threshold 132–175 at 0/44 and 2/44, report 176–351) | at 1/120: ≥ 2 of the non-target late bursts {2, 4, 15, 19, 20} alarm at a strictly earlier k; 0 of B's 18 detections lost; within-day forward alarms ≤ B's (8/176 at 0/44, 22/176 at 2/44) | ≤ 1 earlier, or any B detection lost. Earlier but more within-day forward alarms = **along the curve** (not a resolution of the §K2 tension) |
+| G4-H2 | normal false alarms concentrated in HIGH current (map H1) | B's HIGH-current normal alarms come from the 4-sample prefix landing on an extreme of the current waveform, not from the burst's current level | **DX-2:** inside HIGH-current normal bursts (n = 4 grid cell), alarm rate by tercile of phase extremity e = \|prefix-4 mean AI2 − whole-burst mean AI2\| / whole-burst sd AI2 (whole-burst values are slicing statistics only, never inputs; tercile edges from train HIGH-current bursts); read on validation (B, 6/120) and within-day forward report (2/44) | top-tercile rate ≥ 2× bottom-tercile rate in **both** sets | the ratio < 2× in either set |
+| G4-H3 | same FP class; within-day 4.40× asymmetry (map H5) — the rival to G4-H2 | The later part of the normal day is more variable in the current block, so an early fit alarms on later HIGH-current bursts regardless of phase | **DX-3:** sd of each of the 5 `AI2_Current` features at k = 4 within HIGH-current bursts, late 220–351 vs early 0–131 (train only) | ≥ 3 of 5 features have sd ratio late/early ≥ 1.25 | < 3 of 5 |
+| G4-H0 (constraint, not a C candidate) | FN 3, 18 (map H2) | No legal causal statistic on samples 1..4 separates them | **DX-0:** for 3 and 18, count of the 15 `v_4` features plus the §E1 lag-1 r1 per channel (n = 3, 4) that lie beyond every validation burst. **In-sample, descriptive only** | 0 statistics beyond all validation → no n ≤ 4 fix is justified for 3 and 18 | any statistic beyond all validation (still in-sample; cannot validate a fix) |
+
+**Choice rule for C, fixed now.** C addresses a SUPPORTED hypothesis among G4-H1/H2/H3 whose support does not
+rest on ids 3, 8, 18. If G4-H1 is SUPPORTED at matched-or-better within-day false alarms, it takes precedence
+(it moves earliness without spending false-alarm budget). If G4-H1 is only along the curve or not supported, and
+G4-H2 is SUPPORTED while G4-H3 is not, the C targets G4-H2. If G4-H2 and G4-H3 are both supported, neither is
+selected alone and the FP-side C is reported as confounded. If none is supported, C stays EMPTY and B is kept
+(`CLAUDE.md` §1, a simpler winner is acceptable).
+
 ## B. Prior examples from earlier exploration — reference only
 
 These came from earlier chat sessions (AE proxy runs, 10-sample windows, already-seen abnormal recording). They are **examples, not the plan**: no obligation to test them, no special status, not shown to ideators. The team may add one at the Converge step as an ordinary candidate, scored like any other idea (`rules/CREATIVITY.md` §K9). All numbers `[TRANSMITTED]`; details in `references/CANDIDATE5_NOTE.md`.

@@ -43,3 +43,7 @@
   the intervention's evidence is the real-data OFF/ON ablation (`rules/CREATIVITY.md` K10).**
 - Supports: whether detector behaviour on a one-channel level shift depends on which channel moves (virtual timing only).
 - Cannot support: a vibration fault law, id 8's cause, a real lead time, `R_LOW`, C's value.
+
+## v1.1 amendment — G4 critique response (2026-09-30, before any BUILD; supersedes the v1 kill criterion)
+- **Role clarified (G4C-08):** SC-B02 is the counter **for B's channel specificity** ("is B's dilution specific to current?"), not a counter for C-UNION. The C-UNION read is dropped. Its kill criterion is condition (2) of SC-B01 v1.1, with the same eligible-parent rule (G4C-07).
+- The AI1 choice rests only on "AI1 leads no detection" (failure map §7); nothing is taken from id 8. Running AI0 as a second counter would remove the residual doubt and is left to the team (not planned).

@@ -46,3 +46,8 @@
 ## Claim scope
 - Supports: false-alarm and abstention rates of the stated detectors under a stated, generator-defined sensor glitch, per channel and level, with denominators.
 - Cannot support: an equipment-fault label for a damaged sensor; a field false-alarm rate (§E8); anything about `R_LOW`; any evidence for or against C.
+
+## v1.1 amendment — G4 critique response (2026-09-30, before any BUILD; supersedes v1 where they differ)
+- **Eligible parents (G4C-07).** Validation parents set the thresholds (each threshold equals one validation burst's score). Criterion 1 counts **new** alarms only among parents that at s = 0 neither alarm nor tie any threshold (`N_elig`); tied and already-alarming parents are shown in a separate row. Ceiling = max(1, ⌈2·b·N_elig⌉).
+- **Why 2× the nominal budget, floor 1:** a corruption that at its lowest severity at least doubles the normal alarm rate is action-relevant for R4 (it needs a confirm-before-action recheck); floor 1 because one alarm is the resolution.
+- **C-UNION reads** (criterion 2) run only if the team approves EXP-012; otherwise SC-A01 reads B alone.

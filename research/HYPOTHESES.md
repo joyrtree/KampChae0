@@ -61,6 +61,11 @@ G4-H2 is SUPPORTED while G4-H3 is not, the C targets G4-H2. If G4-H2 and G4-H3 a
 selected alone and the FP-side C is reported as confounded. If none is supported, C stays EMPTY and B is kept
 (`CLAUDE.md` §1, a simpler winner is acceptable).
 
+**Result (appended 2026-09-30 after the run; the rows above are unchanged):** G4-H1 ALONG THE CURVE — not
+SUPPORTED · G4-H2 NOT SUPPORTED · G4-H3 NOT SUPPORTED · G4-H0 not confirmed as stated (in-sample, descriptive).
+The choice rule returns **C = EMPTY, B kept**; confirmed by the critic (`research/reviews/G4_critique.md`).
+Evidence: `research/g4/G4_DX_results.md`. The C slot stays EMPTY pending the team's G4 decision.
+
 ## B. Prior examples from earlier exploration — reference only
 
 These came from earlier chat sessions (AE proxy runs, 10-sample windows, already-seen abnormal recording). They are **examples, not the plan**: no obligation to test them, no special status, not shown to ideators. The team may add one at the Converge step as an ordinary candidate, scored like any other idea (`rules/CREATIVITY.md` §K9). All numbers `[TRANSMITTED]`; details in `references/CANDIDATE5_NOTE.md`.

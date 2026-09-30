@@ -50,3 +50,9 @@
   the intervention's evidence is the real-data OFF/ON ablation (`rules/CREATIVITY.md` K10).**
 - Supports: the first-alarm k within a fixed-severity scenario (virtual timing only); whether B's joint distance dilutes a one-channel level shift.
 - Cannot support: a physical fault law, a real lead time, independent real failures, date/acquisition vs fault (H4), anything about `R_LOW`, C's value.
+
+## v1.1 amendment — G4 critique response (2026-09-30, before any BUILD; supersedes the v1 kill criterion)
+- **B-only read (G4C-08, C = EMPTY).** The card reads **B alone**. C-UNION is not read in Track B: its per-channel reading favours any single-channel shift, so SC-B02 cannot act as its counter. A C-UNION read would need EXP-012 approval **and** a new all-channel coherent-shift counter card (not planned).
+- **Eligible parents (G4C-07):** counts use parents that at s = 0 neither alarm nor tie any threshold (`N_elig`); tied/alarming parents in a separate row.
+- **Kill / usability criterion (B-only), frozen now:** (1) SC-B01 cells are reportable only if SC-B03's precondition (a) holds for B at every SC-B03 level. (2) The reading "B's joint distance dilutes a current-only level shift more than a same-z vibration-only shift" counts only if, at **s = 2, by k = 2, budget 1/120**, B alarms on ≥ 6 fewer of the same eligible parents in SC-B01 than in SC-B02 (≥ 6 ≈ 5% of 116, above the ≤ 3 threshold-setting parents that tie). Otherwise the grid is descriptive only.
+- **Disclosure (G4C-09):** a constant current offset has the same form as the date/acquisition rival (block C carries a whole-burst current offset); the choice of channel was informed by the failure map, not by any abnormal-recording shape or strength. The fixed positive sign is a limitation.

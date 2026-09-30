@@ -46,3 +46,8 @@
   the intervention's evidence is the real-data OFF/ON ablation (`rules/CREATIVITY.md` K10).**
 - Supports: detector alarm rates under an assumed-harmless, train-range current-amplitude change, with a denominator.
 - Cannot support: a confirmed real load change, a field false-alarm rate (§E8), the date/within-day drift explanation, `R_LOW`.
+
+## v1.1 amendment — G4 critique response (2026-09-30, before any BUILD; supersedes v1 where they differ)
+- **Joint-range check (G4C-10):** a child is kept only if, in addition to each AI2 feature lying in the train range, its AI2 5-feature marginal distance from B's frozen train fit at k = 4 is ≤ the train maximum of that distance. Children failing it are counted and excluded; the limitation that support is checked only on the current block is stated.
+- **B-only read (G4C-08):** precondition (a) is applied to B; (b) runs only if EXP-012 is approved.
+- **Why the thresholds:** "< 20 kept children cannot be assessed" follows the §E2 guide of ≥ 20 bursts per regime for exposure; the 2× ceiling follows SC-A01 v1.1.

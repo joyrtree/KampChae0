@@ -1,6 +1,6 @@
 # Project State (read first; keep under ~80 lines)
 
-Updated: 2026-09-30 — **G3 APPROVED; G4 RELEASED by the team's approval of the scenario-PLAN amendment.**
+Updated: 2026-09-30 — **G4 package ready (`research/gates/G4_2026-09-30.md`); WAITING for the team's APPROVE / REVISE / BLOCK.**
 Backbone fixed: **B**. This release authorizes G4 PLAN and diagnostic work, not synthetic BUILD or G5. The project is submittable from here — Run-All regenerates
 the package from `data/raw/` at **118/118 deterministic over 121 files**.
 
@@ -29,8 +29,10 @@ Schedule consequences: G4 is released and a minimal Track A and Track B scenario
 ## Current Stage
 
 **G3 closed — APPROVED 2026-09-29 (`research/DECISIONS.md`).**
-**G4 is the active gate:** `/failure-map` → competing hypotheses / minimal diagnostic → `/design pass2`
-with Track A and Track B PLAN → G4 gate; stop for team decision. No generator BUILD or G5 yet.
+**G4 is the active gate — package submitted, awaiting decision D1–D5.** Failure map, G4-H0..H3 (registered
+before checks), DX-0..3, `PIPELINE_v4.md`, Track A/B cards v1.1, critic REVISE-light (10/10 accepted).
+Outcome of the predeclared rule: **no hypothesis SUPPORTED → C = EMPTY, B kept.** Lead recommends option 1 +
+BUILD SC-A01 (stress-test only). **R5 at risk.** No generator run, no C implemented, no G5, no synthetic training.
 G3 approved package: `research/gates/G3_2026-09-28.md` at `9e45363`.
 
 ### What G3 fixed

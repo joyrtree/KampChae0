@@ -29,3 +29,30 @@ rules, not statistical guarantees (they are chosen above the 1–2 alarm jitter 
 (filled per iteration: failure addressed and its evidence status · mechanism · rival / no-change explanation ·
 falsifying check and read rule, registered before running · result · KEEP/KILL with matched false-alarm cost,
 lost detections, first-alarm timing, added complexity)
+
+## Triage of the blind Pass #2 cards — registered 2026-09-30 before any iteration check ran
+
+8 cards (`pass2_packP.md` A–D, `pass2_packF.md` 1–4) cluster into **5 mechanism families**; one iteration each,
+so the ceiling is reached only if every family earns a check. None is a C-UNION variant. Pack F's §0 note is
+adopted as a triage rule: Mahalanobis is affine-invariant, so a linear residualization or linear ratio of
+existing features is a no-op; P-A therefore reduces to its log geometry and is folded into I1.
+
+| Iter | Family | Cards (representative first) | Measured limitation addressed (evidence status) |
+|---|---|---|---|
+| I1 | load conditioning in log geometry | F1 heteroscedastic load law · P-D one load axis + Huber cap · P-A load-law residual | within-day forward 22/176, high-current concentration (development); validation high-current alarms (development, exploratory slice) |
+| I2 | operating-mode gating | F2 mode-gated reference | same as I1 |
+| I3 | load-invariant current shape | F3 Prony annihilator · P-B ratio features (π2 folded; π1 cross-sensor ratio dropped — acquisition-confounded by construction) | high-current false alarms; current-dependence of detection (aggregate, consumed) |
+| I4 | ordered raw-sample innovation distance | P-C | k = 2 rank 6; late alarms (aggregate, consumed) |
+| I5 | single-sample leverage guard | F4 jackknife-min | thresholds set by single extreme validation bursts (development) |
+
+### Premise checks (normal train/validation only — no abnormal burst, no test burst). Run: `research/g4/iter/g4_premise_checks.py`
+A failed premise KILLs the family without a full read. A family whose premise holds goes to the full read under the
+common rule above, with the ON arm and rival fixed here.
+
+| Iter | Premise check | Premise holds if | ON arm for the full read / rival |
+|---|---|---|---|
+| I1 | (a) chain-rule split of B's within-day forward alarms (forward fit, 2/44): share = D²(current 5-block) / D² at the alarm k; (b) on train k = 4: OLS log sd₄(AI0), log sd₄(AI1) on w = log RMS₄(AI2), then OLS of log\|e\| on w → slope d, bootstrap 95% CI (1000, seed 0) | median share ≥ 0.5 over high-current forward alarms → arm **P-D**; else d > 0 with CI excluding 0 for ≥ 1 vibration channel → arm **F1**; else **KILL** | P-D: AI2 mean/min/max → ℓ = log RMS_k(AI2); score = conditional Mahalanobis of the other 12 features given ℓ + Huber ψ(ℓ) (quadratic inside train q0.5–q99.5 of standardized ℓ, linear outside). Rival: collapsed only (ℓ in plain Mahalanobis). F1: log sd, mad1 (floor = train q01) per channel + w; vibration log-scale residuals on w scaled by exp(d·w). Rival: B on the same log features (A1) |
+| I2 | 2-component Gaussian mixture on prefix mean AI2 at k = 2 (train, seed 0) vs the manifest's whole-burst load mode | misassignment ≤ 10% at k = 2 (card's own rule) | hard gate min_m[D²_m + log pdet Σ_m − 2 log π_m]; rival B |
+| I3 | train k = 4: ω by grid over periods 8–30 samples (step 0.1) minimizing mean r²; ratio E[r²]/E[s²₄(AI2)]; Spearman \|ρ\|(\|r\|, RMS₄ AI2); σ_r on 0–131 vs 176–351 | ratio ≤ 0.25 **and** \|ρ\| ≤ 0.3 **and** σ_r ratio in [0.8, 1.25] | B + z = r/σ_r as 16th feature at k = 4; rival B + the 4 raw current samples at k = 4 |
+| I4 | raw 12-sample vector at k = 4 (AI2 then AI0, AI1 per time step), Ledoit–Wolf covariance on train; mean squared standardized one-step error, high-current vs low-current train bursts (n = 4 grid) | ratio ≤ 2 (card's own rule) | raw-sample Mahalanobis (Ledoit–Wolf) replacing B at each k; rival B |
+| I5 | k = 3, 4: leave-one-sample-out features (mad1 over remaining consecutive samples), train reference pooled over i; normalized leverage L = 1 − (s/med_train s)/(D²_B/med_train D²_B) with s = min_i D²_LOO,i | median L of the 5 highest-D²_B validation bursts ≥ train median L + 0.2, at both k = 3 and k = 4 | jackknife-min at k = 3, 4; rival: always drop sample 1 |

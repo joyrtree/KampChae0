@@ -1,0 +1,21 @@
+check,value,pass
+scores k=2 reproduce exp004_scores.csv,620 bursts,True
+scores k=3 reproduce exp004_scores.csv,620 bursts,True
+scores k=4 reproduce exp004_scores.csv,620 bursts,True
+amended thresholds 1/120,"{2: 22.176443, 3: 85.121091, 4: 82.968981}",True
+1/120 k=2: threshold rank on val grid (1=max); val evaluable,rank 1 of 116; thr==val max: True,True
+1/120 k=3: threshold rank on val grid (1=max); val evaluable,rank 1 of 116; thr==val max: True,True
+1/120 k=4: threshold rank on val grid (1=max); val evaluable,rank 2 of 116; thr==val max: False,True
+amended thresholds 6/120,"{2: 20.838233, 3: 74.357844, 4: 71.130379}",True
+6/120 k=2: threshold rank on val grid (1=max); val evaluable,rank 3 of 116; thr==val max: False,True
+6/120 k=3: threshold rank on val grid (1=max); val evaluable,rank 3 of 116; thr==val max: False,True
+6/120 k=4: threshold rank on val grid (1=max); val evaluable,rank 4 of 116; thr==val max: False,True
+"first-alarm k per abnormal burst reproduces exp011_latency_per_burst.csv (1/120, dev)",21 rows,True
+contributions sum to score k=2,max abs diff 1.08e-12,True
+covariance rank / cond at k=2,"rank 6/15, cond inf",True
+contributions sum to score k=3,max abs diff 7.94e-11,True
+covariance rank / cond at k=3,"rank 15/15, cond 1.31e+05",True
+contributions sum to score k=4,max abs diff 5.87e-12,True
+covariance rank / cond at k=4,"rank 15/15, cond 3.07e+04",True
+within-day forward B 1/120 reproduces EXP-010,8/176,True
+within-day forward B 6/120 reproduces EXP-010,22/176,True

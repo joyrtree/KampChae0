@@ -56,3 +56,16 @@ common rule above, with the ON arm and rival fixed here.
 | I3 | train k = 4: ω by grid over periods 8–30 samples (step 0.1) minimizing mean r²; ratio E[r²]/E[s²₄(AI2)]; Spearman \|ρ\|(\|r\|, RMS₄ AI2); σ_r on 0–131 vs 176–351 | ratio ≤ 0.25 **and** \|ρ\| ≤ 0.3 **and** σ_r ratio in [0.8, 1.25] | B + z = r/σ_r as 16th feature at k = 4; rival B + the 4 raw current samples at k = 4 |
 | I4 | raw 12-sample vector at k = 4 (AI2 then AI0, AI1 per time step), Ledoit–Wolf covariance on train; mean squared standardized one-step error, high-current vs low-current train bursts (n = 4 grid) | ratio ≤ 2 (card's own rule) | raw-sample Mahalanobis (Ledoit–Wolf) replacing B at each k; rival B |
 | I5 | k = 3, 4: leave-one-sample-out features (mad1 over remaining consecutive samples), train reference pooled over i; normalized leverage L = 1 − (s/med_train s)/(D²_B/med_train D²_B) with s = min_i D²_LOO,i | median L of the 5 highest-D²_B validation bursts ≥ train median L + 0.2, at both k = 3 and k = 4 | jackknife-min at k = 3, 4; rival: always drop sample 1 |
+
+## Premise results — 2026-09-30 (`research/g4/iter/out/premise_summary.csv`, rerun md5-identical)
+
+| Iter | Measured `[VERIFIED]` (normal train/validation only) | Verdict |
+|---|---|---|
+| I1 load conditioning | (a) current-block share of D² over the 17 high-current forward alarms: median **0.232** (< 0.5 → the load axis does not drive them, so P-D's cap has nothing to cap); (b) heteroscedastic slope d: AI0 −0.041 [−0.398, 0.264], AI1 **−0.671 [−0.975, −0.390]** — vibration spread does not grow with load (it shrinks for AI1), the opposite of F1's premise | **KILL** at premise (P-D, F1 and folded P-A) |
+| I2 mode gating | k = 2 prefix-mean mixture vs whole-burst load mode: misassignment **0.486** (n = 348) — a 2-sample prefix cannot tell the modes apart | **KILL** at premise |
+| I3 current-shape annihilator | fitted period 14.8 samples; E[r²]/E[s²₄] **0.086**; \|ρ\|(\|r\|, current level) **0.021**; σ_r late/early **1.088** | premise holds → full read |
+| I4 raw-sample innovation | high/low-current mean squared standardized error **2.350** (> 2; n 111/112) — mis-specified where B already fails | **KILL** at premise |
+| I5 leverage guard | median normalized leverage of the 5 highest validation scores: k = 3 **0.274** vs train −0.050; k = 4 **0.549** vs train −0.032 | premise holds → full read |
+
+Both full reads use the common rule (K1–K4) with the ON arm and rival fixed in the premise table. Within-day
+reads refit every train-fitted quantity (ω, σ_r, LOO reference) on the within-day fit region only.

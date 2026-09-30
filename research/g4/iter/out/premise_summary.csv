@@ -1,0 +1,14 @@
+iter,check,value,rule
+I1,"(a) median current-block share, high-current forward alarms",0.232 over 17 of 22 alarms,>= 0.5 -> arm P-D
+I1,"(b) AI0_Vibration: law slope b, heteroscedastic slope d [95% CI]","b=0.426; d=-0.041 [-0.398, 0.264] (n=334)",d>0 and CI excludes 0 for >=1 channel -> arm F1
+I1,"(b) AI1_Vibration: law slope b, heteroscedastic slope d [95% CI]","b=1.070; d=-0.671 [-0.975, -0.390] (n=334)",d>0 and CI excludes 0 for >=1 channel -> arm F1
+I1,verdict,KILL (premise absent),
+I2,"k=2 prefix-mean mixture vs whole-burst load mode, misassignment",0.486 (n=348),<= 0.10
+I2,verdict,KILL (premise absent),
+I3,"fitted period (samples); E[r^2]/E[s4^2]; |Spearman|(|r|, RMS4 AI2); sigma_r late/early",14.8; 0.086; 0.021; 1.088,ratio<=0.25 and |rho|<=0.3 and 0.8<=sr<=1.25
+I3,verdict,PREMISE HOLDS,
+I4,"mean squared standardized one-step error, high/low current","0.374/0.159 = 2.350 (n_high=111, n_low=112)",ratio <= 2
+I4,verdict,KILL (premise absent),
+I5,k=3: median L of top-5 validation D2_B vs train median L,"0.274 vs -0.050 (top-5 val bursts [453, 367, 369, 386, 444])",top5 >= train + 0.2 at k=3 and k=4
+I5,k=4: median L of top-5 validation D2_B vs train median L,"0.549 vs -0.032 (top-5 val bursts [422, 420, 453, 405, 468])",top5 >= train + 0.2 at k=3 and k=4
+I5,verdict,PREMISE HOLDS,

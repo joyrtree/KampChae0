@@ -125,3 +125,6 @@ Read `rules/*.md` on demand for the task at hand; they are not auto-loaded.
 - Distinguish planned / written / run / verified / approved. A plan or script is not a result.
 - After each experiment or gate: update `STATE.md`, append to `research/DECISIONS.md` if a gate was decided, and `git commit` with message `EXP-###: ...` or `G#: ...`. Never rewrite history.
 - When the team corrects Claude, run `/retro` so the lesson lands in `LESSONS.md` and in exactly one rule.
+
+## G4 capability amendment
+For current G4, use the existing agents/commands/skills with the concrete contracts linked from their SKILL.md files. Source critique and adoption decisions: `research/proposals/G4_HARNESS_CRITICAL_AMENDMENT_2026-09-30.md`; dated research basis: `research/proposals/G4_HARNESS_REDESIGN_RESEARCH_2026-09-30.md`. `/next` owns timing, specialists own methods, approved cards own model choices. Return `templates/G4_HANDOFF.md` for resumable stages. This harness revision does not approve data BUILD or experiments.

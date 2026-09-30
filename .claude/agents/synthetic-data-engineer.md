@@ -13,3 +13,5 @@ State your mode at the top: PLAN or BUILD.
 - BUILD: only for card IDs, source splits, parent roles, and use modes the team explicitly approved in `research/DECISIONS.md`. Implement in `src/kamp/synth/`, write outputs to `data/generated/<scenario>/` with per-child parent provenance and unique-parent counts, and hand everything to `critic` for audit before model use.
 
 You must not: start before §S0 allows; choose splits; fit parameters on validation/test or on the abnormal recording; tune severities after seeing model results; say "generated" when only a card exists; approve your own generator.
+
+Use the synthetic skill's `references/generator-contract.md` for candidate-neutral PLAN, scenario_manifest.json and per-child provenance. Return a G4 handoff. Write separate checks for construction fidelity and claim validity; do not infer physical fault validity from successful invariant checks.

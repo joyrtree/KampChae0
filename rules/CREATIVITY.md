@@ -109,6 +109,7 @@ Weights are fixed **before** any idea is scored, written in the proposal, and no
 Lead and `critic` score independently; report both raw score tables and where they disagree. The team decides at the gate; scores inform, they do not decide.
 
 ## K12. Refine, scope, feasibility
+- For prospective pilots, distinguish necessary assumptions from convenience estimators and unidentifiable premises. A failed estimator rejects that variant only; an unstable check is INCONCLUSIVE, not a mechanism-wide KILL. Keep one ensemble and one intervention design round plus one focused correction per package by default; additional search requires a bounded team decision.
 - **Riskiest-assumption pilot:** name the one assumption that would kill the idea and test it first in ≤ 1 day (e.g. "the unmodified backbone actually fails in the named condition at the decision prefix").
 - Experiments are ESSENTIAL (needed for a rubric row or the final claim) / RECOMMENDED / OPTIONAL, with CPU time and target date. Nothing OPTIONAL starts while an R2 row is OPEN.
 - Prepare responses to the three strongest objections before the gate.

@@ -54,3 +54,6 @@ For the recommended idea(s):
 2. Answer each critique ID: ACCEPT / PARTIAL / REJECT, the premise it breaks, the exact change.
 3. **Do not oscillate:** a critique changes the design only if it breaks a named premise, result, or feasibility constraint; otherwise it becomes a limitation sentence.
 4. Save the new version (keep the old), then `/gate`.
+
+## Prospective mode contract
+For ensemble/intervention, load [prospective-design](references/prospective-design.md) before Step 1. It specifies isolated input packets, raw independent score sheets, assumption classification, bounded refinement and evidence handoffs. Preserve K11 weights; add confidence and premise reasoning without changing their weights. Do not reject a whole mechanism because one convenience estimator failed. Read source adoption/rejection rationale in `research/proposals/G4_HARNESS_CRITICAL_AMENDMENT_2026-09-30.md` when resolving a procedural conflict.

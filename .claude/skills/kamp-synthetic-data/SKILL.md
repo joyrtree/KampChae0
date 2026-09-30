@@ -35,3 +35,6 @@ Severity grid (`rules/SYNTHETIC.md` §S8): each severity level `s` is its own sc
 
 ## AUDIT (by critic)
 Split isolation; no abnormal-recording-derived parameters; control channels exactly unchanged; timestamps and lengths; pre-onset equality; post-onset change; label correctness; deterministic rerun; any planted answer cue. An all-perfect detection result is a possible generator bug.
+
+## Mandatory generator contract
+Load [generator-contract](references/generator-contract.md) for PLAN, BUILD and AUDIT. Return the machine-readable scenario manifest and per-child provenance it defines; the critic recomputes invariant checks, not just reviews prose. The existing B map motivates questions; it must not dictate a planted solution. Scenario design precedes new component ranking and includes affordable predeclared counter-family sensitivity. A reproducible generator is not a validated physical fault law.

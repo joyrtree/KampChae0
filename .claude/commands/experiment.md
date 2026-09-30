@@ -11,3 +11,5 @@ Experiment: $ARGUMENTS
 4. When results exist, run the sanity checks in `rules/EVALUATION.md` §E9 yourself on the result files.
 5. Update the card's result and decision sections (KEEP / REJECT / REVISE / NEED MORE EVIDENCE — as a recommendation), update `STATE.md`, and commit `EXP-###: <one-line result>`.
 6. Report to the team in Korean: what ran, the one-row-per-detector table, the comparison against the pre-written criteria, and the suggested next command (`/critique`, `/failure-map`).
+
+7. For prospective G4, require the approved card's exact version, tuning budget, output contract and input hashes. Return canonical per-case outputs and `templates/G4_HANDOFF.md`; do not reuse an old approval/review after a material card/config change. Paired analysis must not silently intersect away missing cases.

@@ -10,3 +10,5 @@ Target run: $ARGUMENTS
 3. Check the map for exposure denominators, "one recording, k/n bursts", predeclared vs exploratory slices, and observation vs hypothesis.
 4. Summarize in Korean: top FP cluster, top FN cluster, latency pattern, normal-change alarms, and ranked rival explanations. Suggest `/design ensemble` only after existing-model comparison; suggest `/design intervention` only after the ensemble's own run and failure map. Historical B-only work may still point to `/design pass2`.
 5. Commit.
+
+6. For prospective paired comparisons, use `.claude/skills/kamp-evaluation/SKILL.md` and its common-output contract and paired-error helper. Missing/misaligned cases block comparison; attach equal-parent cell counts and a G4 handoff. Do not call an oracle deployable or use the retrospective real table to select fusion weights.

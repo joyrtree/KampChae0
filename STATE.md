@@ -75,6 +75,8 @@ consumption, and the two stay separate in every statement. **G1 is not reopened.
    minimal Track A + Track B PLAN at G4. BUILD still awaits card-level G4 approval.
 
 ### G4 execution
+Current capability contracts and source critique: `research/proposals/G4_HARNESS_CRITICAL_AMENDMENT_2026-09-30.md`. Next `/next` prepares the scenario-card package using the generator manifest and handoff contract. Harness QA is not model-performance evidence; no BUILD/EXP approval is added.
+
 Prospective logic: **existing B failure evidence → Track A/B PLAN → card-level decision → approved BUILD/audit →
 existing-model comparison → ensemble proposal/test → ensemble failure map → creativity-led intervention OFF/ON →
 locked synthetic and retrospective real read**. The real-only C slot was EMPTY; A1 remains an ordinary historical

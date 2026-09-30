@@ -19,3 +19,5 @@ Creativity (R5): existing method → observed failure → mechanism → insertio
 Limitations: one abnormal recording; date/fault confounding; exploratory status of seen data; generator-conditional synthetic results; proxy nature of condition variables; probability target and calibration limits.
 
 Output: `report/` chapter drafts and a claim → experiment → config → figure traceability table. Flag any claim you had to soften.
+
+For prospective G4, show component → simple fusion → tested ensemble → unchanged ensemble OFF/ON in an evidence table. Keep Track A, Track B and retrospective real panels separate; include child and unique-parent counts and newly fixed/newly broken cases. If synthetic gains fail the raw consistency check, say so; never select only the favorable evidence panel. The final model may be an ensemble plus intervention, not necessarily one estimator.

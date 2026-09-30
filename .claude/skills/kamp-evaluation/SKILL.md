@@ -32,3 +32,6 @@ For each FP, FN, late, or unstable alarm: name the exact detector/ensemble and p
 
 ## E. Output files
 `research/experiments/EXP-###/results.csv`, `reliability.csv`, `latency.csv`, `slices.csv`, figures in `figures/`, and a note with evidence tags and limitations.
+
+## F. Common detector outputs and paired diagnostics
+For multi-model / ensemble / OFF-ON work, load [paired-comparison](references/paired-comparison.md) before implementation or analysis. Emit its common predictions schema; run the shared paired-error helper instead of improvising an oracle calculation. Return aligned cases, both raw child and equal-parent cell counts, fixes/regressions, achieved normal-policy rates, exact config hashes and the handoff index. An oracle or disagreement score is a diagnostic, not an ensemble result.

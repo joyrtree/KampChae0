@@ -18,3 +18,5 @@ Rules of work:
 - Run the sanity checks in §E9 before reporting.
 
 Output into `research/experiments/EXP-###/`: filled card sections (command, commit, config, seeds, runtime), `results.csv` (one row per detector), score/prediction files, and a short result note with evidence tags. State what was planned vs actually run.
+
+For G4 comparisons, load the evaluation skill's `references/paired-comparison.md` and emit its canonical per-case outputs from a shared adapter. Keep detector/config/seed IDs distinct. Record scientific change, nuisance-tuning budget and frozen variables separately. Missing cases, abstentions or undefined probabilities remain explicit; never drop them to improve a metric. Return a G4 handoff with exact hashes and checks. Creativity is owned by the design team; report an implementation-discovered new assumption to them rather than modifying the approved mechanism.

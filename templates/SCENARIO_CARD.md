@@ -40,3 +40,10 @@
 ## Claim scope
 - Supports (virtual first-alarm timing only at fixed severity):
 - Cannot support (physical fault law, real lead time, independent real failures, field value from a synthetic-only gain; supplied real OFF/ON is retrospective):
+
+## Prospective generator contract
+- `scenario_manifest.json` path/version; see synthetic skill's `references/generator-contract.md`:
+- Candidate-neutral rationale; counter-family/perturbation sensitivity fixed before model ranking:
+- Construction-fidelity tests vs physical-validity assumptions (separate):
+- Trivial cue audit and how a simple detector could win:
+- Independent audit input versions / commands / outputs; handoff path:

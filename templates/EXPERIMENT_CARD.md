@@ -41,3 +41,12 @@
 
 ## Recommendation (the team decides at a gate)
 KEEP / REJECT / REVISE / NEED MORE EVIDENCE — reason, and the next command.
+
+## Prospective G4 comparison contract
+- Scientific factor vs nuisance choices vs frozen variables:
+- Fair tuning budget per detector; candidate count and hard CPU/stop cap:
+- Common per-case output schema: `.claude/skills/kamp-evaluation/references/paired-comparison.md`; abstention/error encoding:
+- Minimum worthwhile effect and control ceilings (numeric, justified before results):
+- Grouping/weighting unit; parent-block sensitivity or uncertainty plan and limits:
+- Necessary vs convenience pilot assumption; failed / inconclusive decision rule:
+- Handoff path and exact approval/input/config hashes:

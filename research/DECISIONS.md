@@ -388,6 +388,14 @@ A005's 14/804 blank probabilities (a protocol change, for the team) · §E1 reca
 - **Evidence and claims:** synthetic siblings are grouped by parent and never independent observed faults; Track A corruption does not become a fault-positive label; Track B is generator-conditional; the supplied abnormal recording is one already-consumed, date-confounded recording. The real-only G4 C=EMPTY verdict is not relabelled as a synthetic result.
 - **Artifacts and next:** the current CLAUDE.md §4, rules/SYNTHETIC.md §S9, rules/CREATIVITY.md §K8/K11, relevant .claude commands/agents/skills, and STATE.md encode the route. Run /next only to the G4-S card gate, then await APPROVE / REVISE / BLOCK. Freeze remains 2026-10-02; submission 2026-10-04. R5 remains unvalidated.
 
+## 2026-09-30 — Team correction: critically implement the G4 harness research proposal
+- Team instruction: “G4_HARNESS_REDESIGN_RESEARCH_2026-09-30.md 을 바탕으로 보완” and “기존에 g4에서 쓰이는 agent, commands, skills 를 비판하고 ... 둘다 비판적으로 보완하라고”.
+- Scope: critically compare the existing harness and external sources, then implement capabilities in agents, commands and skills; prior commit/push authorization remains the delivery instruction.
+- Implementation rationale: `research/proposals/G4_HARNESS_CRITICAL_AMENDMENT_2026-09-30.md`; dated proposal saved in the same directory.
+- Changes: concrete generator, independent design and paired-output contracts; deterministic parent-weighted diagnostics; artifact/version handoffs; bounded assumption/review decisions; ideator write/template wiring.
+- This is harness implementation, not a scientific gate decision. No named scenario BUILD/use mode, new EXP/training or G5 is approved; next is the G4-S card package.
+- Verification: seven paired-helper fixture tests and static reference/permission checks. Actual Claude stage routing and model performance are not yet tested.
+
 ## Entry template
 
 ### YYYY-MM-DD — G# <title>

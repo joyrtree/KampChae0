@@ -17,3 +17,8 @@
 - **Closest related work / how it differs** (if searched):
 - **Risks and limitations:**
 - **CPU / time estimate:**
+
+- **Stable card ID / brief version / inputs actually read / output owner:**
+- **Assumption class:** necessary / convenience / unresolved; why it is required by this variant:
+- **Predicted observation vs simpler rival** (direction, unit, evidence role):
+- **Literature evidence for AND against / search status / transfer limit:**

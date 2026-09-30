@@ -18,3 +18,7 @@ Extra instruction from the team: $ARGUMENTS
 3. Execute those steps in order, following each command's file in `.claude/commands/`. Between steps, give the team a one-line Korean progress note.
 4. **Stop at the next gate:** prepare the package with the `/gate` procedure and wait for APPROVE / REVISE / BLOCK. Never pass a gate on your own. Also stop early if a step fails, a sanity check (§E9) fires, or the plan no longer fits the calendar — report and propose options.
 5. After the team's decision, record it, update `STATE.md`, commit, and end with: "다음 단계는 `/next`로 진행할 수 있어요."
+
+## Artifact-driven resume
+Before dispatch, read the latest `research/g4/handoffs/` index using `templates/G4_HANDOFF.md`. Check input/config/card hashes, exact approval scope, required output files and review target version. A STATE heading, old review or chat assertion cannot satisfy a prerequisite. If inputs changed, invalidate only dependent outputs and return to their owner; do not rerun completed historical G4. For a failed step, record BLOCKED and its smallest correction, with the approved CPU/EXP cap. Follow one focused correction pass per package; additional research needs a bounded team decision. No loop-until-dry.
+Commands select owners/stages; skills own methods; cards own architectures and numerical criteria. Use supported agent delegation only, without assuming external Workflow APIs or model tiers.

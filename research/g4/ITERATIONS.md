@@ -94,8 +94,21 @@ within-day = development. B reference: first alarm k2/k3/k4 = 12/4/2; forward 8/
 | I1 | within-day / validation high-current FPs (development) | log-geometry load conditioning (F1 / P-D / P-A) | log-B; collapsed load axis | premise (a)+(b) | load axis carries a median 0.23 of D² in high-current forward alarms; vibration spread does not grow with load | **KILL** at premise; cost 0 |
 | I2 | same | operating-mode gate (F2) | B | premise | 2-sample mode misassignment 0.486 | **KILL** at premise |
 | I3 | high-current FPs; current dependence (aggregate) | Prony annihilator on current at k = 4 (F3; P-B folded) | B + raw 4 current samples | premise ✔ → full read | no non-target detection or timing change; forward 8→8, 22→21; **backward 5→7 at 6/120** (K2 fails); only change is in-sample id 8 at k4, which the rival also gets | **KILL** (no real gain; K2 fails) |
-| I4 | k = 2 rank 6; late alarms (aggregate) | ordered raw-sample innovation distance (P-C) | B | premise | standardized-error ratio high/low current 2.35 (> 2) | **KILL** at premise |
+| I4 | k = 2 rank 6; late alarms (aggregate) | ordered raw-sample innovation distance (P-C) | B | premise | standardized-error ratio high/low current 2.35 (> 2) — **not robust**: the card's log transform on vibration, omitted here, gives 2.04 or 1.66 (G4R-01) | **KILL** (premise kill fragile; the critic's exploratory full read with the transform also kills: 17/18, 1 lost, 6–8 later, backward 15 vs 5 at 6/120) |
 | I5 | thresholds set by single extreme validation bursts (development) | jackknife-min leverage guard at k = 3, 4 (F4) | always drop sample 1 | premise ✔ → full read | premise true (top validation scores are single-sample driven) but **4–5 non-target detections lost** — abnormal evidence is itself single-sample at k ≤ 4; rival makes 2–3 bursts later | **KILL** (K1 fails) |
 
 **Outcome: 5 of 5 additional iterations used and closed; no surviving C.** Per the team directive: close G4 with
 **C = EMPTY, B retained**, no further search, and an explicit R5 risk statement (revised gate package).
+
+## Post-review notes (focused critic `research/reviews/G4_rev2_critique.md`, APPROVE-READY, all MINOR)
+- **Wording (G4R-05):** "registered before" means **committed before results** (commit order `e99e253` → `3413d71`
+  → `81b7948` → `d356c8f`); git cannot exclude an unrecorded earlier run. Every deviation from the cards (I4
+  without the log transform, I5's normalized leverage, I1's five-feature current block) worked against its candidate.
+- **Merged ideas re-read (G4R-02):** the triage folded P-A's log geometry and P-B's log-ratio features as no-ops,
+  but both are nonlinear. The critic's exploratory full reads (unregistered, scratch only, not counted as
+  iterations) kill all four arms: log-B gains only with more false alarms (forward 30 vs 22, backward 13 vs 5);
+  P-A as carded fails K1 (backward 20 vs 2); P-B ratios alone no gain (forward 31 vs 22); P-B both ratio types
+  forward 38 vs 22 with 2 bursts later. The decision is unchanged.
+- **I1 robustness:** the heteroscedasticity premise also fails at k = 2, 3 and for mad1; the five-feature share
+  overstates the load share, so 0.232 < 0.5 is a conservative kill. **I2:** the best single cut on prefix RMS still
+  misassigns 0.18–0.28 at k = 2–4. **I5:** the card's k = 4-only arm also fails (loses 15 and 20).

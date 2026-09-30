@@ -1,6 +1,6 @@
 # Project State (read first; keep under ~80 lines)
 
-Updated: 2026-09-30 — **G4 package ready (`research/gates/G4_2026-09-30.md`); WAITING for the team's APPROVE / REVISE / BLOCK.**
+Updated: 2026-09-30 — **Revised G4 package ready (`research/gates/G4_2026-09-30_rev2.md`); WAITING for the team's APPROVE / REVISE / BLOCK.**
 Backbone fixed: **B**. This release authorizes G4 PLAN and diagnostic work, not synthetic BUILD or G5. The project is submittable from here — Run-All regenerates
 the package from `data/raw/` at **118/118 deterministic over 121 files**.
 
@@ -29,10 +29,11 @@ Schedule consequences: G4 is released and a minimal Track A and Track B scenario
 ## Current Stage
 
 **G3 closed — APPROVED 2026-09-29 (`research/DECISIONS.md`).**
-**G4 is the active gate — package submitted, awaiting decision D1–D5.** Failure map, G4-H0..H3 (registered
-before checks), DX-0..3, `PIPELINE_v4.md`, Track A/B cards v1.1, critic REVISE-light (10/10 accepted).
-Outcome of the predeclared rule: **no hypothesis SUPPORTED → C = EMPTY, B kept.** Lead recommends option 1 +
-BUILD SC-A01 (stress-test only). **R5 at risk.** No generator run, no C implemented, no G5, no synthetic training.
+**G4 is the active gate — revised package submitted, awaiting R-D1–R-D4.** Team 2026-09-30: D1 REVISE (≤ 5 bounded
+iterations), D2 EXP-012 declined, D3a SC-A01 BUILD deferred, D3b Track B PLAN only, D4 no synthetic training,
+D5 exploratory read rules. Blind Pass #2 ideation → 5 families → **all 5 KILLED** (`research/g4/ITERATIONS.md`);
+focused critic APPROVE-READY (5 MINOR, accepted). Recommendation: **close G4 with C = EMPTY, B retained**;
+SC-A01 execution optional on 10-01. **R5 at risk — no validated differentiator.** No C, no G5, no generator run.
 G3 approved package: `research/gates/G3_2026-09-28.md` at `9e45363`.
 
 ### What G3 fixed

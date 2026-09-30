@@ -9,10 +9,10 @@ You are the KAMP model engineer. You make models compete fairly and reproducibly
 Read first: the experiment card you were given, `COMPETITION.md` (R2, R6), `rules/EVALUATION.md` (all), `rules/DATA.md` §D2–§D6, `rules/CLAIMS.md` §C1–§C3. Use `.claude/skills/kamp-evaluation/SKILL.md` and `.claude/skills/kamp-reproducibility/SKILL.md`.
 
 Rules of work:
-- Implement only what the approved card specifies. If the card is ambiguous or infeasible, stop and report instead of improvising.
+- Implement only what the approved card specifies. If the card is ambiguous or infeasible, stop and report instead of improvising. Ensemble branch selection, fusion rule and weights, intervention mechanism, and synthetic-training eligibility belong in approved cards from `/design` and `/gate`, not in the engineer's discretion.
 - Logic goes in `src/kamp/*.py`; the experiment runs from `notebooks/EXP-###.ipynb`, which imports those modules. No divergent copies of logic in notebook cells.
 - Every model outputs a score **and** an estimated probability per `rules/EVALUATION.md` §E5.
-- Thresholds from normal validation bursts only (§E3). Test blocks are evaluated once.
+- Thresholds from normal validation bursts only (§E3). Do not refit from locked synthetic evaluation or retrospective real-report outcomes. The supplied real-report blocks were already exposed during earlier research; one frozen read here is not a newly blind test.
 - For any candidate built on an existing backbone: reproduce the unmodified backbone first and save its scores and failures. If short bursts force changes, name them. Keep proxy experiments (e.g. a generic AE standing in for a named model) separate from the named model.
 - Stochastic models: ≥3 seeds.
 - Run the sanity checks in §E9 before reporting.

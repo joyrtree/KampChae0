@@ -13,6 +13,7 @@
 ## Source and split
 - Raw hashes; split-manifest version and hash:
 - Parent class (normal only for main generator); source bursts and split; donor bursts and split; generated children inherit parent split:
+- Proposed real-parent roles (training / development / locked synthetic evaluation), unique-parent IDs/counts, sibling/donor isolation; data-engineer manifest check:
 - Parameter-fitting data (train-normal only):
 - Minimum burst length; excluded bursts (count):
 
@@ -33,9 +34,9 @@
 - Predeclared kill criterion: fixed severity × prefix cell and matched-budget comparison; assumed-normal false-alarm ceiling and denominator:
 
 ## Build record (after approval only)
-- Command, config, commit; output path and hashes; counts:
+- Command, config, commit; output path and hashes; unique real-parent and generated-child counts by split/role/family/severity:
 - Critic audit link and verdict:
 
 ## Claim scope
 - Supports (virtual first-alarm timing only at fixed severity):
-- Cannot support (physical fault law, real lead time, independent real failures, C without real OFF/ON):
+- Cannot support (physical fault law, real lead time, independent real failures, field value from a synthetic-only gain; supplied real OFF/ON is retrospective):

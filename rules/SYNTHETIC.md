@@ -3,7 +3,7 @@
 Owner of: when and how generated data may be used. Procedure: `.claude/skills/kamp-synthetic-data/SKILL.md`. Role: `.claude/agents/synthetic-data-engineer.md`.
 
 ## S0. G4 PLAN and approval-gated BUILD
-- After G3 approval and release of G4 by the team, the G4 package must contain a **PLAN** for both scenario lanes (§S1): at least one model-independent Track A card and a Track B target, counter, and assumed-normal set rooted in B's finalized failure map. Plan these after the real-data failure analysis and competing-hypothesis check, not before. This G4 planning requirement supersedes the conditional tier recorded on 2026-09-28; record the team's approval of this change in `research/DECISIONS.md`.
+- After G3 approval and release of G4 by the team, the G4 package must contain a **PLAN** for both scenario lanes (§S1): at least one model-independent Track A card and a Track B target, counter, and assumed-normal set rooted in B's finalized failure map. Plan these after the already completed real-data failure analysis and competing-hypothesis check, before choosing a new ensemble or intervention; the historical real-only G4 plans remain in the record. This G4 planning requirement supersedes the conditional tier recorded on 2026-09-28; record the team's approval of this change in `research/DECISIONS.md`.
 - If R2c or another R2/R3 row remains OPEN, resolve or accurately carry its status at the G4 gate; synthetic PLAN cannot make it MET. Keep the PLAN minimal under the 2026-10-02 model freeze. Only approved cards are eligible for BUILD.
 - BUILD requires a separate, explicit team APPROVE at the G4 gate for each named card ID, its use mode (stress-test or training eligibility), and source splits. Approval of the PLAN or C alone is not BUILD approval. Real-recording evidence remains the headline, with its consumed-evidence status stated honestly.
 
@@ -22,7 +22,7 @@ Owner of: when and how generated data may be used. Procedure: `.claude/skills/ka
 Never pool real, Track A, and Track B into a single F1 or treat generated siblings as independent real failures. Cards record all three fields separately; the Track B assumed-normal control usually has `Evidence class: assumed harmless operating change`.
 
 ## S2. Split first, fit on train-normal
-- Use the data engineer's split manifest. Every offspring and donor stays in its parent's split.
+- Use the data engineer's split manifest. Every offspring and donor stays in its parent's split. For synthetic-assisted development, assign training, development, and locked synthetic-evaluation roles at the **real-parent** level before BUILD; siblings and donors cannot cross roles. Record unique parent counts separately from generated-child counts.
 - Generator parameters come from training-normal bursts only. Held-out bursts may be transformed with a frozen rule for stress tests.
 - The abnormal recording does not set the main generator's shapes or strengths. A scenario that mimics it is labelled `abnormal-derived exploration`.
 
@@ -57,16 +57,14 @@ Report by family and severity with counts and denominators; a pooled synthetic F
   target scenario must win, and the assumed-normal false-alarm rate that must not rise, for the result to
   count as evidence. If the assumed-normal precondition fails at a severity level, that level's target result
   is not reported as usable evidence.
-- **Claim scope, mandatory on every Track B card:** "This scenario characterizes sensitivity to a stated
-  injected severity at a fixed prefix and alarm budget. It is not evidence for the intervention; the
-  intervention's evidence is the real-data OFF/ON ablation (`rules/CREATIVITY.md` K10)." Do not write
+- **Claim scope, mandatory on every new Track B card:** "This scenario characterizes generator-conditional sensitivity to a stated injected severity at a fixed prefix and alarm budget. A matched OFF/ON result here can guide development but is not independent evidence of field value; the supplied real-data OFF/ON read is retrospective and already consumed by design feedback (`rules/CREATIVITY.md` K10)." Historical cards retain their predeclared wording. Do not write
   "detects earlier" about real failures — write "alarms at a lower injected severity at the same prefix
   and budget" or report the first alarm prefix **within a fixed-severity scenario**. A virtual onset or
   endpoint is a generator landmark, not an observed maintenance lead time.
 
 ## S9. G4 PLAN minimum and G5 interpretation
 - G4 names one Track A family and a Track B target/counter/assumed-normal set. Cards freeze formula, train-normal-derived severity grid, parent/donor split, seed, onset convention, unchanged channels, model-input whitelist, use mode, paired IDs, sanity checks, and a predeclared kill criterion. A card is not a generated result.
-- At G5, evaluate the unchanged real-only B and real-only B+C at the same split, prefix policy, and normal-alarm budget first. Track A reports false alarms, quality/abstention, and exposure; Track B reports severity × prefix first-alarm rates with a denominator in each cell and controls. Synthetic-assisted B+C is a separately approved candidate with its own real-only comparison and probability meaning. No scenario targeted to C can be sole evidence of C's value.
+- Under the prospective G4 route, approved and audited Track A/Track B scenarios may support **synthetic-first development**: compare existing models, then an ensemble and its intervention on parent-separated development groups. Freeze the generator and selection rule before any locked synthetic evaluation. At G5, report unchanged real-only B, other existing models, the ensemble OFF, intervention ON, and any separately approved synthetic-assisted variant under the same real split, prefix policy, and normal-alarm budget; the real read is retrospective, not fresh validation. Track A reports false alarms, quality/abstention, and exposure; Track B reports severity × prefix first-alarm rates with a denominator in each cell and controls. A model trained with generated positives is separately named and its probability refers to generator labels (§S6). No scenario targeted to an intervention can be sole evidence of field value.
 - Within-burst onsets may be studied only as a separately declared virtual-timing sensitivity question with sufficient pre- and post-onset samples. They do not replace §S8's independent severity × prefix grid and must never be presented as observed progression in the 0.3 s decision prefix.
 
 ## Sources (ideas adapted, not copied)

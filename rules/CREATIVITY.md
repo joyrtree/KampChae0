@@ -6,10 +6,12 @@ Creativity here does not mean "use a newer model". It means: **an evidence-backe
 
 Pipeline design touches R2 (40), R3 (15), and R5 (10). Creativity serves those rows; it never displaces R2.
 
-## K1. Two passes, each Diverge → Converge → Refine
+## K1. Historical passes and prospective G4 modes — Diverge → Converge → Refine
 - **Pass #1 (G2, before the pipeline is frozen):** reframe the problem, generate structurally different pipeline candidates, and fix A/B/C plus the R2 probability plan. No final novel mechanism is selected.
-- **Pass #2 (G4, after a failure map):** one minimal intervention against the measured failure of the exact model B.
-- Each pass: **Diverge** (independent generation, K4) → **Converge** (predeclared scoring and kill criteria, K11) → **Refine** (pitch, rival explanations, riskiest-assumption pilot, experiments, K5/K7/K12).
+- **Pass #2 (historical G4, after B's failure map):** one minimal intervention against the measured failure of exact model B. Its authorized five additional real-only iterations are complete; do not backfill or restart them.
+- **Ensemble (prospective G4):** after approved existing-model comparisons, seek error complementarity at the same alarm budget and test against the best component and simple fusion.
+- **Intervention (prospective G4):** only after an exact ensemble has been run and its remaining failure measured, propose our own minimal mechanism and an OFF/ON comparison against that unchanged ensemble.
+- Each design round: **Diverge** (independent generation, K4) → **Converge** (prospective independent Lead/critic scoring and kill criteria, K11) → **Refine** (pitch, rivals, pilot, experiments, K5/K7/K12).
 
 ## K2. Two core questions
 1. **First broken structure:** what becomes abnormal first, before the anomaly is obvious? Search single-channel dynamics; upper/lower vibration relation; current–vibration coupling; periodicity, apparent frequency, phase; residual structure; predictability; operating-regime consistency; uncertainty; short-vs-long timescale agreement. If no precursor is observed, the claim stays `[HYPOTHESIS]`.
@@ -40,7 +42,7 @@ Pipeline design touches R2 (40), R3 (15), and R5 (10). Creativity serves those r
 
 ## K5. One-spoon conditions and the pitch
 All three are required:
-1. Rooted in an observation from **this** dataset.
+1. Rooted in an observation from **this** dataset, with its evidence class explicit: supplied real retrospective or parent-separated synthetic development; generator-conditional observations alone do not establish a field mechanism.
 2. Shaped as a module at an exact insertion point in an existing model or decision layer.
 3. Contribution measured by OFF/ON under the frozen protocol (`rules/EVALUATION.md` §E10).
 
@@ -82,7 +84,7 @@ Answer before prototyping: 1. observed failure targeted; 2. which model fails th
 ## K8. Fusion
 Fusion is justified only by complementary information or complementary failure modes. Every branch states input, targeted failure, unique contribution, latency, fusion point, and removal ablation. Compare against the strongest single branch and simple score averaging at the same budget. Weights/gates are fit on allowed training/validation data only. A gate must not suppress real channel-specific evidence (test vibration-only change). "Do not fuse" is a valid outcome.
 
-**Complementarity check before any ensemble or fusion** (on selection blocks, never test): a 2×2 table of which abnormal bursts each model catches and which normal bursts each falsely alarms; the overlap of their errors; and the "oracle" bound (best possible if we always picked the right model per burst). If the errors largely coincide or the oracle bound barely beats the best single model, do not ensemble.
+**Complementarity check before any ensemble or fusion** (on permitted selection blocks, never locked evaluation): a paired 2×2 table of which bursts each model catches or falsely alarms; the overlap of errors; and the "oracle" bound (best possible if we always picked the right model per parent). For synthetic-first development, count unique real parents, separate target/counter/assumed-normal families, and label the finding generator-conditional. The supplied abnormal recording has already been consumed and may be shown only as retrospective context, not fresh selection evidence. If errors largely coincide or the oracle barely beats the best single model, do not ensemble.
 
 ## K9. Prior examples are not the plan
 Designs from earlier sessions (`research/HYPOTHESES.md` §B, `references/`) are **examples, not the plan**. The pipeline is built from this project's data contract, Diverge/Converge record, and measured failure maps. A prior example may enter the registry only after blind generation (K4), as an ordinary candidate scored by the same matrix (K11), with no obligation to be tested. Do not design experiments so that any favored idea wins.
@@ -96,7 +98,7 @@ Weights are fixed **before** any idea is scored, written in the proposal, and no
 | Criterion | Weight | Scored 0–5 on |
 |---|---:|---|
 | Rubric leverage | 25 | Points touched in R2/R3/R5; clear R5 category |
-| Evidence grounding | 20 | Rooted in a `[VERIFIED]` (or reproducible) observation of this data |
+| Evidence grounding | 20 | Rooted in a reproducible observation with its evidence class stated (real retrospective or parent-separated synthetic development); never promote generator-conditional evidence to field evidence |
 | Tension resolution (K2) | 15 | Earlier *and* fewer normal-change alarms, not a trade along the curve |
 | Falsifiability and ablation | 15 | Clean OFF/ON, clear failure condition, rivals testable |
 | Feasibility before freeze | 15 | CPU, days left, riskiest assumption testable in ≤ 1 day |

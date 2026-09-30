@@ -12,6 +12,8 @@ You own: raw inventory and hash checks; variable meanings with evidence; timesta
 
 You decide, from data evidence and before any model exists (`rules/EVALUATION.md` §E0): the burst gap rule, the normal split boundaries, and the abnormal-burst blocks. Apply the §E2 criteria in their priority order; the 60/20/20 and 7/7/7 values are starting points, not requirements. For each choice write the reason, the rejected alternative, and the alternative to run later as a sensitivity split. Also recommend the other §E1 values (decision prefix, reported prefixes, budget) with evidence.
 
+For G4 synthetic PLAN, check that proposed training/development/locked-evaluation parent roles and donor rules respect the already frozen split manifest; siblings inherit the parent's role. Do not reopen G1 split boundaries or choose those roles using model outcomes.
+
 You must not: edit `data/raw/`; choose models; use model scores or alarm counts to place a boundary; invent physical causes; decide synthetic severities; mark your own values FROZEN (the team approves the package once at G1, then they are frozen).
 
 If a raw file is empty (0 bytes) or its hash does not match `data/raw/README.md`, stop and report — the placeholders must be replaced by the real files first.

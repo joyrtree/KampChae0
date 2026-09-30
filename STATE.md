@@ -1,10 +1,10 @@
 # Project State (read first; keep under ~80 lines)
 
-Updated: 2026-09-30 — **Revised G4 package ready (`research/gates/G4_2026-09-30_rev2.md`); WAITING for the team's APPROVE / REVISE / BLOCK.**
-Backbone fixed: **B**. This release authorizes G4 PLAN and diagnostic work, not synthetic BUILD or G5. The project is submittable from here — Run-All regenerates
+Updated: 2026-09-30 — **Team REVISE of the revised G4 recommendation: synthetic-first G4-S PLAN is active; next stop is the named-card BUILD/use-mode/split gate.** The earlier revised gate package remains a historical real-only finding (`research/gates/G4_2026-09-30_rev2.md`).
+Backbone fallback fixed: **B**. This authorization changes the prospective harness route and permits PLAN/critique, not synthetic BUILD, unapproved experiments, or G5. The project is submittable from here — Run-All regenerates
 the package from `data/raw/` at **118/118 deterministic over 121 files**.
 
-## Calendar (7 days from setup to deadline — one G4→G5 loop; G4 may use ≤ 5 bounded design iterations, team 2026-09-30)
+## Calendar (7 days from setup to deadline — historical five real-only G4 iterations exhausted; prospective synthetic route below)
 
 | Item | Date |
 |---|---|
@@ -19,21 +19,18 @@ the package from `data/raw/` at **118/118 deterministic over 121 files**.
 | G1 data contract & protocol frozen | 09-28 |
 | G2 pipeline v1 approved (Pass #1) | 09-28 |
 | G3 baselines A/B + Run-All skeleton (always submittable from here) | 09-30 |
-| G4 failure map + Pass #2 | 10-01 |
-| G5 intervention + ablation | 10-02 |
+| G4-S scenario PLAN and card-level decision | 10-01 |
+| G4-M approved BUILD, existing models, ensemble | 10-01 → 10-02 |
+| G4-I ensemble failure and intervention; G5 read if approved | 10-02 |
 | Freeze | 10-02 |
 | G6 report + `/submit-check final` | 10-03 → 10-04 |
 
-Schedule consequences: G4 is released and a minimal Track A and Track B scenario PLAN is required with the failure map and C proposal; BUILD still needs card-level G4 approval (`rules/SYNTHETIC.md` §S0). The 2026-09-30 team decision supersedes the 2026-09-28 conditional PLAN tier; if G3 slips past 09-30, Pass #2 is cut to the single riskiest-assumption pilot of the chosen intervention; R2 rows must be MET by 10-02.
+Schedule consequences: use the completed real-only B failure map as context, then prepare Track A and Track B PLAN before new ensemble/intervention selection. BUILD still needs card-level approval (`rules/SYNTHETIC.md` §S0); /experiment still needs approved cards. Preserve R2 and the submittable B fallback; stop new mechanisms at the 10-02 freeze.
 
 ## Current Stage
 
 **G3 closed — APPROVED 2026-09-29 (`research/DECISIONS.md`).**
-**G4 is the active gate — revised package submitted, awaiting R-D1–R-D4.** Team 2026-09-30: D1 REVISE (≤ 5 bounded
-iterations), D2 EXP-012 declined, D3a SC-A01 BUILD deferred, D3b Track B PLAN only, D4 no synthetic training,
-D5 exploratory read rules. Blind Pass #2 ideation → 5 families → **all 5 KILLED** (`research/g4/ITERATIONS.md`);
-focused critic APPROVE-READY (5 MINOR, accepted). Recommendation: **close G4 with C = EMPTY, B retained**;
-SC-A01 execution optional on 10-01. **R5 at risk — no validated differentiator.** No C, no G5, no generator run.
+**G4-S is active — prepare minimal Track A/B cards and focused critic review, then stop for the team's named-card decision.** The earlier revised G4 package recommended C=EMPTY/B retained after five real-only families were KILLED (`research/g4/ITERATIONS.md`). That verdict and focused critic review remain historical; the team prospectively REVISED the research route rather than approving R-D1–R-D4 as presented. D3b/D4 no longer prohibit a separately approved future BUILD/training experiment; **no card ID or training use mode has been approved yet**. B remains the submittable fallback. R5 remains at risk. No C, no G5, no generator run.
 G3 approved package: `research/gates/G3_2026-09-28.md` at `9e45363`.
 
 ### What G3 fixed
@@ -78,11 +75,11 @@ consumption, and the two stay separate in every statement. **G1 is not reopened.
    minimal Track A + Track B PLAN at G4. BUILD still awaits card-level G4 approval.
 
 ### G4 execution
-Required logic: **measured failure → competing hypotheses → discriminating check → supported hypothesis →
-C design → Track A and Track B scenario PLAN** — never `preferred C idea → find a failure that justifies it`. The C slot is genuinely EMPTY and
-A1 is retired to ordinary-candidate status (`research/HYPOTHESES.md`). Two constraints: **miss ids 3, 8, 18
-were read at G2**, so a C built against them gains **in-sample** on those bursts and must be reported
-separately; and no hypothesis may claim development support for `R_LOW` behaviour.
+Prospective logic: **existing B failure evidence → Track A/B PLAN → card-level decision → approved BUILD/audit →
+existing-model comparison → ensemble proposal/test → ensemble failure map → creativity-led intervention OFF/ON →
+locked synthetic and retrospective real read**. The real-only C slot was EMPTY; A1 remains an ordinary historical
+candidate (`research/HYPOTHESES.md`). **Miss ids 3, 8, 18 were read at G2**; they cannot become fresh development
+evidence, and no hypothesis has development support for `R_LOW` behaviour.
 
 ### Open, carried forward
 `test_predictions.csv` still from the pre-revision path (verified

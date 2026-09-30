@@ -19,7 +19,7 @@ If two sources disagree, follow the higher one, say so, and propose a fix to the
 
 > Detect real anomalies as early as the data allows, keep false alarms from normal operating changes low, explain where FN/FP concentrate — and secure the 40-point probability-model row first.
 
-Team strategy (check every decision against it): **take a strong existing model, measure its own failure, insert one data-rooted module, prove it with OFF/ON ablation.** A simpler winner is an acceptable final result.
+Team strategy (check every decision against it): **compare strong existing models, test an ensemble only when their failures complement each other, measure the ensemble's own failure, then test one data-rooted intervention with OFF/ON ablation.** A simpler winner is an acceptable final result.
 
 ## 2. Working Behavior
 
@@ -76,11 +76,13 @@ The **team is the gate authority**. Claude prepares a gate package (`/gate`) and
 | G1 Data & protocol | Data contract written; `rules/EVALUATION.md` §E1–§E5 defaults confirmed or changed and marked FROZEN | `/data-contract` |
 | G2 Pipeline v1 | Creativity Pass #1 done; A/B/C proposal with probability plan and rubric mapping; critic review answered | `/design pass1` |
 | G3 Baselines + skeleton | A and B run under the frozen protocol; R2 comparison table exists; **a Run-All notebook produces a submittable result** (safety net) | `/experiment`, `/critique` |
-| G4 Failure map + Pass #2 | B's FP/FN/delay map, competing hypotheses and smallest discriminating check, one proposed C, Track A and Track B scenario PLAN cards (§S0); no BUILD | `/failure-map`, `/design pass2` |
-| G5 Ablation | Real-only B vs B+C and simple alternative at matched budget; approved generator audit, Track A robustness and Track B severity × prefix controls; synthetic-assisted ablation only if separately approved; critic verdict | `/experiment`, `/critique` |
+| G4-S Synthetic decision | Preserve B's completed failure map and real-only G4 KILL ledger; prepare Track A and Track B scenario PLAN, independent critic review, then card-level BUILD/use-mode/split decision (§S0) | `/synthetic plan`, `/critique`, `/gate` |
+| G4-M Models and ensemble | Approved BUILD/audit; compare ≥2 existing models on parent-separated synthetic development data; diagnose complementary errors; propose and test a justified ensemble against its components and simple fusion | `/synthetic build`, `/experiment`, `/failure-map`, `/design ensemble`, `/gate` |
+| G4-I Ensemble intervention | Map the exact ensemble's residual failure; propose our mechanism with blind ideas and independent K11 scores; approve and run ensemble OFF/ON plus simpler rival | `/failure-map`, `/design intervention`, `/gate`, `/experiment` |
+| G5 Evaluation | Frozen candidate configurations on locked synthetic scenarios and retrospective real recordings at matched budget, probability target and claim limits stated; critic verdict and final selection | `/experiment`, `/critique`, `/gate` |
 | G6 Freeze & submit | Model frozen by the freeze date; report and ZIP pass `/submit-check` | `/submit-check` |
 
-Plan one G4 → G5 improvement loop. A second loop needs an explicit team decision before the 2026-10-02 model freeze. (Team decision 2026-09-30: G4 may run **up to five additional bounded design iterations** — a ceiling, not a quota — each with a read rule registered before any new check; see `research/DECISIONS.md`.) After the freeze date only fixes, report, and reproducibility work are allowed. If an intervention fails, record the negative result and keep the simpler model.
+The historical real-only G4 allowance of **up to five additional bounded iterations** was exhausted and remains in `research/g4/ITERATIONS.md`; it does not restart here. This prospective synthetic-first route requires card-level approval before BUILD and approved experiment cards before execution. After the 2026-10-02 freeze only fixes, report, and reproducibility work are allowed. If complementarity or the intervention fails, record the negative result and keep the simpler supported model.
 
 ## 5. Roles
 

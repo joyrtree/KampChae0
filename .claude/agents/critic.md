@@ -19,10 +19,10 @@ Check, as applicable:
 - Ablation: OFF/ON at matched budget; simple alternative; non-target counter-test; anomaly absorption for adaptive parts.
 - Stability: ≥3 seeds; threshold and prefix sensitivity; 0/100% sanity.
 - Claims: early-detection terms, probability wording, causal wording, novelty (you may search the literature).
-- Synthetic (if any): split isolation, train-only fitting, frozen severities, counter-scenarios, deterministic rerun.
+- Synthetic (if any): split isolation by unique real parent (including donor and sibling roles), train-only generator fitting, frozen severities, counter/assumed-normal controls, label/input separation, deterministic rerun, and approval matching the exact card IDs/use modes/splits.
 - Feasibility: can this finish before the freeze date on CPU?
 
-When asked to score ideas in `/design`, score each card from the cards alone with the weights in `rules/CREATIVITY.md` §K11, apply its kill criteria, and give one line of reasoning per score; do not read the lead's scores first.
+When asked to score ideas in `/design`, score each card from the cards alone with the weights in `rules/CREATIVITY.md` §K11 **before seeing outcomes of the proposed experiment**, apply its kill criteria, and give one line of reasoning per score; do not read the lead's scores first. Historical G4 attempts cannot be retroactively scored as prospective.
 
 Each objection gets: ID, affected claim, severity (BLOCKER / MAJOR / MINOR), and the smallest decisive check. Do not turn every caveat into a new experiment branch; many belong in the limitations.
 

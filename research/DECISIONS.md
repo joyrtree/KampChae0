@@ -380,6 +380,14 @@ A005's 14/804 blank probabilities (a protocol change, for the team) · §E1 reca
 - **Next:** bounded G4 iterations → one revised G4 package → one focused critic review → team decision.
 - **Compliance rows still OPEN:** R1, T1, Z1; R4/R5 NOT YET DUE (R5 at risk).
 
+## 2026-09-30 — G4 synthetic-first harness route — team REVISE (prospective)
+
+- **Team direction:** use Track A/B synthetic conditions first because the supplied abnormal recording contains only 21 evaluable bursts in the current analysis; compare at least two existing models, test a justified ensemble, diagnose that ensemble's own failure, then test an original intervention OFF/ON. Critically adapt the existing agent/command/skill harness and preserve its useful rules. The team explicitly requested a commit and push of these harness changes.
+- **Historical status:** the completed C-UNION and five additional real-only G4 KILL results and critic review remain unchanged. The revised gate's R-D1–R-D4 recommendations were not approved as a bundle. B remains the submittable fallback. The previous D3b (Track B PLAN only/no BUILD before freeze) and D4 (no synthetic-assisted training) are superseded **as prohibitions on a future team-approved experiment**, not converted into blanket BUILD authorization. EXP-012 remains declined; G3 and the frozen evaluation protocol are unchanged.
+- **Current approval scope:** amend the harness, prepare Track A/B scenario PLAN and a focused critic review, then request one concrete card-level G4-S decision stating each ID, use mode, parent split, and bounded initial experiment scope. No generator BUILD, synthetic-assisted training, C implementation, ensemble experiment, or G5 run is approved by this entry. Each /experiment card still needs team approval; later ensemble/intervention choices require measured prerequisites and a gate decision.
+- **Evidence and claims:** synthetic siblings are grouped by parent and never independent observed faults; Track A corruption does not become a fault-positive label; Track B is generator-conditional; the supplied abnormal recording is one already-consumed, date-confounded recording. The real-only G4 C=EMPTY verdict is not relabelled as a synthetic result.
+- **Artifacts and next:** the current CLAUDE.md §4, rules/SYNTHETIC.md §S9, rules/CREATIVITY.md §K8/K11, relevant .claude commands/agents/skills, and STATE.md encode the route. Run /next only to the G4-S card gate, then await APPROVE / REVISE / BLOCK. Freeze remains 2026-10-02; submission 2026-10-04. R5 remains unvalidated.
+
 ## Entry template
 
 ### YYYY-MM-DD — G# <title>

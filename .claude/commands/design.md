@@ -1,13 +1,13 @@
 ---
-description: G2/G4 — creativity-driven pipeline design. "pass1" builds A/B/C candidates and the R2 probability plan; "pass2" designs one intervention against model B's measured failure. Blind parallel ideators diverge, the lead converges with predeclared scoring.
-argument-hint: pass1 | pass2 [extra instruction]
+description: KAMP creativity-driven design. Historical pass1/pass2 retain their meanings; ensemble designs fusion from measured existing-model errors, and intervention targets a measured ensemble failure. Blind ideators diverge; Lead and critic score independently.
+argument-hint: pass1 | pass2 | ensemble | intervention [extra instruction]
 ---
 
 Mode and instruction: $ARGUMENTS
 
-1. Check preconditions. pass1 needs a FROZEN protocol (G1). pass2 needs a failure map of model B (G4). If missing, stop and say which command comes first.
+1. Check preconditions. pass1 needs a FROZEN protocol (G1); historical pass2 needs B's failure map. Ensemble needs at least two approved existing-model runs and their paired error map on permitted development parents. Intervention needs a tested exact ensemble and its residual failure map. If missing, stop and name the required /experiment or /failure-map artifact. Do not access locked synthetic or real-report outcomes to choose a design.
 2. Follow `.claude/skills/kamp-pipeline-design/SKILL.md` for the chosen pass, applying `rules/CREATIVITY.md`:
    brief (no prior examples) → 2–3 `ideator` agents in parallel with different lens packs → cluster → predeclared scoring by lead and `critic` → refine (pitch, rivals, ≤1-day pilot).
-3. Save the proposal as `research/proposals/PIPELINE_v#.md` from `templates/PIPELINE_PROPOSAL.md` (never overwrite older versions).
-4. For pass2, attach the Track A and Track B PLAN cards required by `rules/SYNTHETIC.md` §S0 through `synthetic-data-engineer` before the G4 gate; no CSV generation. Get an independent review from `critic` (pass2: also `failure-analyst` on whether B really fails there). Respond to each material critique ID and save the revised version.
-5. At pass2 review only the G4 proposal and its named premises; do not re-audit approved G3 or generate a new G3 EXP. Run `/gate` with the revised proposal. Do not implement anything until the team approves.
+3. Save a versioned proposal under `research/proposals/` using `templates/PIPELINE_PROPOSAL.md` where applicable; never overwrite earlier Pass #2 or G4 KILL records. Include exact input run IDs, evidence class, candidate/rival cards, matched-budget comparison and freeze cost.
+4. Historical pass2 retains its Track A/B PLAN procedure and no-BUILD rule. In the prospective route `/synthetic plan` owns cards before either new design mode. For ensemble, compare component error overlap, the best component and simple fusion rival (§K8). For intervention, state the ensemble's own residual failure, insertion point, OFF/ON, simpler rival and non-target check. In every mode, save Lead and critic **independent prospective K11 raw tables** before sharing scores, get a focused `critic` review, and respond to material critique IDs.
+5. Review only the named proposal and premises; do not re-audit G3, rerun the exhausted raw-only search, or BUILD synthetic data from a design command. Run `/gate G4-M` for ensemble or `/gate G4-I` for intervention and wait for approval of exact EXP cards before implementation.

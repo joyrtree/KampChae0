@@ -5,10 +5,10 @@
 - Question (one):
 - Rubric row(s) served and report section:
 - Hypothesis `[HYPOTHESIS]` and what would falsify it:
-- Model(s) / detector(s) — one row each in results:
+- Model(s) / detector(s) — one row each in results; exact existing-component/ensemble/intervention OFF/ON run IDs where relevant:
 - Single change being tested (vs which unchanged baseline):
-- Simple alternative that could explain the same gain:
-- Data: split manifest version; bursts used per role (train / validation / selection / test):
+- Simple alternative that could explain the same gain (best component and simple fusion for an ensemble):
+- Data: split manifest version; real parent IDs/counts and generated child counts per training / development / locked synthetic evaluation role; validation and retrospective real-report blocks:
 - Evidence class: supplied real / assumed-normal / measurement corruption / hypothetical degradation; scenario lane A/B and card IDs if used:
 - Synthetic role: stress-test only / training eligible / both / none; G4 approval path and parent splits:
 - Synthetic-assisted training: yes/no; if yes, separate B_real_only / (B+C)_real_only / (B+C)_synthetic_assisted rows and state probability target:

@@ -63,7 +63,7 @@ Define success criteria. Loop until verified.
 8. The abnormal file is one recording: report "one recording, k/n bursts". — §C6
 9. 0%, 100%, zero alarms, or identical values → suspect a bug first. — §E9
 10. Stochastic models: ≥3 seeds, mean ± sd. — §E9
-11. No synthetic data before a baseline failure map exists, unless the team approves it at a gate. — `rules/SYNTHETIC.md` §S0
+11. G4 scenario PLAN follows B's failure map; BUILD requires explicit card-level team approval. — `rules/SYNTHETIC.md` §S0
 12. Earlier example designs (`references/`, `research/HYPOTHESES.md` §B) are references, not the plan; the pipeline is built from this project's data contract and failure maps. — `rules/CREATIVITY.md` §K9
 
 ## 4. Workflow And Gates
@@ -76,11 +76,11 @@ The **team is the gate authority**. Claude prepares a gate package (`/gate`) and
 | G1 Data & protocol | Data contract written; `rules/EVALUATION.md` §E1–§E5 defaults confirmed or changed and marked FROZEN | `/data-contract` |
 | G2 Pipeline v1 | Creativity Pass #1 done; A/B/C proposal with probability plan and rubric mapping; critic review answered | `/design pass1` |
 | G3 Baselines + skeleton | A and B run under the frozen protocol; R2 comparison table exists; **a Run-All notebook produces a submittable result** (safety net) | `/experiment`, `/critique` |
-| G4 Failure map + Pass #2 | B's own FP/FN/delay map; one minimal intervention C proposed against it | `/failure-map`, `/design pass2` |
-| G5 Ablation | C vs B vs simple alternative at matched budget, OFF/ON, counter-tests; critic verdict | `/experiment`, `/critique` |
+| G4 Failure map + Pass #2 | B's FP/FN/delay map, competing hypotheses and smallest discriminating check, one proposed C, Track A and Track B scenario PLAN cards (§S0); no BUILD | `/failure-map`, `/design pass2` |
+| G5 Ablation | Real-only B vs B+C and simple alternative at matched budget; approved generator audit, Track A robustness and Track B severity × prefix controls; synthetic-assisted ablation only if separately approved; critic verdict | `/experiment`, `/critique` |
 | G6 Freeze & submit | Model frozen by the freeze date; report and ZIP pass `/submit-check` | `/submit-check` |
 
-Loop G4 → G5 as long as time remains before the freeze date. After the freeze date only fixes, report, and reproducibility work are allowed. If an intervention fails, record the negative result and keep the simpler model.
+Plan one G4 → G5 improvement loop. A second loop needs an explicit team decision before the 2026-10-02 model freeze. After the freeze date only fixes, report, and reproducibility work are allowed. If an intervention fails, record the negative result and keep the simpler model.
 
 ## 5. Roles
 

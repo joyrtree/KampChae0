@@ -5,13 +5,13 @@ description: Procedure for KAMP synthetic scenarios — PLAN scenario cards (tar
 
 # KAMP Synthetic-Data Procedure
 
-Requirements: `rules/SYNTHETIC.md` (S0–S7). Check §S0 first; if it does not allow the work, stop and say why.
+Requirements: `rules/SYNTHETIC.md` (S0–S9). Check §S0 and the current G4 release decision first. PLAN follows the failure map; BUILD needs named-card approval.
 
 ## PLAN
-1. Name the question each scenario answers and the model mechanism it may favor.
-2. Choose the track (S1). Write each card with `templates/SCENARIO_CARD.md`: formula, changed and unchanged channels, severity levels and their train-normal source, seed rule, onset `t0`, virtual endpoint `t1`, minimum burst length, label meaning, and the claim it cannot support.
-3. Always pair: targeted scenario + counter-scenario + assumed-normal scenario (S4); add an absorption test for adaptive modules.
-4. Mark ESSENTIAL / RECOMMENDED / OPTIONAL with CPU cost. Submit to the lead for `/gate`.
+1. Read B's finalized real-data failure map, the competing-hypothesis diagnostic, and the proposed C. State why each scenario is needed; no card is evidence that C works.
+2. Plan at least one model-independent Track A corruption or train-normal-supported operating-change card, and one Track B target plus counter and assumed-normal controls (§S0/§S4). Each card separately declares scenario lane, §S1 evidence class, control role, and stress-test/training eligibility.
+3. Use `templates/SCENARIO_CARD.md` to predeclare source/donor splits, formula, unchanged channels, train-normal-derived severity levels, seed, onset and virtual endpoint, length filter, labels, input whitelist, kill criterion, claim limit, and CPU cost. Keep severity independent of prefix (§S8); fixed-severity first-alarm prefix is virtual timing only.
+4. Hand named cards to the lead for the G4 gate. BUILD remains forbidden until the team approves the individual cards and use modes.
 
 Candidate families from earlier work (question types, not fixed laws; strengths must be re-derived from train-normal data):
 
@@ -20,7 +20,7 @@ Candidate families from earlier work (question types, not fixed laws; strengths 
 | Normal amplitude variation | Scale current and/or vibration within train-normal inter-burst variability | Normality is an assumption; report false alarms with exposure |
 | Apparent-frequency drift of sampled current | Shift a periodic template within a burst from a train-normal reference | It is an apparent sampled-signal change, not measured speed; check seams |
 | Measurement damage | Missing mask, spike, noise, channel lag; fault label unchanged | Quality flag and abstention reported separately |
-| Electrical hypothetical degradation | Gradually disturb current periodic structure after `t0`, RMS matched | Favors any current-periodicity module; must be paired with counter-tests |
+| Electrical hypothetical degradation | Disturb current periodic structure at a fixed severity after `t0`, RMS matched | Favors any current-periodicity module; must be paired with counter-tests |
 | Vibration-only hypothetical degradation | Change AI0 or AI1 envelope/variance, current kept exactly | Verify current unchanged |
 | Combined | Independent electrical + vibration changes | Report separately |
 
@@ -28,7 +28,7 @@ Severity grid (`rules/SYNTHETIC.md` §S8): each severity level `s` is its own sc
 
 ## BUILD (approved card IDs only)
 1. Verify raw and split-manifest hashes.
-2. Implement a deterministic generator in `src/kamp/synth/` with version, formula, seed, severity, source/donor IDs, config.
+2. Implement a deterministic generator in `src/kamp/synth/` for approved card IDs and use modes only, with version, formula, seed, severity, source/donor IDs, config.
 3. Keep timestamps and burst boundaries; keep original and generated labels in separate fields; whitelist model features so scenario metadata cannot leak.
 4. Write outputs and a per-variant provenance table to `data/generated/<scenario>/`; report counts by source/split/family/severity and excluded short bursts.
 5. Rerun from config and confirm identical hashes.

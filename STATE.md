@@ -1,7 +1,7 @@
 # Project State (read first; keep under ~80 lines)
 
-Updated: 2026-09-29 — **G3 APPROVED. G4 is approved as the next gate but is explicitly NOT started,
-by team instruction.** Backbone fixed: **B**. The project is submittable from here — Run-All regenerates
+Updated: 2026-09-30 — **G3 APPROVED; G4 RELEASED by the team's approval of the scenario-PLAN amendment.**
+Backbone fixed: **B**. This release authorizes G4 PLAN and diagnostic work, not synthetic BUILD or G5. The project is submittable from here — Run-All regenerates
 the package from `data/raw/` at **118/118 deterministic over 121 files**.
 
 ## Calendar (7 days from setup to deadline — plan for one improvement loop, not several)
@@ -24,13 +24,14 @@ the package from `data/raw/` at **118/118 deterministic over 121 files**.
 | Freeze | 10-02 |
 | G6 report + `/submit-check final` | 10-03 → 10-04 |
 
-Schedule consequences: synthetic scenario PLAN is OPTIONAL while R2/R3 rows are OPEN/BLOCKED, and becomes ESSENTIAL (Track B) / RECOMMENDED (Track A) once G3 is APPROVEd with R2/R3 MET — `rules/SYNTHETIC.md` §S0/§S8, team decision 2026-09-28; if G3 slips past 09-30, Pass #2 is cut to the single riskiest-assumption pilot of the chosen intervention; R2 rows must be MET by 10-02.
+Schedule consequences: G4 is released and a minimal Track A and Track B scenario PLAN is required with the failure map and C proposal; BUILD still needs card-level G4 approval (`rules/SYNTHETIC.md` §S0). The 2026-09-30 team decision supersedes the 2026-09-28 conditional PLAN tier; if G3 slips past 09-30, Pass #2 is cut to the single riskiest-assumption pilot of the chosen intervention; R2 rows must be MET by 10-02.
 
 ## Current Stage
 
 **G3 closed — APPROVED 2026-09-29 (`research/DECISIONS.md`).**
-**G4 is the next gate and is HELD: do not run `/failure-map`, Pass #2, a C design, or a synthetic PLAN
-until the team releases it.** Approved package: `research/gates/G3_2026-09-28.md` at `9e45363`.
+**G4 is the active gate:** `/failure-map` → competing hypotheses / minimal diagnostic → `/design pass2`
+with Track A and Track B PLAN → G4 gate; stop for team decision. No generator BUILD or G5 yet.
+G3 approved package: `research/gates/G3_2026-09-28.md` at `9e45363`.
 
 ### What G3 fixed
 **Backbone: B** — normal-only Mahalanobis on the frozen 15-feature `v4`. 18/21 under the frozen n = 4
@@ -66,30 +67,31 @@ model-held-out** regime, never "blind". **No code-level test fitting** was found
 consumption, and the two stay separate in every statement. **G1 is not reopened.**
 **No development evidence about `R_LOW` exists at all.**
 
-### Two things the APPROVE did NOT settle
-1. **Threshold-order ratification was not answered.** `fit_policy_amended` continues **unchanged** as the
-   working rule; **RA-06 stays open** — the §E3 owning text is drafted but not applied, and
-   `PIPELINE_v2.md` §6.1 keeps its retrospective annotation. Do not re-run or re-word on this axis without
-   the ratification.
-2. **`rules/SYNTHETIC.md` §S0's tier is NOT triggered.** It needs G3 APPROVEd **and R2/R3 MET**; **R2c is
-   OPEN**, so synthetic work **stays OPTIONAL**. Do not read the promotion into this APPROVE.
+### Later team decisions (the 2026-09-29 G3 approval did not settle these)
+1. **N→2 ratified 2026-09-30.** The current `fit_policy_amended` results are unchanged; RA-06 is CLOSED and
+   `rules/EVALUATION.md` §E3 owns the tie-break. Other arms' order-dependent claims retain qualifiers.
+2. **G4 released 2026-09-30.** At the earlier G3 approval R2c was OPEN and §S0's conditional tier had not
+   triggered. The new team decision confirms B and closes R2c with a corrected rationale, then requires a
+   minimal Track A + Track B PLAN at G4. BUILD still awaits card-level G4 approval.
 
-### When G4 is released
+### G4 execution
 Required logic: **measured failure → competing hypotheses → discriminating check → supported hypothesis →
-C design** — never `preferred C idea → find a failure that justifies it`. The C slot is genuinely EMPTY and
+C design → Track A and Track B scenario PLAN** — never `preferred C idea → find a failure that justifies it`. The C slot is genuinely EMPTY and
 A1 is retired to ordinary-candidate status (`research/HYPOTHESES.md`). Two constraints: **miss ids 3, 8, 18
 were read at G2**, so a C built against them gains **in-sample** on those bursts and must be reported
 separately; and no hypothesis may claim development support for `R_LOW` behaviour.
 
 ### Open, carried forward
-Threshold-order ratification · RA-06 · `test_predictions.csv` still from the pre-revision path (verified
+`test_predictions.csv` still from the pre-revision path (verified
 identical for B at n = 4 across all 804 rows) · **A005** — 14/804 rows carry an alarm with no probability;
 §E5 is not silently redefined, filling it is a protocol change for the team · §E1 recall-convention wording ·
 §K9 (default: no) · `research/reviews/GOVERNANCE_NOTE_for_retro.md` — three lessons drafted, **not applied**,
 needs `/retro` · `research/reviews/HOUSEKEEPING.md` — one-line root README, no ZIP, GUI Restart-and-Run-All
 not demonstrated.
 
-**Compliance:** MET R2a, R2b, R3, R6 · OPEN R1, R2c, T1, Z1 · NOT YET DUE R4, R5.
+**Compliance:** MET R2a, R2b, R2c, R3, R6 · OPEN R1, T1, Z1 · NOT YET DUE R4, R5.
+R2c's current rationale and evidence are recorded in the 2026-09-30 `research/DECISIONS.md` entry; older
+G3 gate prose is historical and may contain superseded figures.
 
 ### Known traps — do not rediscover
 `v_2` covariance is rank 6/15 → always `np.linalg.pinv`, never `inv`. Every arm's probability is labelled
@@ -117,5 +119,5 @@ Decided from data evidence before any model exists, approved by the team once, t
 
 ## Last Gate Decision
 
-**2026-09-29 — G3 APPROVED**, with G4 explicitly held and the threshold-order ratification left
-unanswered. Full entry: `research/DECISIONS.md`.
+**2026-09-30 — N→2 ratified, B confirmed with R2c MET, G4 released and both scenario PLAN lanes required.**
+No generator BUILD or G5 authorized. Full append-only entry: `research/DECISIONS.md`.

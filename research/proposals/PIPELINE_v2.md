@@ -13,10 +13,9 @@
 > - **No block in this dataset is `untouched`.** Test 472–598 and the abnormal blocks are
 >   `retrospective/report data already consumed by design feedback`; train 0–351 and validation 352–471 are
 >   `selection/development`.
-> - §6.1's **shared-`q` threshold description is superseded** by `fit_policy_amended`, a G3 revision
->   authorized in `research/DECISIONS.md`. The owning rule text is drafted in
->   `research/reviews/threshold_order_audit.md` and will live in `rules/EVALUATION.md` §E3 once the team
->   ratifies the descent order at the G3 re-gate (RA-06).
+> - §6.1's **shared-`q` threshold description is historical and superseded**. The team ratified the
+>   current `fit_policy_amended` **N→2** tie-break on 2026-09-30 (RA-06). The operative rule is now owned by
+>   `rules/EVALUATION.md` §E3. §6.1 below stays verbatim as the G2 design record, not current instructions.
 > - Corrections to specific claims are registered append-only in
 >   `research/reviews/G3_corrections_register.md`.
 
@@ -215,6 +214,10 @@ under the full sequential policy plus a 6/120 = 5% secondary point; F1 unit = bu
 precision, recall and class ratio; abstentions count as "no alarm" and stay in the denominator.
 
 **Six under-specified items, now closed (PR-06 … PR-09, PR-11, PR-14).**
+
+> **CURRENT RULE POINTER (2026-09-30, RA-06):** The following §6.1 is the historical G2 shared-`q`
+> specification. G3's ratified headline threshold construction and N→2 tie-break are owned by
+> `rules/EVALUATION.md` §E3; do not implement the historical text below for G4.
 
 1. **Sequential policy and thresholds (PR-08).** For a decision prefix `N`, the policy checks every
    `n ∈ {2,…,N}` at which the burst is evaluable; it alarms at the first check whose score exceeds that

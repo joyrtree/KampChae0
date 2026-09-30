@@ -2,18 +2,24 @@
 
 Owner of: when and how generated data may be used. Procedure: `.claude/skills/kamp-synthetic-data/SKILL.md`. Role: `.claude/agents/synthetic-data-engineer.md`.
 
-## S0. When synthetic work may start
-- Not before G3. Scenario cards (PLAN) may be written at G4 when a measured failure of model B, or an untestable-on-real-data question from the approved proposal, needs them.
-- BUILD requires a team APPROVE at a gate for the named scenario set.
-- Synthetic work never displaces R2 work. **Tier (2026-09-28 team decision, `research/DECISIONS.md`):** if R2 or R3 rows are OPEN/BLOCKED, synthetic work stays OPTIONAL. Once G3 is APPROVEd and R2/R3 are MET, a Track B PLAN (target + counter + assumed-normal, §S4) becomes ESSENTIAL and a Track A PLAN becomes RECOMMENDED — BUILD stays gated exactly as the bullet above regardless of tier.
+## S0. G4 PLAN and approval-gated BUILD
+- After G3 approval and release of G4 by the team, the G4 package must contain a **PLAN** for both scenario lanes (§S1): at least one model-independent Track A card and a Track B target, counter, and assumed-normal set rooted in B's finalized failure map. Plan these after the real-data failure analysis and competing-hypothesis check, not before. This G4 planning requirement supersedes the conditional tier recorded on 2026-09-28; record the team's approval of this change in `research/DECISIONS.md`.
+- If R2c or another R2/R3 row remains OPEN, resolve or accurately carry its status at the G4 gate; synthetic PLAN cannot make it MET. Keep the PLAN minimal under the 2026-10-02 model freeze. Only approved cards are eligible for BUILD.
+- BUILD requires a separate, explicit team APPROVE at the G4 gate for each named card ID, its use mode (stress-test or training eligibility), and source splits. Approval of the PLAN or C alone is not BUILD approval. Real-recording evidence remains the headline, with its consumed-evidence status stated honestly.
 
-## S1. Four evidence tracks — never pooled
-| Track | Allowed meaning | Forbidden inference |
+## S1. Evidence classes and scenario lanes — never pooled
+| Evidence class | Allowed meaning | Forbidden inference |
 |---|---|---|
-| Untouched real recordings | Observed behavior in the supplied files | many independent failures; real lead time |
+| Supplied real recordings | Observed behavior in the supplied files; report/test blocks are retrospective and already consumed by design feedback (`STATE.md`) | independent untouched confirmation; many independent failures; real lead time |
 | Assumed harmless operating change | False-alarm stress test under a stated transformation | confirmed real load/speed change |
-| Measurement corruption | Sensor/data-quality robustness, incl. abstention | equipment-fault label because a sensor is damaged |
-| Hypothetical degradation | Sensitivity and virtual timing under a stated generator | real degradation law or real failure time |
+| Measurement corruption | Sensor/data-quality robustness, including quality flags and abstention | equipment-fault label because a sensor is damaged |
+| Hypothetical degradation | Sensitivity to specified injection severity and virtual timing under a generator | confirmed physical degradation law or real failure time |
+
+`Scenario lane` is independent of `Evidence class` and `Control role`:
+- **Track A — model-independent robustness:** predeclare a measurement corruption or train-normal-supported operating change without tailoring it to C. Its equipment-fault label is unchanged; report false alarms, quality flags, and abstentions separately. It tests stability under imperfect measurements, not fault recognition.
+- **Track B — fault-logic injection:** after the failure map, state a data-grounded but hypothetical structural perturbation on real normal parent bursts. Its target must have a counter and an assumed-normal control (§S4). It tests generator-conditional severity sensitivity, not a proven fault mechanism.
+
+Never pool real, Track A, and Track B into a single F1 or treat generated siblings as independent real failures. Cards record all three fields separately; the Track B assumed-normal control usually has `Evidence class: assumed harmless operating change`.
 
 ## S2. Split first, fit on train-normal
 - Use the data engineer's split manifest. Every offspring and donor stays in its parent's split.
@@ -32,7 +38,7 @@ A scenario that favors a module (e.g. current-periodicity disruption for a modul
 - Preserve timestamps and burst boundaries unless timing damage is the scenario. Never concatenate bursts across gaps into a fake degradation history.
 
 ## S6. BUILD evidence and model use
-Before anything is called "generated": scenario card, approved split/source IDs, code and config, generation command, raw and manifest hashes, per-output provenance, counts by source/split/family/severity, changed/unchanged channel checks, deterministic rerun, independent audit by `critic`. A model trained with generated positives is a separate candidate, compared against the normal-only baseline on untouched real data; its probability refers to the generator's label process.
+Before anything is called "generated": scenario card, approved split/source IDs, code and config, generation command, raw and manifest hashes, per-output provenance, counts by source/split/family/severity, changed/unchanged channel checks, deterministic rerun, independent audit by `critic`. A model trained with generated positives is a separate candidate, compared with real-only baselines on the supplied real recordings under their declared retrospective/report status (`STATE.md`); its probability refers to the generator's label process, not field failure probability.
 
 ## S7. Reporting scope
 Report by family and severity with counts and denominators; a pooled synthetic F1 is insufficient. A new seed of the same formula is not a new fault mechanism. Synthetic results never replace real-recording results as headline evidence.
@@ -54,9 +60,16 @@ Report by family and severity with counts and denominators; a pooled synthetic F
 - **Claim scope, mandatory on every Track B card:** "This scenario characterizes sensitivity to a stated
   injected severity at a fixed prefix and alarm budget. It is not evidence for the intervention; the
   intervention's evidence is the real-data OFF/ON ablation (`rules/CREATIVITY.md` K10)." Do not write
-  "detects earlier" — write "alarms at a lower injected severity at the same prefix and budget."
+  "detects earlier" about real failures — write "alarms at a lower injected severity at the same prefix
+  and budget" or report the first alarm prefix **within a fixed-severity scenario**. A virtual onset or
+  endpoint is a generator landmark, not an observed maintenance lead time.
 
-## Sources (checked 2026-09-28; ideas adapted, not copied)
+## S9. G4 PLAN minimum and G5 interpretation
+- G4 names one Track A family and a Track B target/counter/assumed-normal set. Cards freeze formula, train-normal-derived severity grid, parent/donor split, seed, onset convention, unchanged channels, model-input whitelist, use mode, paired IDs, sanity checks, and a predeclared kill criterion. A card is not a generated result.
+- At G5, evaluate the unchanged real-only B and real-only B+C at the same split, prefix policy, and normal-alarm budget first. Track A reports false alarms, quality/abstention, and exposure; Track B reports severity × prefix first-alarm rates with a denominator in each cell and controls. Synthetic-assisted B+C is a separately approved candidate with its own real-only comparison and probability meaning. No scenario targeted to C can be sole evidence of C's value.
+- Within-burst onsets may be studied only as a separately declared virtual-timing sensitivity question with sufficient pre- and post-onset samples. They do not replace §S8's independent severity × prefix grid and must never be presented as observed progression in the 0.3 s decision prefix.
+
+## Sources (ideas adapted, not copied)
 - google-research/tuning_playbook (30.3k★) — scientific/nuisance/fixed hyperparameter separation; the basis
   for keeping severity and prefix as independent axes (§S8) instead of mapping one onto the other.
 - K-Dense-AI/scientific-agent-skills (46.9k★), `experimental-design` skill — factorial design and "design
@@ -66,5 +79,8 @@ Report by family and severity with counts and denominators; a pooled synthetic F
   §S8 kill criterion treating the assumed-normal check as a precondition on reporting, not an afterthought.
 - sdv-dev/SDV (3.6k★) — synthetic-data quality reported per property, never pooled into one score;
   independent confirmation of the existing §S7 rule (no change made to §S7).
+
+- [numenta/NAB](https://github.com/numenta/NAB) (2.1k stars, checked 2026-09-30) — streaming anomaly evaluation distinguishes timing and false-positive costs. We borrow first-alarm and false-alarm exposure reporting, not NAB scoring windows or a claim of real lead time.
+- Team-supplied CATCH-RG archive (KAMP 2025, inspected for this amendment) — reliability-gated channel masking and included corruption scenario files motivate Track A; no mask, architecture, generator, or fault law is imported. This archive is a design reference, not a runtime dependency.
 
 Rationale and the file-by-file diff against the original external draft: `research/proposals/G4_SYNTHETIC_HANDOFF_v2.md`.

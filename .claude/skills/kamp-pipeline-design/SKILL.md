@@ -45,7 +45,7 @@ For the recommended idea(s):
 
 ## Step 6 — Build the proposal (`templates/PIPELINE_PROPOSAL.md`)
 - **Pass #1:** A — simple baseline with a probability output; B — strong existing model family with a CPU reproduction path, reproduced unchanged first; C — one-spoon slot marked `[HYPOTHESIS]`, chosen from the Converge record and implemented only after Pass #2 confirms B's failure. Include the §E5 probability plan for every model, imbalance handling, decision prefix, budget, rubric map, and ESSENTIAL/RECOMMENDED/OPTIONAL experiments with dates; ESSENTIAL includes the Run-All skeleton by G3.
-- **Pass #2:** one intervention with insertion point, OFF/ON matrix (§E10), target test, non-target counter-test, absorption test if adaptive, the riskiest-assumption pilot as the first experiment, and synthetic cards only if `rules/SYNTHETIC.md` §S0 allows.
+- **Pass #2:** after B's failure map, register competing hypotheses and the smallest discriminating checks before choosing one intervention. Give C an insertion point, real-only OFF/ON matrix (§E10), simpler rival, non-target counter-test, absorption test if adaptive, and a riskiest-assumption pilot. Then ask `synthetic-data-engineer` to attach the required §S0 PLAN: model-independent Track A decision matrix (one family chosen) and Track B target/counter/assumed-normal cards. The cards test robustness and generator-conditional sensitivity; they cannot select or prove C by themselves. No BUILD before the G4 gate.
 
 ## Step 7 — Critique and revision
 1. `critic` reviews the proposal (Pass #2: `failure-analyst` also confirms B fails in the named condition).

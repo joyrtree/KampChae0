@@ -9,5 +9,5 @@ Mode and instruction: $ARGUMENTS
 2. Follow `.claude/skills/kamp-pipeline-design/SKILL.md` for the chosen pass, applying `rules/CREATIVITY.md`:
    brief (no prior examples) → 2–3 `ideator` agents in parallel with different lens packs → cluster → predeclared scoring by lead and `critic` → refine (pitch, rivals, ≤1-day pilot).
 3. Save the proposal as `research/proposals/PIPELINE_v#.md` from `templates/PIPELINE_PROPOSAL.md` (never overwrite older versions).
-4. Get an independent review from `critic` (pass2: also `failure-analyst` on whether B really fails there). Respond to every critique ID and save the revised version.
-5. Run `/gate` with the revised proposal. Do not implement anything until the team approves.
+4. For pass2, attach the Track A and Track B PLAN cards required by `rules/SYNTHETIC.md` §S0 through `synthetic-data-engineer` before the G4 gate; no CSV generation. Get an independent review from `critic` (pass2: also `failure-analyst` on whether B really fails there). Respond to each material critique ID and save the revised version.
+5. At pass2 review only the G4 proposal and its named premises; do not re-audit approved G3 or generate a new G3 EXP. Run `/gate` with the revised proposal. Do not implement anything until the team approves.

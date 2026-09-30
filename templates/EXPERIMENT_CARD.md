@@ -9,12 +9,14 @@
 - Single change being tested (vs which unchanged baseline):
 - Simple alternative that could explain the same gain:
 - Data: split manifest version; bursts used per role (train / validation / selection / test):
-- Track: real / assumed-normal / measurement corruption / hypothetical degradation (scenario card IDs):
+- Evidence class: supplied real / assumed-normal / measurement corruption / hypothetical degradation; scenario lane A/B and card IDs if used:
+- Synthetic role: stress-test only / training eligible / both / none; G4 approval path and parent splits:
+- Synthetic-assisted training: yes/no; if yes, separate B_real_only / (B+C)_real_only / (B+C)_synthetic_assisted rows and state probability target:
 - Inputs and exact feature formulas; minimum prefix; undefined-case handling:
 - Decision prefix and checked prefixes; sequential policy:
 - Threshold: source (normal validation), budget, search direction, tie rule, resolution:
 - Probability layer (§E5): target, method, calibration data, prevalence:
-- Metrics with unit, numerator, denominator:
+- Metrics with unit, numerator, denominator; Track A false alarms/quality/abstention and Track B family × severity × prefix first-alarm rates with cell exposure if applicable:
 - Seeds:
 - Success criterion:
 - Rejection criterion:

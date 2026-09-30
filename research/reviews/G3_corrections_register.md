@@ -159,3 +159,7 @@ arm's**. No union of tested arms recovers any of them.
 printed a prevalence the project had measured to be wrong) where the gate package said MET. That specific
 defect is now fixed, so the gate package's compliance table is updated to reflect the fix rather than the
 disagreement.
+
+## Part 6 — RA-06 CLOSED by the team, 2026-09-30
+
+The team ratified CURRENT N→2 as the deterministic tie-break after G3 approval. The current procedure is now owned by `rules/EVALUATION.md` §E3; the historical `PIPELINE_v2.md` §6.1 has a dated pointer to it. The existing code and headline results are unchanged. Earlier PREPARED status and the six-order audit remain historical evidence. Do not interpret this procedural ratification as independent test confirmation or as a global optimum claim. See the append-only 2026-09-30 `research/DECISIONS.md` entry.

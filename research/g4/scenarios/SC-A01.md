@@ -21,7 +21,7 @@
 - Changed: sample 1 of one channel c ∈ {AI0, AI1, AI2} per run. Kept exactly: the other two channels, all other samples, timestamps, length.
 - Formula: x_c[1] ← x_c[1] + a_c(s), with a_c(s) = s × q99|Δ|_c. The amplitude is snapped before adding (AI0/AI1 `round(a, 4)`; AI2 `round(a/1.1920928955)×1.1920928955`),
   so the child stays on the canonical lattice (§D2.1) and `canonicalize()` leaves it unchanged. The sign is fixed at +. Deterministic: no seed, 1 child per parent per (c, s).
-- Severity levels: s ∈ {1, 2, 4}. s = 1 is a jump that 1 % of normal steps reach; s = 4 is clearly outside the training range (train max |Δ|: AI0 0.40, AI1 0.47, AI2 96.6).
+- Severity levels: s ∈ {1, 2, 4}. s = 1 adds a q99-sized amplitude at sample 1 **[CORRECTED 2026-09-30, team D3a: the added amplitude combines with the original step, so the resulting jump is not guaranteed to be one that exactly 1 % of unperturbed normal steps reach; no replacement figure is claimed]**; s = 4 is clearly outside the training range (train max |Δ|: AI0 0.40, AI1 0.47, AI2 96.6).
 - Grid (one per channel × budget × model): rows s ∈ {0 (parents), 1, 2, 4}; columns = cumulative first alarm **by k = 2, by k = 3, by k = 4** under the frozen policy;
   denominator **116 in every cell**. Exposure = 116 bursts × 0.3 s prefix.
 - Onset: t0 = sample 1 is the only modified sample (t1 = t0). No within-burst ramp and no severity-to-prefix mapping (§S8).

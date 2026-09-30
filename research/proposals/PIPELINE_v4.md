@@ -86,7 +86,7 @@ The rule's outcome is C = EMPTY under every option; options differ in what is re
   and the G4 check shows that on this data the earlier alarms are paid for in within-day normal false alarms."
 - **Shape check.** CATCH-RG asked "Should every sensor be trusted equally?"; ours: "Should every channel be judged
   through one averaged distance?" Measured answer so far: not without paying for it in normal-change alarms.
-- **Conclusion-first target (only if G5 passes, which DX-1 predicts it will not):** "At the same 1/120
+- **Conclusion-first target (moot: DX-1 has already established the rejection condition):** "At the same 1/120
   budget and matched within-day false-alarm rate, the channel-marginal union alarms at 0.1 s on k more bursts
   than B, with no burst lost."
 - **Rival-explanation matrix**
@@ -132,6 +132,8 @@ F1 per burst (21 + 381 pooled decisions); §E5 Platt for normal-only; abstention
 
 ## 7. G5 real-only OFF/ON plan (EXP-012 — a negative-ablation record, only if the team picks option 2)
 
+**[Team 2026-09-30: D2 DECLINED — EXP-012 will not run. Kept as the written plan of record.]**
+
 Status (G4C-05): **EXP-012 cannot make C-UNION replace B** — criterion 3 deterministically repeats DX-1
 (26/176 > 8/176). It is a record run, not an open test; its purpose would be the per-fold probability layer and
 report-block rows for the R3/R5 write-up.
@@ -152,13 +154,14 @@ No absorption test (not adaptive). Track A/B cards (below) are stress-tests, nev
 2. strictly earlier first alarm on ≥ 2 bursts outside {3, 8, 18};
 3. within-day forward **and** backward alarms ≤ B's at the same nominal budget (forward 8/176 and 22/176;
    backward 2/176 and 5/176);
-4. at a matched-or-better within-day forward rate, weakly earlier on all three counters than every B ladder rung
-   of the pre-registered EXP-011 ladder (1/120 … 24/120, `exp011_earliness_fp_frontier.csv`), with the counters
+4. weakly earlier on all three counters than every B ladder point whose within-day forward false-alarm rate is
+   **at least** C-UNION's [CORRECTED 2026-09-30, team directive; was "every B ladder rung"], taken from the pre-registered EXP-011 ladder (1/120 … 24/120, `exp011_earliness_fp_frontier.csv`), with the counters
    computed over the **18 bursts outside {3, 8, 18}** (in-sample ids shown separately);
 5. development Brier (Platt, fold mean) ≤ B's 0.0121.
 
-**Rejection:** any of 1–5 fails → record the negative result, B stays final. DX-1 already predicts failure of 3
-(26/176 > 8/176) and 4 (mixed).
+**Rejection:** any of 1–5 fails → record the negative result, B stays final. **DX-1 has already established** the
+failure of criterion 3 (26/176 > 8/176), and the rival comparison in §4c already shows criterion 4 mixed
+[CORRECTED 2026-09-30, team directive; was "predicts"].
 
 ## 8. Rubric map
 

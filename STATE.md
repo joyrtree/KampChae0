@@ -4,7 +4,7 @@ Updated: 2026-09-30 — **G4 package ready (`research/gates/G4_2026-09-30.md`); 
 Backbone fixed: **B**. This release authorizes G4 PLAN and diagnostic work, not synthetic BUILD or G5. The project is submittable from here — Run-All regenerates
 the package from `data/raw/` at **118/118 deterministic over 121 files**.
 
-## Calendar (7 days from setup to deadline — plan for one improvement loop, not several)
+## Calendar (7 days from setup to deadline — one G4→G5 loop; G4 may use ≤ 5 bounded design iterations, team 2026-09-30)
 
 | Item | Date |
 |---|---|

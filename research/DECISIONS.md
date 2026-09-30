@@ -356,6 +356,30 @@ A005's 14/804 blank probabilities (a protocol change, for the team) · §E1 reca
 - **Evidence and limits:** G3's nominal report/test blocks were already consumed by design feedback. IDs 3/8/18 have been seen; a C aimed at them is in-sample exploration. There is no `R_LOW` development evidence. Track B reports fixed-severity × prefix sensitivity and virtual alarm timing, not real physical fault progression or actual lead time. Track A sensor/operating perturbations do not become equipment-fault labels.
 - **Next:** execute the smallest G4 package before the 2026-10-02 model freeze, commit its artifacts, and stop for team APPROVE / REVISE / BLOCK. Track `test_predictions.csv`, A005, report and ZIP as open submission work, not G4 entry blockers. Compliance now: MET R2a/R2b/R2c/R3/R6; OPEN R1/T1/Z1; R4/R5 NOT YET DUE.
 
+## 2026-09-30 — G4 gate (first package, `d14ed6b`) — **D1 REVISE**, bounded design iterations authorized
+
+- **Decision (team's words):** full directive saved verbatim at `research/gates/G4_team_directive_2026-09-30.md`.
+  Summary of its decisions, in its own terms:
+  - **D1 REVISE** — "Keep G4 open for **up to five additional bounded design iterations after the completed
+    H1–H3 / C-UNION assessment**. This is a ceiling, not a quota." Supersedes the earlier one-half-day G4 loop
+    suggestion. The first G4 verdict stands: "H1–H3 did not support C-UNION, C=EMPTY under the registered
+    first-round selection rule, and no ensemble/R5 contribution has been established." Later work may propose a
+    different C but must not relabel the first-round result. Stop early when no distinct testable premise remains,
+    when a check would treat consumed evidence as fresh, or when the freeze is at risk; close with C=EMPTY, B
+    retained and an explicit R5 risk statement if nothing survives. **No C implementation and no G5.**
+  - **D2 DECLINE EXP-012.**
+  - **D3a** — SC-A01 accepted as a B-only, validation 352–471, stress-test proposal; **BUILD deferred**; correct
+    the q99 wording; present exact run scope and timing at the revised gate.
+  - **D3b** — SC-B01/B02/B03 kept as PLAN; **no Track B BUILD before the freeze**.
+  - **D4** — no synthetic-assisted training.
+  - **D5** — card thresholds accepted **only as predeclared exploratory reading rules**.
+- **Artifact decided on:** `research/gates/G4_2026-09-30.md` at `d14ed6b` with `PIPELINE_v4.md`,
+  `research/reviews/G4_critique.md`, `G4_critique_response.md`.
+- **What changed:** `CLAUDE.md` §4 and `STATE.md` calendar note carry the ≤ 5-iteration ceiling; evidence rules
+  unchanged. G3 APPROVE, N→2, RA-06, R2c rationale and backbone B unchanged.
+- **Next:** bounded G4 iterations → one revised G4 package → one focused critic review → team decision.
+- **Compliance rows still OPEN:** R1, T1, Z1; R4/R5 NOT YET DUE (R5 at risk).
+
 ## Entry template
 
 ### YYYY-MM-DD — G# <title>

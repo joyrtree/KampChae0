@@ -80,7 +80,7 @@ The **team is the gate authority**. Claude prepares a gate package (`/gate`) and
 | G5 Ablation | Real-only B vs B+C and simple alternative at matched budget; approved generator audit, Track A robustness and Track B severity × prefix controls; synthetic-assisted ablation only if separately approved; critic verdict | `/experiment`, `/critique` |
 | G6 Freeze & submit | Model frozen by the freeze date; report and ZIP pass `/submit-check` | `/submit-check` |
 
-Plan one G4 → G5 improvement loop. A second loop needs an explicit team decision before the 2026-10-02 model freeze. After the freeze date only fixes, report, and reproducibility work are allowed. If an intervention fails, record the negative result and keep the simpler model.
+Plan one G4 → G5 improvement loop. A second loop needs an explicit team decision before the 2026-10-02 model freeze. (Team decision 2026-09-30: G4 may run **up to five additional bounded design iterations** — a ceiling, not a quota — each with a read rule registered before any new check; see `research/DECISIONS.md`.) After the freeze date only fixes, report, and reproducibility work are allowed. If an intervention fails, record the negative result and keep the simpler model.
 
 ## 5. Roles
 

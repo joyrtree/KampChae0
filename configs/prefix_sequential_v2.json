@@ -1,0 +1,28 @@
+{
+  "experiment": "EXP-015-v3-source",
+  "architecture": "frozen_official_source_SYN-OVCE_15_16_tanh_single_logistic_head",
+  "source_manifest": "configs/paper_sources.json",
+  "source_training_epochs": 120,
+  "source_training_lr": 0.003,
+  "source_training_weight_decay_all_coefficients": 0.0001,
+  "source_training_dtype": "float64",
+  "training": [0, 219],
+  "reference_normal": [220, 285],
+  "development_evaluation": [286, 351],
+  "threshold_normal": [352, 411],
+  "seeds": [0, 1, 2],
+  "prefixes": [2, 3, 4],
+  "ridge_all_head_coefficients": 0.001,
+  "newton_max_iter": 60,
+  "gradient_norm_tolerance": 1e-8,
+  "mixup_lambda": 0.5,
+  "mixup_positive_mass_split": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333],
+  "failure_scale": 0.5,
+  "influence_scale": 0.5,
+  "shuffle_seed_offset": 9000,
+  "final_inference": "one_final_head_no_teacher_no_provenance",
+  "controls": {
+    "forward": {"fit": [0, 109], "reference": [110, 131], "threshold": [132, 175], "evaluation": [176, 351]},
+    "reverse": {"fit": [242, 351], "reference": [220, 241], "threshold": [176, 219], "evaluation": [0, 175]}
+  }
+}

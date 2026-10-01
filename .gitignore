@@ -6,3 +6,5 @@ __pycache__/
 .env
 # large regenerable outputs (keep provenance tables, drop bulk files if needed)
 data/generated/**/*.npy
+.cache/
+*.log

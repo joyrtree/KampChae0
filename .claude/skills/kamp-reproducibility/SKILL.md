@@ -31,6 +31,7 @@ Generated only by `main.ipynb`; the README explains every column and the probabi
 - Provide `environment.yml` (Anaconda, as the notice requires) and a matching `requirements.txt`; pin versions; record Python version; CPU only (e.g. CPU build of PyTorch) unless the team decides otherwise.
 - Verify headlessly as well as in Jupyter: `jupyter nbconvert --to notebook --execute notebooks/main.ipynb --output main_executed.ipynb` (install `jupyter`/`nbconvert` if missing). A cloud session without conda uses `requirements.txt` for the check and says so.
 - Seeds fixed and logged; results written with config hash.
+- For methods adopted from papers, read [paper-code](references/paper-code.md) before implementation: official source pin, actual runtime reuse, explicit substitutions and boundary checks precede performance runs. Merely downloading code is not reuse.
 
 ## Audit (critic runs it; G6)
 1. Fresh copy of the repo (or extracted ZIP) and fresh environment from the env file.

@@ -1,0 +1,339 @@
+{
+  "checkpoint_id": "2026-10-01_G4_primary_partial",
+  "status": "PARTIAL OBSERVATION BACKUP; NOT FULL CODE OR MODEL BACKUP",
+  "upstream_commit": "017ca1743e4b1f71c2bf49919a682aadcba4cc31",
+  "upstream_tree": "bc427dc1141cbd30a1ac7232592815396d76a645",
+  "local_snapshot_commit": "9961ff4 (isolated exported snapshot, not upstream history)",
+  "experiment": "EXP-015-v3-source",
+  "completed_observation": "Correction CLI exited 0; runtime 405.257709980011 seconds; primary results inspected before environment disconnected.",
+  "code_review": "Independent source/code readiness ACCEPT; primary result audit not performed because environment went offline.",
+  "source_pins": {
+    "LfF": {
+      "repository": "alinlab/LfF",
+      "commit": "e66796ec117ea52d2e44176055b7ef7959680a1b"
+    },
+    "CAPMix": {
+      "repository": "alsike22/CAPMix",
+      "commit": "5bac9060042ca35bdef5427267deeaea127ded38"
+    },
+    "IMPACT": {
+      "repository": "mala-lab/IMPACT",
+      "commit": "6379f43e9719a79ac982b7b31363e75bfbcae340"
+    }
+  },
+  "protocol": {
+    "features": "AI0_Vibration, AI1_Vibration, AI2_Current; timestamp excluded",
+    "fit": [
+      0,
+      219
+    ],
+    "normal_reference": [
+      220,
+      285
+    ],
+    "evaluation_normal": [
+      286,
+      351
+    ],
+    "evaluation_normal_denominator": 66,
+    "threshold_normal": [
+      352,
+      411
+    ],
+    "threshold_denominator": 60,
+    "nominal_budgets_per_120": [
+      1,
+      6
+    ],
+    "actual_calibration_caps": [
+      0,
+      3
+    ],
+    "prefixes": [
+      2,
+      3,
+      4
+    ],
+    "primary_prefix": 4,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "interpretation": "Sequential failure learning and normal-influence correction; one final detector at inference. No field health probability or real lead-time claim."
+  },
+  "normal_alarm_counts": [
+    {
+      "mode": "B-MATCHED",
+      "denominator": 66,
+      "prefix": 4,
+      "budget1": {
+        "mean": 3,
+        "sample_sd": null,
+        "min": 3,
+        "max": 3
+      },
+      "budget6": {
+        "mean": 5,
+        "sample_sd": null,
+        "min": 5,
+        "max": 5
+      }
+    },
+    {
+      "mode": "SYN-OCE",
+      "denominator": 66,
+      "prefix": 4,
+      "budget1": {
+        "mean": 3,
+        "sample_sd": 1,
+        "min": 2,
+        "max": 4
+      },
+      "budget6": {
+        "mean": 5,
+        "sample_sd": 3,
+        "min": 2,
+        "max": 8
+      }
+    },
+    {
+      "mode": "SYN-OVCE",
+      "denominator": 66,
+      "prefix": 4,
+      "budget1": {
+        "mean": 4,
+        "sample_sd": 2.645751,
+        "min": 1,
+        "max": 6
+      },
+      "budget6": {
+        "mean": 6,
+        "sample_sd": 4.358899,
+        "min": 1,
+        "max": 9
+      }
+    },
+    {
+      "mode": "SYN-OLFF",
+      "denominator": 66,
+      "prefix": 4,
+      "budget1": {
+        "mean": 5.333333,
+        "sample_sd": 5.131601,
+        "min": 1,
+        "max": 11
+      },
+      "budget6": {
+        "mean": 10,
+        "sample_sd": 2.645751,
+        "min": 8,
+        "max": 13
+      }
+    },
+    {
+      "mode": "SYN-HOFF",
+      "denominator": 66,
+      "prefix": 4,
+      "budget1": {
+        "mean": 3.666667,
+        "sample_sd": 2.309401,
+        "min": 1,
+        "max": 5
+      },
+      "budget6": {
+        "mean": 6.666667,
+        "sample_sd": 3.21455,
+        "min": 3,
+        "max": 9
+      }
+    },
+    {
+      "mode": "SYN-HCAP",
+      "denominator": 66,
+      "prefix": 4,
+      "budget1": {
+        "mean": 3.666667,
+        "sample_sd": 1.527525,
+        "min": 2,
+        "max": 5
+      },
+      "budget6": {
+        "mean": 6.333333,
+        "sample_sd": 2.886751,
+        "min": 3,
+        "max": 8
+      }
+    },
+    {
+      "mode": "SYN-HFAIL",
+      "denominator": 66,
+      "prefix": 4,
+      "budget1": {
+        "mean": 3.333333,
+        "sample_sd": 2.081666,
+        "min": 1,
+        "max": 5
+      },
+      "budget6": {
+        "mean": 7.666667,
+        "sample_sd": 3.21455,
+        "min": 4,
+        "max": 10
+      }
+    },
+    {
+      "mode": "SYN-HINF",
+      "denominator": 66,
+      "prefix": 4,
+      "budget1": {
+        "mean": 3.666667,
+        "sample_sd": 1.154701,
+        "min": 3,
+        "max": 5
+      },
+      "budget6": {
+        "mean": 7,
+        "sample_sd": 2.645751,
+        "min": 4,
+        "max": 9
+      }
+    },
+    {
+      "mode": "SYN-HSEQ",
+      "denominator": 66,
+      "prefix": 4,
+      "budget1": {
+        "mean": 3.666667,
+        "sample_sd": 1.154701,
+        "min": 3,
+        "max": 5
+      },
+      "budget6": {
+        "mean": 7.666667,
+        "sample_sd": 3.05505,
+        "min": 5,
+        "max": 11
+      }
+    },
+    {
+      "mode": "SYN-HSHUFF",
+      "denominator": 66,
+      "prefix": 4,
+      "budget1": {
+        "mean": 3.666667,
+        "sample_sd": 1.527525,
+        "min": 2,
+        "max": 5
+      },
+      "budget6": {
+        "mean": 6.333333,
+        "sample_sd": 2.886751,
+        "min": 3,
+        "max": 8
+      }
+    },
+    {
+      "mode": "SYN-HMORE",
+      "denominator": 66,
+      "prefix": 4,
+      "budget1": {
+        "mean": 3,
+        "sample_sd": 0,
+        "min": 3,
+        "max": 3
+      },
+      "budget6": {
+        "mean": 7.333333,
+        "sample_sd": 4.163332,
+        "min": 4,
+        "max": 12
+      }
+    }
+  ],
+  "primary_registered_acceptance": {
+    "constraints_pass": false,
+    "strict_normal_benefit": false,
+    "provisional_accept": false,
+    "source": "Observed call to acceptance(results.csv), not independent certification."
+  },
+  "reference_bce_delta_at_n4": {
+    "SYN-HCAP": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+    },
+    "SYN-HFAIL": {
+      "mean": -0.002109,
+      "min": -0.004468,
+      "max": -0.00017
+    },
+    "SYN-HINF": {
+      "mean": -0.042081,
+      "min": -0.044257,
+      "max": -0.040115
+    },
+    "SYN-HSEQ": {
+      "mean": -0.052959,
+      "min": -0.056055,
+      "max": -0.050116
+    },
+    "SYN-HSHUFF": {
+      "mean": 0.001098,
+      "min": 0.000372,
+      "max": 0.001754
+    },
+    "SYN-HMORE": {
+      "mean": -0.053663,
+      "min": -0.06063,
+      "max": -0.044656
+    }
+  },
+  "guard": {
+    "fallback_cells": 0,
+    "total_cells": 720,
+    "n2_total": 144,
+    "n3_total": 288,
+    "n4_total": 288,
+    "meaning": "First-order cell-risk guard was inactive on this run. Influence lowering reference BCE did not lower thresholded evaluation-normal alarms."
+  },
+  "artifact_sizes_observed": {
+    "models_json": 600846,
+    "predictions_csv_gz": 7524397,
+    "training_weights_csv_gz": 9014994,
+    "results_csv": 579771,
+    "cell_guard_csv": 61346,
+    "head_convergence_csv": 8756
+  },
+  "hashes_of_reviewed_code": {
+    "src/kamp/paper_code.py": "fe1b2860839400c7538f1a80290391eeb374f3e76ba22e3ddd09eae9773777f9",
+    "src/kamp/source_training.py": "f745b56ee48dfd6a08fb8a5119626c57364aa0500baf746314c8e65d11634f5d",
+    "src/kamp/prefix_sequential.py": "562d023f52e2b26bafc93ce9e53f4490a0937eccd9566b45a0f21cc5ed91790d",
+    "src/kamp/g4_g5_run.py": "1550f625426ea2295794ae224e664482e3ce8ba3513f574ee4bbbeed6f8c0502",
+    "src/kamp/prefix_study.py": "e2aeeb2f710e87e6c8eb7386182250af18a76f59259cf75497871eab4ee75989",
+    "configs/paper_sources.json": "b1adafe67aadd2af86f932c9440bfcafc5b1a8abc9636e2f311c2aa9234e73c2",
+    "configs/prefix_sequential_v2.json": "b6baa780bf58a86f571bf19e76bcdb7158cac61b70ca1b3769270312412fa574"
+  },
+  "unfinished": {
+    "controls": "Forward/reverse CLI started, session8621; observed progress through seed1,n4,epoch60; completion unknown.",
+    "development_close": "Not run",
+    "final_freeze": "Not run",
+    "locked_or_retrospective_candidate_read": "Not run",
+    "run_all_notebook": "Not yet written/executed",
+    "full_source_and_binary_artifact_upload": "Not yet completed"
+  },
+  "infrastructure": {
+    "confirmed_error": "409 Conflict / environment_offline: Environment is not connected",
+    "cause": "Unknown; do not label as out-of-memory without evidence."
+  },
+  "resume_actions": [
+    "Reconnect filesystem; do not silently regenerate or overwrite existing completed results.",
+    "Back up all modified/new code and existing artifacts remotely before more scientific execution.",
+    "Check controls process and saved files. If interrupted, resume the same registered configuration; no outcome-based model changes.",
+    "Independent critic audits complete grid, achieved calibration caps, pairing, reference BCE versus alarms, weak/held-family exposure.",
+    "Close development verdict; retain original G3 B if registered constraints fail.",
+    "Freeze all actual source/data dependencies and prospective EXP016 card before one locked/retrospective read.",
+    "Execute reproducibility notebook, verify raw/G3 preservation, then deliver G4/G5 commits."
+  ]
+}
+

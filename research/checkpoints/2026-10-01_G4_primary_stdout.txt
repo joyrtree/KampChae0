@@ -1,0 +1,36 @@
+{
+  "constraints_pass": false,
+  "strict_normal_benefit": false,
+  "provisional_accept": false,
+  "note": "No severity-search branch; use the predeclared strict-normal-gain route."
+}
+     rival           family  severity  budget  onset                   check     hseq  rival_rate    delta  passed  control
+  SYN-HCAP all_channel_gain      0.02       6      1 normal_risk_nonincrease 0.129944    0.112994 0.016949   False    False
+  SYN-HCAP           normal      0.00       6      1 normal_risk_nonincrease 0.116162    0.095960 0.020202   False    False
+ SYN-HFAIL all_channel_gain      0.02       6      1 normal_risk_nonincrease 0.129944    0.118644 0.011299   False    False
+ SYN-HFAIL           normal      0.00       1      1 normal_risk_nonincrease 0.055556    0.050505 0.005051   False    False
+  SYN-HINF all_channel_gain      0.02       1      1 normal_risk_nonincrease 0.062147    0.056497 0.005650   False    False
+  SYN-HINF           normal      0.00       6      1 normal_risk_nonincrease 0.116162    0.106061 0.010101   False    False
+SYN-HSHUFF all_channel_gain      0.02       6      1 normal_risk_nonincrease 0.129944    0.112994 0.016949   False    False
+SYN-HSHUFF           normal      0.00       6      1 normal_risk_nonincrease 0.116162    0.095960 0.020202   False    False
+ SYN-HMORE all_channel_gain      0.02       1      1 normal_risk_nonincrease 0.062147    0.050847 0.011299   False    False
+ SYN-HMORE all_channel_gain      0.02       6      1 normal_risk_nonincrease 0.129944    0.118644 0.011299   False    False
+ SYN-HMORE           normal      0.00       1      1 normal_risk_nonincrease 0.055556    0.045455 0.010101   False    False
+ SYN-HMORE           normal      0.00       6      1 normal_risk_nonincrease 0.116162    0.111111 0.005051   False    False
+  SYN-OVCE all_channel_gain      0.02       6      1 normal_risk_nonincrease 0.129944    0.101695 0.028249   False    False
+  SYN-OVCE           normal      0.00       6      1 normal_risk_nonincrease 0.116162    0.090909 0.025253   False    False
+head convergence columns ['detector', 'seed', 'prefix', 'normal_parents', 'reference_normal_parents', 'positive_mass', 'fit_start', 'fit_end', 'reference_start', 'reference_end', 'reference_bce', 'uniform_reference_bce', 'delta_reference_bce', 'iterations', 'gradient_norm', 'objective', 'min_hessian_eigenvalue']
+                mean       min       max
+detector                                
+SYN-HCAP    0.000000  0.000000  0.000000
+SYN-HFAIL  -0.001091 -0.012410  0.013239
+SYN-HINF   -0.043397 -0.053769 -0.028405
+SYN-HMORE  -0.066468 -0.125248 -0.037877
+SYN-HOFF    0.339473  0.177340  0.436067
+SYN-HSEQ   -0.055270 -0.068465 -0.034030
+SYN-HSHUFF  0.000159 -0.001106  0.001754
+cell_guard columns ['family', 'severity', 'sign', 'onset', 'mixup_depth', 'visible_rows', 'guard_fallback', 'predicted_risk_delta_before', 'predicted_risk_delta_after', 'seed', 'prefix']
+            family  severity  sign  onset mixup_depth  visible_rows  guard_fallback  predicted_risk_delta_before  predicted_risk_delta_after  seed  prefix
+AI1_constant_shift      0.25    -1      1       input           211           False                    -0.000964                   -0.000964     0       2
+AI1_constant_shift      0.25    -1      1      latent           211           False                    -0.000960                   -0.000960     0       2
+

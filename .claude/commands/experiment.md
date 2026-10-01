@@ -13,3 +13,5 @@ Experiment: $ARGUMENTS
 6. Report to the team in Korean: what ran, the one-row-per-detector table, the comparison against the pre-written criteria, and the suggested next command (`/critique`, `/failure-map`).
 
 7. For prospective G4, require the approved card's exact version, tuning budget, output contract and input hashes. Return canonical per-case outputs and `templates/G4_HANDOFF.md`; do not reuse an old approval/review after a material card/config change. Paired analysis must not silently intersect away missing cases.
+
+8. Before implementing a paper-based method, follow `kamp-reproducibility/references/paper-code.md`: inspect and pin official code, directly exercise reused symbols, record changes and derivative/adapter checks. If only a proxy was run, name it accordingly and keep its verdict separate. Current user-authorized G4/G5 scope is `research/g4/EXECUTION_SCOPE_2026-10-01.md`; authorization is not a scientific acceptance verdict.

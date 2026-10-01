@@ -1,5 +1,13 @@
 # Project State (read first; keep under ~80 lines)
 
+## Latest update — 2026-10-01 (supersedes the historical PLAN-only status below)
+
+The user's direct instruction authorizes bounded G4/G5 execution and commit/push: research/g4/EXECUTION_SCOPE_2026-10-01.md. Latest preference prioritizes normal loss within feasible early detection, with FP/FN safeguards: research/g4/OBJECTIVE_PRIORITY_2026-10-01.md. G3/raw/COMPETITION and frozen threshold policy remain unchanged. Scientific success and human gate acceptance are not inferred.
+
+EXP013 baseline reproduction23/23 passed; EXP014 initial paper-equation adaptation failed and is retained separately from actual official-source reuse. EXP015-v3's first primary run completed and was observed to fail its original alarm-first gate, while lowering reference BCE. An environment outage restored an older snapshot and lost that run's model/prediction files; observed summaries and incomplete status are in research/checkpoints/. Source/pinned-code bootstrap and runtime have been restored; identical rerun follows another source checkpoint and fresh independent readiness review. No G5 candidate scores have been read.
+
+Remote source checkpoint:84be3c754b31a6ec842f5f794a67f9d21812be9e on kampye;38 source/design files, complete upstream tree preserved. Latest source fixes/new assessments and recovered outputs require subsequent checkpoints. B is still the submission fallback; a loss-first research preference does not certify field health probabilities or novelty. Historical sections below are preserved verbatim.
+
 Updated: 2026-09-30 — **Team REVISE of the revised G4 recommendation: synthetic-first G4-S PLAN is active; next stop is the named-card BUILD/use-mode/split gate.** The earlier revised gate package remains a historical real-only finding (`research/gates/G4_2026-09-30_rev2.md`).
 Backbone fallback fixed: **B**. This authorization changes the prospective harness route and permits PLAN/critique, not synthetic BUILD, unapproved experiments, or G5. The project is submittable from here — Run-All regenerates
 the package from `data/raw/` at **118/118 deterministic over 121 files**.

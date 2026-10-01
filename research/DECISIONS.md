@@ -407,3 +407,12 @@ A005's 14/804 blank probabilities (a protocol change, for the team) · §E1 reca
 - Next experiment(s) approved, with success / rejection criteria:
 - Result that would reverse this decision:
 - Compliance rows still OPEN:
+
+## 2026-10-01 — Direct execution/push authorization, sequential design and backups
+
+- User direction: "깃에 g4,g5 푸쉬해"; "논문에 연결된 깃허브 코드 ... 가져다가 변형해서 써"; "중간중간 백업하면서 작업해". The latest execution request supersedes prior PLAN-only stops for the scope recorded in research/g4/EXECUTION_SCOPE_2026-10-01.md; G3/raw/frozen protocol and historical killed families remain protected.
+- Implement source-backed failure learning followed by guarded correction and one final detector. Do not equate two concurrent prediction outputs with the requested sequential information transfer. Three fixed seeds and component/shuffle/extra-normal ablations compare the actual connections.
+- EXP013 reproduced G3; EXP014's handwritten equation adaptation is a preserved failed initial interpretation, not a published-LfF refutation. EXP015 uses pinned original GCE/EMA/class-normalized ratio, CAPMix tensor interpolation and IMPACT HVP code through explicit adapters; no full original-model parity or novelty is claimed.
+- The first EXP015 primary run's alarm-first constraints failed in observed outputs. The execution environment then restored an earlier snapshot; completed coefficients/prediction files from that run are missing. Record this loss explicitly, back up recovered source, restore reviewed fixes and rerun the same configuration. Do not silently fabricate recovered outputs or choose new hyperparameters.
+- Latest user metric priority: normal loss first within feasible early detection, FP/FN secondary, without excessive focus on one metric. research/g4/OBJECTIVE_PRIORITY_2026-10-01.md records this as post-observation. Original alarm-first registration/result is unchanged; reference loss is guidance-only; assess held evaluation loss on shared causal-prefix IDs and keep weak/held-family safeguards. No new human performance APPROVE is fabricated.
+- Intermediate remote source checkpoint84be3c754b31a6ec842f5f794a67f9d21812be9e preserves the whole upstream tree and38 source/design files. Corrected source and every completed subsequent stage must be checkpointed before proceeding. G5 locked/retrospective reads remain frozen-candidate diagnostics, never a new search/independent real-failure confirmation.

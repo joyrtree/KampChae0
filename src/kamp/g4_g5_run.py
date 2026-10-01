@@ -43,11 +43,13 @@ def run_correction():
     base,hist=train_source_models(frames,mt,vt)
     heads,audit,cells,convergence=train_sequential(base,frames,mt,vt)
     models={**base,**heads}
+    # Save completed training before any larger evaluation materialization.
+    save_training(OUT,models,hist,audit,cells,convergence,{'phase':'development','fit':[0,219],
+                    'reference':[220,285],'evaluation':[286,351],'threshold':[352,411]})
+    print('TRAINING ARTIFACTS SAVED',flush=True)
     md,vd=load_cases('dev');md=normalize_metadata(md)
     keep=md.parent_burst.between(286,351).to_numpy()
     evaluate(models,frames,md.loc[keep].reset_index(drop=True),vd[keep],outdir=OUT,report_range=(286,351),config_hash=config_hash())
-    save_training(OUT,models,hist,audit,cells,convergence,{'phase':'development','fit':[0,219],
-                    'reference':[220,285],'evaluation':[286,351],'threshold':[352,411]})
     (OUT/'source_checks.json').write_text(json.dumps(prepare_sources(),indent=2)+'\n')
     (OUT/'runtime.json').write_text(json.dumps({'seconds':time.time()-start,'phase':'correction'},indent=2)+'\n')
     print('CORRECTION CLOSED',flush=True)
@@ -64,12 +66,13 @@ def run_controls():
         heads,audit,cells,convergence=train_sequential(base,frames,mt,vt,
             fit_range=tuple(scope['fit']),reference_range=tuple(scope['reference']))
         models={**base,**heads}
+        save_training(out,models,hist,audit,cells,convergence,{'phase':'chronological_control',**scope})
+        print(f'{name} TRAINING ARTIFACTS SAVED',flush=True)
         report=range(scope['evaluation'][0],scope['evaluation'][1]+1)
         md,vd,_=generate_for_parents(fit,report,include_held=True)
         md=normalize_metadata(md);md['role']='development'
         evaluate(models,frames,md,vd,bounds=tuple(scope['threshold']),outdir=out,
                  report_range=tuple(scope['evaluation']),config_hash=config_hash())
-        save_training(out,models,hist,audit,cells,convergence,{'phase':'chronological_control',**scope})
         (out/'generator_parameters.json').write_text(json.dumps(params,indent=2)+'\n')
         (out/'runtime.json').write_text(json.dumps({'seconds':time.time()-start},indent=2)+'\n')
         outputs.append(name)
@@ -79,7 +82,31 @@ def run_controls():
 
 def acceptance(results,control=False):
     """Registered per-cell checks on parent-then-seed means, never child pooling."""
-    r=results[results.prefix.eq(4)].copy()
+    full=results.copy()
+    full['mode']=full.detector.str.replace(r'\.s[0-9]+$','',regex=True)
+    required=['SYN-OCE','SYN-OVCE','SYN-OLFF']+list(HEAD_MODES)
+    grid=[]
+    for family in ('AI2_constant_shift','AI1_constant_shift'):
+        grid.extend((family,s,1,onset) for s in (.25,.5,1.,2.) for onset in (1,3))
+    grid.extend(('AI0_localized_sample3_shift',s,1,3) for s in (.25,.5,1.,2.))
+    grid.extend([('all_channel_gain',.02,0,1),('normal',0.,0,1)])
+    coverage=['family','severity','label','onset','prefix','budget']
+    expected={(family,s,label,onset,n,b) for family,s,label,onset in grid for n in NS for b in (1,6)}
+    for mode in required:
+        got=full[full['mode'].eq(mode)]
+        if set(got.seed)!=set((0,1,2)):raise ValueError('missing stochastic seed coverage: '+mode)
+        for seed in (0,1,2):
+            g=got[got.seed.eq(seed)]
+            identities=list(g[coverage].itertuples(index=False,name=None))
+            if len(identities)!=len(set(identities)) or set(identities)!=expected:
+                raise ValueError('missing/duplicated required target/counter grid: '+mode)
+            if not np.isfinite(g.parent_mean_alarm).all() or not g.parent_mean_alarm.between(0,1).all():
+                raise ValueError('undefined acceptance rate')
+            if (g[['children','unique_parents']]<=0).any().any():raise ValueError('empty acceptance exposure')
+    grouped=full[full['mode'].isin(required)].groupby(coverage)
+    if (grouped.children.nunique()!=1).any() or (grouped.unique_parents.nunique()!=1).any():
+        raise ValueError('mismatched detector/seed exposure')
+    r=full[full.prefix.eq(4)].copy()
     r['mode']=r.detector.str.replace(r'\.s[0-9]+$','',regex=True)
     keys=['family','severity','budget','label','onset']
     means=r.groupby(['mode']+keys,dropna=False).parent_mean_alarm.mean().reset_index()
@@ -114,7 +141,7 @@ def paired(out,role):
     """Use the repository's shared helper with exact coverage; separate onsets."""
     spec=importlib.util.spec_from_file_location('shared_paired',ROOT/'scripts'/'g4_paired_errors.py')
     module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
-    p=pd.read_csv(out/'predictions.csv.gz');all_rows=[]
+    p=pd.read_csv(out/'predictions.csv.gz',usecols=list(module.REQUIRED)+['seed','onset']);all_rows=[]
     for seed in (0,1,2):
         keep=p.seed.eq(seed)|p.detector.eq('B-MATCHED.s0')
         selected=p[keep]
@@ -152,6 +179,13 @@ def freeze_final():
     paths=['configs/paper_sources.json','configs/prefix_sequential_v2.json','research/experiments/EXP-015/card.md',
            'src/kamp/paper_code.py','src/kamp/source_training.py','src/kamp/prefix_sequential.py','src/kamp/g4_g5_run.py',
            'results/g4/sequential_v3/models.json','results/g4/sequential_v3/development_verdict.json']
+    # Include every executable/source and raw-input dependency, not just adapters.
+    paths=sorted(set(paths+[
+        str(p.relative_to(ROOT)) for p in (ROOT/'src'/'kamp').rglob('*.py')]+[
+        str(p.relative_to(ROOT)) for p in (ROOT/'data'/'raw').rglob('*') if p.is_file()]+[
+        'scripts/g4_paired_errors.py','research/experiments/EXP-016/card.md',
+        'research/g4/OBJECTIVE_PRIORITY_2026-10-01.md',
+        'data/generated/prefix_v1/config.json','data/generated/prefix_v1/scenario_manifest.json']))
     manifest={'experiment':'EXP-016','development_verdict':verdict,'all_fixed_candidates_read':True,
         'no_new_fit_or_selection_after_read':True,'real_status':'already-consumed retrospective one abnormal recording',
         'locked_synthetic_threshold':'normal352–411 only; locked parent labels not used for threshold',

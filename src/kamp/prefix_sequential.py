@@ -115,7 +115,8 @@ def prepared_positives(fit,bias_fit,meta,values,n):
     if teacher is None:raise ValueError('GCE state required only during construction')
     def th(X):return teacher.forward((X-bias_fit['mu'])/bias_fit['sd'])
     z1,h1=th(X1);z0,h0=th(X0);zm,_=th(Xm)
-    zl=((h0+h1)*.5)@teacher.params[2]+teacher.params[3]
+    hl,_=paired_mixup(h1,h0)
+    zl=hl@teacher.params[2]+teacher.params[3]
     teacher_loss=bce_logits(np.r_[z1,zm,zl],y)
     base=vis.astype(float)/(6*len(m))
     return A,y,base,mm,teacher_loss
@@ -195,7 +196,11 @@ def train_sequential(base_models,frames,meta,values,fit_range=(0,219),reference_
                 if mode=='SYN-HCAP':theta,info=uniform,diag
                 else:theta,_,info=solve_head(aa,yy,ww)
                 models.setdefault((mode,seed),{})[n]=with_head(fit,theta)
+                reference_bce=float(bce_logits(Ar@theta,np.zeros(len(Ar))).mean())
+                uniform_reference_bce=float(bce_logits(Ar@uniform,np.zeros(len(Ar))).mean())
                 convergence.append(dict(detector=mode,seed=seed,prefix=n,normal_parents=len(A0),
                     reference_normal_parents=len(Ar),positive_mass=float(ww[len(A0):].sum()) if mode!='SYN-HMORE' else float(wp.sum()),
-                    fit_start=fit_range[0],fit_end=fit_range[1],reference_start=reference_range[0],reference_end=reference_range[1],**info))
+                    fit_start=fit_range[0],fit_end=fit_range[1],reference_start=reference_range[0],reference_end=reference_range[1],
+                    reference_bce=reference_bce,uniform_reference_bce=uniform_reference_bce,
+                    delta_reference_bce=reference_bce-uniform_reference_bce,**info))
     return models,pd.concat(audits,ignore_index=True),pd.concat(cells,ignore_index=True),pd.DataFrame(convergence)

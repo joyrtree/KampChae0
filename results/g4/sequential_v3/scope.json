@@ -1,0 +1,20 @@
+{
+  "config_hash": "b6baa780bf58a86f571bf19e76bcdb7158cac61b70ca1b3769270312412fa574",
+  "phase": "development",
+  "fit": [
+    0,
+    219
+  ],
+  "reference": [
+    220,
+    285
+  ],
+  "evaluation": [
+    286,
+    351
+  ],
+  "threshold": [
+    352,
+    411
+  ]
+}

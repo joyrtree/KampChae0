@@ -151,6 +151,8 @@ def acceptance(results,control=False):
 
 def paired(out,role):
     """Use the repository's shared helper with exact coverage; separate onsets."""
+    from kamp.artifact_storage import restore_file
+    restore_file(out/'predictions.csv.gz')
     spec=importlib.util.spec_from_file_location('shared_paired',ROOT/'scripts'/'g4_paired_errors.py')
     module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
     p=pd.read_csv(out/'predictions.csv.gz',usecols=list(module.REQUIRED)+['seed','onset']);all_rows=[]

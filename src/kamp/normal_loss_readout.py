@@ -13,6 +13,9 @@ from kamp.prefix_sequential import load_models,HEAD_MODES
 from kamp.features import FEATURE_COLS
 
 def summarize(out,scope,model_out=None,evaluation_range=None):
+    from kamp.artifact_storage import restore_file
+    prediction_file=Path(out)/'predictions.csv.gz'
+    if Path(str(prediction_file)+'.parts/manifest.json').exists():restore_file(prediction_file)
     model_out=Path(model_out or out)
     contract=json.loads((model_out/'scope.json').read_text())
     bounds=evaluation_range or contract['evaluation']

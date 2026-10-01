@@ -1,0 +1,92 @@
+{
+  "budgets": [
+    1,
+    6
+  ],
+  "config_hash": "22bcd90ff823c337d251238244e79e275364d152bd22ac2b75432aa28b54f771",
+  "control_driver": "original _score_region B wrapper",
+  "decision_prefix": 4,
+  "experiment": "EXP-013",
+  "historical_score_sha256": "61e368ec0a091dc3ea142cf67f35faca66b2c240912c4539c107d40d12576859",
+  "input_hashes": {
+    "data/raw/outlier_data.csv": "9fad8c238e63dba3257d8be32a32362548955c772171a95c0d2af61b0435ed2e",
+    "data/raw/press_data_normal.csv": "f2d61cb3b3108f49a3305d2966b3a31f26942ac8af8ffc9eb531b432b945b0a7"
+  },
+  "model": "original kamp.exp004_failure_readout.ModelB",
+  "normal_controls": {
+    "backward_fit_late_report_early": {
+      "fit": [
+        220,
+        351
+      ],
+      "report": [
+        0,
+        175
+      ],
+      "text": "fit on normal 220-351 (132 bursts), threshold on held-out normal 176-219 (44 bursts), report on normal 0-175 (176 bursts)",
+      "thr": [
+        176,
+        219
+      ]
+    },
+    "forward_fit_early_report_late": {
+      "fit": [
+        0,
+        131
+      ],
+      "report": [
+        176,
+        351
+      ],
+      "text": "fit on normal 0-131 (132 bursts), threshold on held-out normal 132-175 (44 bursts), report on normal 176-351 (176 bursts)",
+      "thr": [
+        132,
+        175
+      ]
+    }
+  },
+  "nuisance_tuning_budget": 0,
+  "policy_prefixes": [
+    2,
+    3,
+    4
+  ],
+  "report_abnormal": [
+    0,
+    20
+  ],
+  "report_normal": [
+    472,
+    598
+  ],
+  "scientific_change": "none; unchanged G3 B",
+  "score_driver": "original kamp.exp004_failure_readout.score_all",
+  "score_tolerance": {
+    "atol": 1e-07,
+    "rtol": 1e-08
+  },
+  "seed": 0,
+  "source_hashes": {
+    "data/processed/split_manifest_v1.csv": "214cbfe2b5f3d5c57af318797749f27f8cfe25af1ad1c913966effa021cbde10",
+    "research/experiments/EXP-013/card.md": "5f6ff63546b74aadf67ea20b3186314104dcf72677cca9be30936f6dcf2790e8",
+    "research/g4/EXECUTION_SCOPE_2026-10-01.md": "bdce7f195b9d4522268d92f539d5c4dd57035da5a751374a7cacc1e2f64245e3",
+    "src/kamp/data_audit.py": "989ead5b31b764e3189364419e38ebc3835c0c0cf396b16a2218179fe1b11b7b",
+    "src/kamp/exp001_pipeline.py": "ebbe7a46b28c5674e0ec26e81b155fcccf55d2dea3d99f388b16162e4228158e",
+    "src/kamp/exp003_r2_table.py": "40238929a2a9a88fbf3d88521a49cb53cb345f1ace8db5164877aa8355f23bbf",
+    "src/kamp/exp003b_r2_table_revised.py": "ee4fc57ac614f8acbe330731dfe8a7368ee02ccf896c1cc0923f8275595b534e",
+    "src/kamp/exp004_failure_readout.py": "0be0906b105fa7fc380d05f0ba45ad29d0ca230292e81352c1566387b0355553",
+    "src/kamp/exp010_robustness.py": "013454b77e40fa78960ea24605e5b50305ce77b66c53cc3bc1f13e002a3f708f",
+    "src/kamp/features.py": "757491eb3cf7e599b1182be7b6b0cdff5488eab1d339d77332a23d66a3c67fe1",
+    "src/kamp/g4_baseline_check.py": "ef228df12009f7f970d92d580a52148953a5567f0a478a48f0219068074b3e28"
+  },
+  "stochastic": false,
+  "threshold_rule": "original fit_policy_amended; default N-to-2",
+  "train_normal": [
+    0,
+    351
+  ],
+  "validation_normal": [
+    352,
+    471
+  ]
+}

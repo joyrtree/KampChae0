@@ -1,0 +1,7 @@
+recording,prefix_n,n_bursts,features_identical_after_future_erased,max_abs_diff
+normal,2,599,True,0.0
+abnormal,2,21,True,0.0
+normal,3,599,True,0.0
+abnormal,3,21,True,0.0
+normal,4,599,True,0.0
+abnormal,4,21,True,0.0

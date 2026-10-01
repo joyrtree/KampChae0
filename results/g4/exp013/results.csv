@@ -1,0 +1,7 @@
+run_id,detector,budget,evidence,abnormal_exposure,tp,fn,normal_exposure,fp,tn,f1,threshold_exposure,threshold_alarms,first_n2,first_n3,first_n4,no_alarm,config_hash,unit,policy_abstentions
+primary_budget1,B_G3_unchanged,1,retrospective_real,21.0,18.0,3.0,127,0,127,0.9230769230769231,120,1,12.0,4.0,2.0,3.0,22bcd90ff823c337d251238244e79e275364d152bd22ac2b75432aa28b54f771,burst,
+primary_budget6,B_G3_unchanged,6,retrospective_real,21.0,18.0,3.0,127,0,127,0.9230769230769231,120,6,12.0,4.0,2.0,3.0,22bcd90ff823c337d251238244e79e275364d152bd22ac2b75432aa28b54f771,burst,
+forward_fit_early_report_late_budget1,B_original_normal_control,1,within_day_development,,,,176,8,168,,44,0,,,,,22bcd90ff823c337d251238244e79e275364d152bd22ac2b75432aa28b54f771,burst,2.0
+forward_fit_early_report_late_budget6,B_original_normal_control,6,within_day_development,,,,176,22,154,,44,2,,,,,22bcd90ff823c337d251238244e79e275364d152bd22ac2b75432aa28b54f771,burst,2.0
+backward_fit_late_report_early_budget1,B_original_normal_control,1,within_day_development,,,,176,2,174,,44,0,,,,,22bcd90ff823c337d251238244e79e275364d152bd22ac2b75432aa28b54f771,burst,2.0
+backward_fit_late_report_early_budget6,B_original_normal_control,6,within_day_development,,,,176,5,171,,44,2,,,,,22bcd90ff823c337d251238244e79e275364d152bd22ac2b75432aa28b54f771,burst,2.0

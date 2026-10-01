@@ -1,0 +1,5 @@
+role,child_count,unique_parent_count,finite_signals,canonical_idempotence,exact_formula,control_channels_exact,pre_onset_exact,onset3_prefix2_exact,timestamps_exact,original_labels_separate,coverage_complete,excluded_short_parent_count
+train,6752,211,True,True,True,True,True,True,True,True,True,9
+dev,5043,123,True,True,True,True,True,True,True,True,True,9
+budget,2337,57,True,True,True,True,True,True,True,True,True,3
+locked,2419,59,True,True,True,True,True,True,True,True,True,1

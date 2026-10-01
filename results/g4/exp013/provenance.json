@@ -1,0 +1,56 @@
+{
+  "config_hash": "22bcd90ff823c337d251238244e79e275364d152bd22ac2b75432aa28b54f771",
+  "historical_score_sha256": "61e368ec0a091dc3ea142cf67f35faca66b2c240912c4539c107d40d12576859",
+  "inputs": {
+    "data/processed/split_manifest_v1.csv": "214cbfe2b5f3d5c57af318797749f27f8cfe25af1ad1c913966effa021cbde10",
+    "research/experiments/EXP-013/card.md": "5f6ff63546b74aadf67ea20b3186314104dcf72677cca9be30936f6dcf2790e8",
+    "research/g4/EXECUTION_SCOPE_2026-10-01.md": "bdce7f195b9d4522268d92f539d5c4dd57035da5a751374a7cacc1e2f64245e3",
+    "src/kamp/data_audit.py": "989ead5b31b764e3189364419e38ebc3835c0c0cf396b16a2218179fe1b11b7b",
+    "src/kamp/exp001_pipeline.py": "ebbe7a46b28c5674e0ec26e81b155fcccf55d2dea3d99f388b16162e4228158e",
+    "src/kamp/exp003_r2_table.py": "40238929a2a9a88fbf3d88521a49cb53cb345f1ace8db5164877aa8355f23bbf",
+    "src/kamp/exp003b_r2_table_revised.py": "ee4fc57ac614f8acbe330731dfe8a7368ee02ccf896c1cc0923f8275595b534e",
+    "src/kamp/exp004_failure_readout.py": "0be0906b105fa7fc380d05f0ba45ad29d0ca230292e81352c1566387b0355553",
+    "src/kamp/exp010_robustness.py": "013454b77e40fa78960ea24605e5b50305ce77b66c53cc3bc1f13e002a3f708f",
+    "src/kamp/features.py": "757491eb3cf7e599b1182be7b6b0cdff5488eab1d339d77332a23d66a3c67fe1",
+    "src/kamp/g4_baseline_check.py": "ef228df12009f7f970d92d580a52148953a5567f0a478a48f0219068074b3e28"
+  },
+  "output_sha256": {
+    "research/experiments/EXP-013/README.md": "281a58be581c38eedada2cc9c759cc9eedf06a8f4e55e5dda84ef7cfdfe02998",
+    "results/g4/exp013/causality_checks.csv": "edb5b82de42414503249b485d40f9e653b506c251495a3bc6f0aea20f86e44b7",
+    "results/g4/exp013/checks.csv": "3fe1dba2b29b5765185157388090bc3b4d4d90ecbff53e1bdd09eeda7a2662ec",
+    "results/g4/exp013/config.json": "e66011b5e8aa968d6c8fd4a99da1a9ffea026585e11299cafe3c5756b0f6d530",
+    "results/g4/exp013/fit_diagnostics.csv": "12d836f4d4dd4d67ad13afc0dc676983270da3b09cb4128ac31911fd050907d8",
+    "results/g4/exp013/leakage_checks.csv": "31a424845406f4f14414bc2a093f94b385baebe823d759bc27a86df575daf69c",
+    "results/g4/exp013/normal_controls_predictions.csv": "f3ad478785dde65fbeec2052df97fbc96ff0b68edd468456d3c3f5360c9ed558",
+    "results/g4/exp013/normal_controls_scores.csv": "541ad0c5a09ca7bdf97186699137af99d29fcb90caa9a208d637b6338bd07af8",
+    "results/g4/exp013/policy_predictions.csv": "2eed225463609a45b46ff484f9b2bfad4fd09d47c72d241eb8b7dccd2bc831d3",
+    "results/g4/exp013/predictions.csv": "c6aa09129da13160b83a3c2011be2c1672974567f9e3e1acdc8a0b482c104448",
+    "results/g4/exp013/probabilities.csv": "3a3631581ca01a57f7d1be800c4e28f456a33b839e70c716af6f65eb2e57bafd",
+    "results/g4/exp013/raw_hash_checks.csv": "49aef406c106cb9f9bc2e06628e7299d4215df7442a16464db8440705b639bd5",
+    "results/g4/exp013/reliability.csv": "58adab5770bf9552f0155730174bc508b1681aef8df8f446e2fc44f0fddf635e",
+    "results/g4/exp013/results.csv": "9eee8c36cb731b6d95b83281c7e80bb1c5ea9322c1afa51665b975987a34281c",
+    "results/g4/exp013/score_comparison.csv": "746c12752bd4271eeeb683283fd7de79e8e213a739a5fda69135b260357da441",
+    "results/g4/exp013/scores.csv": "61e368ec0a091dc3ea142cf67f35faca66b2c240912c4539c107d40d12576859",
+    "results/g4/exp013/summary.json": "6c68224203def3575f215cdf5907c2429d48793b329e2153d75e80a85003cc3c",
+    "results/g4/exp013/threshold_policies.json": "b0c4ee344d195c6f5496748af8ead30862117fdc880eb1f6d0596a82b00910e5",
+    "results/g4/exp013/thresholds.csv": "fb2faa3d77a3920969b4fa3a19aac46181176aa77f59e5baee8c702b77df789a"
+  },
+  "raw": [
+    {
+      "bytes": 1211960,
+      "expected_bytes": 1211960,
+      "expected_sha256": "f2d61cb3b3108f49a3305d2966b3a31f26942ac8af8ffc9eb531b432b945b0a7",
+      "passed": true,
+      "path": "data/raw/press_data_normal.csv",
+      "sha256": "f2d61cb3b3108f49a3305d2966b3a31f26942ac8af8ffc9eb531b432b945b0a7"
+    },
+    {
+      "bytes": 38823,
+      "expected_bytes": 38823,
+      "expected_sha256": "9fad8c238e63dba3257d8be32a32362548955c772171a95c0d2af61b0435ed2e",
+      "passed": true,
+      "path": "data/raw/outlier_data.csv",
+      "sha256": "9fad8c238e63dba3257d8be32a32362548955c772171a95c0d2af61b0435ed2e"
+    }
+  ]
+}

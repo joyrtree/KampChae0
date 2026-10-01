@@ -27,6 +27,15 @@ FINAL=ROOT/'results'/'g5'/'final_v3'
 def config_hash():return hashlib.sha256(CONFIG.read_bytes()).hexdigest()
 
 
+def threshold_trace(fit):
+    """Preserve exact full-policy calibration steps before CSV rounding."""
+    return dict(descent_order=fit['descent_order'],shared_q=fit['shared_q'],
+        shared_q_val_alarms=fit['shared_q_val_alarms'],
+        shared_q_thresholds=json.dumps(fit['shared_q_thresholds'],sort_keys=True),
+        ranks_lowered=json.dumps(fit['ranks_lowered'],sort_keys=True),
+        thresholds_full_precision=json.dumps(fit['thresholds'],sort_keys=True))
+
+
 def save_training(out,models,hist,audit,cells,convergence,scope):
     out.mkdir(parents=True,exist_ok=True)
     save_models(models,out/'models.json')
@@ -56,9 +65,12 @@ def run_correction():
     return models
 
 
-def run_controls():
+def run_controls(control=None):
     _,frames=raw_frames();cfg=json.loads(CONFIG.read_text());outputs=[]
+    if control is not None and control not in cfg['controls']:
+        raise ValueError('unknown registered chronological control: '+str(control))
     for name,scope in cfg['controls'].items():
+        if control is not None and name!=control:continue
         out=OUT/'controls'/name;start=time.time()
         fit=range(scope['fit'][0],scope['fit'][1]+1)
         mt,vt,params=generate_for_parents(fit,fit);mt=normalize_metadata(mt)
@@ -185,7 +197,12 @@ def freeze_final():
         str(p.relative_to(ROOT)) for p in (ROOT/'data'/'raw').rglob('*') if p.is_file()]+[
         'scripts/g4_paired_errors.py','research/experiments/EXP-016/card.md',
         'research/g4/OBJECTIVE_PRIORITY_2026-10-01.md',
-        'data/generated/prefix_v1/config.json','data/generated/prefix_v1/scenario_manifest.json']))
+        'data/processed/split_manifest_v1.csv',
+        'notebooks/G4_G5_RUN_ALL.ipynb','requirements_g4_g5.txt','environment_g4_g5.yml',
+        'data/generated/prefix_v1/config.json','data/generated/prefix_v1/scenario_manifest.json']+[
+        str(p.relative_to(ROOT)) for p in (ROOT/'scripts').rglob('*.py')]+[
+        str(p.relative_to(ROOT)) for p in (ROOT/'data'/'generated'/'prefix_v1').rglob('*')
+        if p.is_file() and p.name not in {'construction_report.json'}]))
     manifest={'experiment':'EXP-016','development_verdict':verdict,'all_fixed_candidates_read':True,
         'no_new_fit_or_selection_after_read':True,'real_status':'already-consumed retrospective one abnormal recording',
         'locked_synthetic_threshold':'normal352–411 only; locked parent labels not used for threshold',
@@ -211,6 +228,8 @@ def run_final():
         bg={n:f[f.burst.between(352,411)].copy() for n,f in frames.items()}
         normal_budget=score_raw(fits,bg)
         gen=score_generated(fits,ml,vl)
+        locked_frames={n:f[f.burst.between(412,471)].copy() for n,f in frames.items()}
+        locked_normal=score_raw(fits,locked_frames);locked_normal['role']='locked'
         allowed={n:f[f.burst.between(352,598)].copy() for n,f in frames.items()}
         raw=score_raw(fits,allowed);abnormal=score_raw(fits,af)
         report=raw[raw.burst.between(472,598)].copy();report['role']='retrospective'
@@ -218,16 +237,19 @@ def run_final():
         val=raw[raw.burst.between(352,471)]
         for nominal,b in [(1,0),(6,3)]:
             ft=fit_policy_amended(normal_budget,b,NS);thr=ft['thresholds']
+            locked.append(long_predictions(locked_normal,thr,mode,seed,nominal,'normal352_411_only',config_hash()))
             locked.append(long_predictions(gen,thr,mode,seed,nominal,'normal352_411_only',config_hash()))
             traces.append(dict(scope='locked_synthetic',detector=mode,seed=seed,budget=nominal,actual_cap=b,
-                denominator=60,achieved=ft['val_alarms'],**{f'thr_n{n}':thr[n] for n in NS}))
+                denominator=60,achieved=ft['val_alarms'],**threshold_trace(ft),**{f'thr_n{n}':thr[n] for n in NS}))
         for nominal in (1,6):
             ft=fit_policy_amended(val,nominal,NS);thr=ft['thresholds']
             for rr in (report,abnormal):retro.append(long_predictions(rr,thr,mode,seed,nominal,'original_normal352_471',config_hash()))
             traces.append(dict(scope='retrospective_real',detector=mode,seed=seed,budget=nominal,actual_cap=nominal,
-                denominator=120,achieved=ft['val_alarms'],**{f'thr_n{n}':thr[n] for n in NS}))
+                denominator=120,achieved=ft['val_alarms'],**threshold_trace(ft),**{f'thr_n{n}':thr[n] for n in NS}))
     for name,items in [('locked',locked),('retrospective',retro)]:
         out=FINAL/name;out.mkdir(parents=True,exist_ok=True);pred=pd.concat(items,ignore_index=True)
+        if pred.duplicated(['detector','case_id','prefix','budget','policy']).any():
+            raise AssertionError('duplicate final prediction identity')
         save_csv_gz(pred,out/'predictions.csv.gz');grouped_results(pred).to_csv(out/'results.csv',index=False,float_format='%.12g')
         paired(out,name)
     pd.DataFrame(traces).to_csv(FINAL/'thresholds.csv',index=False,float_format='%.12g')
@@ -242,9 +264,12 @@ def run_final():
 
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('phase',choices=['correction','controls','close','freeze','final']);a=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('phase',choices=['correction','controls','close','freeze','final'])
+    p.add_argument('--control',choices=['forward','reverse'],help='Run one registered control for an independent checkpoint; default runs both.')
+    a=p.parse_args()
+    if a.control is not None and a.phase!='controls':p.error('--control applies only to controls')
     if a.phase=='correction':run_correction()
-    elif a.phase=='controls':run_controls()
+    elif a.phase=='controls':run_controls(a.control)
     elif a.phase=='close':print(json.dumps(close_development(),indent=2))
     elif a.phase=='freeze':print(json.dumps(freeze_final(),indent=2))
     else:print(run_final().query('prefix==4').to_string(index=False))

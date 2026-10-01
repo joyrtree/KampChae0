@@ -1,0 +1,19 @@
+{
+  "bytes": 5114847,
+  "filename": "paired_errors.csv",
+  "part_bytes": 3145728,
+  "parts": [
+    {
+      "bytes": 3145728,
+      "name": "part-0000.bin",
+      "sha256": "252e30c19521c3184bf1a7c07b774b571f53c407262524b4d9fa3dbaab92d1b3"
+    },
+    {
+      "bytes": 1969119,
+      "name": "part-0001.bin",
+      "sha256": "0a37d69cde1cb87067f0f283dde4867eb2302afeb9694fea6bca11b528ccdef4"
+    }
+  ],
+  "sha256": "c8d058ee4bd9a8b3129713344cfcba341e1cd643bcede7cdd1a61fd61ebccc9b",
+  "version": 1
+}

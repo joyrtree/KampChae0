@@ -119,12 +119,12 @@ B-MATCHED.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,1
 B-MATCHED.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,334,1,0,0,,
 B-MATCHED.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,64,0.191616766467,0,0,,
 B-MATCHED.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,334,1,0,0,,
-B-MATCHED.s0,0,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,1,0.0059880239521,0,0,,
-B-MATCHED.s0,0,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,2,0.0119760479042,0,0,,
-B-MATCHED.s0,0,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,4,0.0239520958084,0,0,,
-B-MATCHED.s0,0,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,5,0.0299401197605,0,0,,
-B-MATCHED.s0,0,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,7,0.0419161676647,0,0,,
-B-MATCHED.s0,0,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,8,0.0479041916168,0,0,,
+B-MATCHED.s0,0,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,1,0.0059880239521,0,0,,
+B-MATCHED.s0,0,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,2,0.0119760479042,0,0,,
+B-MATCHED.s0,0,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,4,0.0239520958084,0,0,,
+B-MATCHED.s0,0,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,5,0.0299401197605,0,0,,
+B-MATCHED.s0,0,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,7,0.0419161676647,0,0,,
+B-MATCHED.s0,0,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,8,0.0479041916168,0,0,,
 B-MATCHED.s0,0,supplied_real,normal,0,development,2,1,0,1,176,176,1,0.00568181818182,2,0,,
 B-MATCHED.s0,0,supplied_real,normal,0,development,2,6,0,1,176,176,1,0.00568181818182,2,0,,
 B-MATCHED.s0,0,supplied_real,normal,0,development,3,1,0,1,176,176,4,0.0227272727273,2,0,,
@@ -251,12 +251,12 @@ SYN-HCAP.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,1,
 SYN-HCAP.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,324,0.97005988024,0,334,0.0148049669288,0.0148049669288
 SYN-HCAP.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,231,0.691616766467,0,334,0.160684984655,0.160684984655
 SYN-HCAP.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,326,0.976047904192,0,334,0.0148049669288,0.0148049669288
-SYN-HCAP.s0,0,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,7,0.0419161676647,0,167,0.139569328998,0.139569328998
-SYN-HCAP.s0,0,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,7,0.0419161676647,0,167,0.139569328998,0.139569328998
-SYN-HCAP.s0,0,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,19,0.11377245509,0,167,0.193461598559,0.193461598559
-SYN-HCAP.s0,0,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,19,0.11377245509,0,167,0.193461598559,0.193461598559
-SYN-HCAP.s0,0,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,29,0.173652694611,0,167,0.233574252573,0.233574252573
-SYN-HCAP.s0,0,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,32,0.191616766467,0,167,0.233574252573,0.233574252573
+SYN-HCAP.s0,0,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,7,0.0419161676647,0,167,0.139569328998,0.139569328998
+SYN-HCAP.s0,0,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,7,0.0419161676647,0,167,0.139569328998,0.139569328998
+SYN-HCAP.s0,0,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,19,0.11377245509,0,167,0.193461598559,0.193461598559
+SYN-HCAP.s0,0,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,19,0.11377245509,0,167,0.193461598559,0.193461598559
+SYN-HCAP.s0,0,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,29,0.173652694611,0,167,0.233574252573,0.233574252573
+SYN-HCAP.s0,0,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,32,0.191616766467,0,167,0.233574252573,0.233574252573
 SYN-HCAP.s0,0,supplied_real,normal,0,development,2,1,0,1,176,176,7,0.0397727272727,2,174,0.140288531608,0.140288531608
 SYN-HCAP.s0,0,supplied_real,normal,0,development,2,6,0,1,176,176,7,0.0397727272727,2,174,0.140288531608,0.140288531608
 SYN-HCAP.s0,0,supplied_real,normal,0,development,3,1,0,1,176,176,20,0.113636363636,2,170,0.190734273224,0.190734273224
@@ -383,12 +383,12 @@ SYN-HCAP.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,1,
 SYN-HCAP.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,322,0.964071856287,0,334,0.0289425294684,0.0289425294684
 SYN-HCAP.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,202,0.604790419162,0,334,0.135858907609,0.135858907609
 SYN-HCAP.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,325,0.973053892216,0,334,0.0289425294684,0.0289425294684
-SYN-HCAP.s1,1,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,2,0.0119760479042,0,167,0.20568983951,0.20568983951
-SYN-HCAP.s1,1,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,2,0.0119760479042,0,167,0.20568983951,0.20568983951
-SYN-HCAP.s1,1,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,11,0.0658682634731,0,167,0.198275599525,0.198275599525
-SYN-HCAP.s1,1,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,11,0.0658682634731,0,167,0.198275599525,0.198275599525
-SYN-HCAP.s1,1,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,13,0.0778443113772,0,167,0.239583151769,0.239583151769
-SYN-HCAP.s1,1,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,18,0.107784431138,0,167,0.239583151769,0.239583151769
+SYN-HCAP.s1,1,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,2,0.0119760479042,0,167,0.20568983951,0.20568983951
+SYN-HCAP.s1,1,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,2,0.0119760479042,0,167,0.20568983951,0.20568983951
+SYN-HCAP.s1,1,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,11,0.0658682634731,0,167,0.198275599525,0.198275599525
+SYN-HCAP.s1,1,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,11,0.0658682634731,0,167,0.198275599525,0.198275599525
+SYN-HCAP.s1,1,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,13,0.0778443113772,0,167,0.239583151769,0.239583151769
+SYN-HCAP.s1,1,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,18,0.107784431138,0,167,0.239583151769,0.239583151769
 SYN-HCAP.s1,1,supplied_real,normal,0,development,2,1,0,1,176,176,2,0.0113636363636,2,174,0.205938034225,0.205938034225
 SYN-HCAP.s1,1,supplied_real,normal,0,development,2,6,0,1,176,176,2,0.0113636363636,2,174,0.205938034225,0.205938034225
 SYN-HCAP.s1,1,supplied_real,normal,0,development,3,1,0,1,176,176,9,0.0511363636364,2,170,0.198469798031,0.198469798031
@@ -515,12 +515,12 @@ SYN-HCAP.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,1,
 SYN-HCAP.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,324,0.97005988024,0,334,0.026886485842,0.026886485842
 SYN-HCAP.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,237,0.709580838323,0,334,0.11891834635,0.11891834635
 SYN-HCAP.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,327,0.979041916168,0,334,0.026886485842,0.026886485842
-SYN-HCAP.s2,2,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,2,0.0119760479042,0,167,0.182972702278,0.182972702278
-SYN-HCAP.s2,2,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,9,0.0538922155689,0,167,0.182972702278,0.182972702278
-SYN-HCAP.s2,2,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,13,0.0778443113772,0,167,0.196523278016,0.196523278016
-SYN-HCAP.s2,2,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,22,0.131736526946,0,167,0.196523278016,0.196523278016
-SYN-HCAP.s2,2,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,14,0.0838323353293,0,167,0.234152392855,0.234152392855
-SYN-HCAP.s2,2,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,24,0.14371257485,0,167,0.234152392855,0.234152392855
+SYN-HCAP.s2,2,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,2,0.0119760479042,0,167,0.182972702278,0.182972702278
+SYN-HCAP.s2,2,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,9,0.0538922155689,0,167,0.182972702278,0.182972702278
+SYN-HCAP.s2,2,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,13,0.0778443113772,0,167,0.196523278016,0.196523278016
+SYN-HCAP.s2,2,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,22,0.131736526946,0,167,0.196523278016,0.196523278016
+SYN-HCAP.s2,2,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,14,0.0838323353293,0,167,0.234152392855,0.234152392855
+SYN-HCAP.s2,2,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,24,0.14371257485,0,167,0.234152392855,0.234152392855
 SYN-HCAP.s2,2,supplied_real,normal,0,development,2,1,0,1,176,176,2,0.0113636363636,2,174,0.18201176601,0.18201176601
 SYN-HCAP.s2,2,supplied_real,normal,0,development,2,6,0,1,176,176,10,0.0568181818182,2,174,0.18201176601,0.18201176601
 SYN-HCAP.s2,2,supplied_real,normal,0,development,3,1,0,1,176,176,13,0.0738636363636,2,170,0.191956089228,0.191956089228
@@ -647,12 +647,12 @@ SYN-HFAIL.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,1
 SYN-HFAIL.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,324,0.97005988024,0,334,0.0169749092594,0.0169749092594
 SYN-HFAIL.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,232,0.694610778443,0,334,0.165810379623,0.165810379623
 SYN-HFAIL.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,326,0.976047904192,0,334,0.0169749092594,0.0169749092594
-SYN-HFAIL.s0,0,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,7,0.0419161676647,0,167,0.14106949668,0.14106949668
-SYN-HFAIL.s0,0,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,7,0.0419161676647,0,167,0.14106949668,0.14106949668
-SYN-HFAIL.s0,0,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,22,0.131736526946,0,167,0.190077230658,0.190077230658
-SYN-HFAIL.s0,0,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,22,0.131736526946,0,167,0.190077230658,0.190077230658
-SYN-HFAIL.s0,0,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,32,0.191616766467,0,167,0.229853363704,0.229853363704
-SYN-HFAIL.s0,0,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,35,0.209580838323,0,167,0.229853363704,0.229853363704
+SYN-HFAIL.s0,0,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,7,0.0419161676647,0,167,0.14106949668,0.14106949668
+SYN-HFAIL.s0,0,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,7,0.0419161676647,0,167,0.14106949668,0.14106949668
+SYN-HFAIL.s0,0,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,22,0.131736526946,0,167,0.190077230658,0.190077230658
+SYN-HFAIL.s0,0,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,22,0.131736526946,0,167,0.190077230658,0.190077230658
+SYN-HFAIL.s0,0,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,32,0.191616766467,0,167,0.229853363704,0.229853363704
+SYN-HFAIL.s0,0,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,35,0.209580838323,0,167,0.229853363704,0.229853363704
 SYN-HFAIL.s0,0,supplied_real,normal,0,development,2,1,0,1,176,176,7,0.0397727272727,2,174,0.14168248383,0.14168248383
 SYN-HFAIL.s0,0,supplied_real,normal,0,development,2,6,0,1,176,176,7,0.0397727272727,2,174,0.14168248383,0.14168248383
 SYN-HFAIL.s0,0,supplied_real,normal,0,development,3,1,0,1,176,176,22,0.125,2,170,0.187938850508,0.187938850508
@@ -779,12 +779,12 @@ SYN-HFAIL.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,1
 SYN-HFAIL.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,321,0.961077844311,0,334,0.0333929579563,0.0333929579563
 SYN-HFAIL.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,199,0.595808383234,0,334,0.140660936288,0.140660936288
 SYN-HFAIL.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,326,0.976047904192,0,334,0.0333929579563,0.0333929579563
-SYN-HFAIL.s1,1,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,2,0.0119760479042,0,167,0.214663497984,0.214663497984
-SYN-HFAIL.s1,1,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,2,0.0119760479042,0,167,0.214663497984,0.214663497984
-SYN-HFAIL.s1,1,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,9,0.0538922155689,0,167,0.195077074079,0.195077074079
-SYN-HFAIL.s1,1,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,9,0.0538922155689,0,167,0.195077074079,0.195077074079
-SYN-HFAIL.s1,1,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,11,0.0658682634731,0,167,0.233698751188,0.233698751188
-SYN-HFAIL.s1,1,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,17,0.101796407186,0,167,0.233698751188,0.233698751188
+SYN-HFAIL.s1,1,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,2,0.0119760479042,0,167,0.214663497984,0.214663497984
+SYN-HFAIL.s1,1,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,2,0.0119760479042,0,167,0.214663497984,0.214663497984
+SYN-HFAIL.s1,1,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,9,0.0538922155689,0,167,0.195077074079,0.195077074079
+SYN-HFAIL.s1,1,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,9,0.0538922155689,0,167,0.195077074079,0.195077074079
+SYN-HFAIL.s1,1,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,11,0.0658682634731,0,167,0.233698751188,0.233698751188
+SYN-HFAIL.s1,1,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,17,0.101796407186,0,167,0.233698751188,0.233698751188
 SYN-HFAIL.s1,1,supplied_real,normal,0,development,2,1,0,1,176,176,2,0.0113636363636,2,174,0.214474266947,0.214474266947
 SYN-HFAIL.s1,1,supplied_real,normal,0,development,2,6,0,1,176,176,2,0.0113636363636,2,174,0.214474266947,0.214474266947
 SYN-HFAIL.s1,1,supplied_real,normal,0,development,3,1,0,1,176,176,7,0.0397727272727,2,170,0.195934705493,0.195934705493
@@ -911,12 +911,12 @@ SYN-HFAIL.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,1
 SYN-HFAIL.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,322,0.964071856287,0,334,0.0318937213017,0.0318937213017
 SYN-HFAIL.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,240,0.718562874251,0,334,0.119577092477,0.119577092477
 SYN-HFAIL.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,325,0.973053892216,0,334,0.0318937213017,0.0318937213017
-SYN-HFAIL.s2,2,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,2,0.0119760479042,0,167,0.184052838453,0.184052838453
-SYN-HFAIL.s2,2,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,9,0.0538922155689,0,167,0.184052838453,0.184052838453
-SYN-HFAIL.s2,2,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,13,0.0778443113772,0,167,0.191656529966,0.191656529966
-SYN-HFAIL.s2,2,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,23,0.137724550898,0,167,0.191656529966,0.191656529966
-SYN-HFAIL.s2,2,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,14,0.0838323353293,0,167,0.2303626841,0.2303626841
-SYN-HFAIL.s2,2,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,24,0.14371257485,0,167,0.2303626841,0.2303626841
+SYN-HFAIL.s2,2,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,2,0.0119760479042,0,167,0.184052838453,0.184052838453
+SYN-HFAIL.s2,2,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,9,0.0538922155689,0,167,0.184052838453,0.184052838453
+SYN-HFAIL.s2,2,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,13,0.0778443113772,0,167,0.191656529966,0.191656529966
+SYN-HFAIL.s2,2,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,23,0.137724550898,0,167,0.191656529966,0.191656529966
+SYN-HFAIL.s2,2,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,14,0.0838323353293,0,167,0.2303626841,0.2303626841
+SYN-HFAIL.s2,2,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,24,0.14371257485,0,167,0.2303626841,0.2303626841
 SYN-HFAIL.s2,2,supplied_real,normal,0,development,2,1,0,1,176,176,2,0.0113636363636,2,174,0.183126829704,0.183126829704
 SYN-HFAIL.s2,2,supplied_real,normal,0,development,2,6,0,1,176,176,10,0.0568181818182,2,174,0.183126829704,0.183126829704
 SYN-HFAIL.s2,2,supplied_real,normal,0,development,3,1,0,1,176,176,13,0.0738636363636,2,170,0.187578857735,0.187578857735
@@ -1043,12 +1043,12 @@ SYN-HINF.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,1,
 SYN-HINF.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,323,0.967065868263,0,334,0.0166260021343,0.0166260021343
 SYN-HINF.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,225,0.673652694611,0,334,0.16420701904,0.16420701904
 SYN-HINF.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,325,0.973053892216,0,334,0.0166260021343,0.0166260021343
-SYN-HINF.s0,0,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,7,0.0419161676647,0,167,0.132108489059,0.132108489059
-SYN-HINF.s0,0,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,7,0.0419161676647,0,167,0.132108489059,0.132108489059
-SYN-HINF.s0,0,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,16,0.0958083832335,0,167,0.181768075243,0.181768075243
-SYN-HINF.s0,0,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,16,0.0958083832335,0,167,0.181768075243,0.181768075243
-SYN-HINF.s0,0,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,26,0.155688622754,0,167,0.224059079483,0.224059079483
-SYN-HINF.s0,0,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,29,0.173652694611,0,167,0.224059079483,0.224059079483
+SYN-HINF.s0,0,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,7,0.0419161676647,0,167,0.132108489059,0.132108489059
+SYN-HINF.s0,0,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,7,0.0419161676647,0,167,0.132108489059,0.132108489059
+SYN-HINF.s0,0,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,16,0.0958083832335,0,167,0.181768075243,0.181768075243
+SYN-HINF.s0,0,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,16,0.0958083832335,0,167,0.181768075243,0.181768075243
+SYN-HINF.s0,0,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,26,0.155688622754,0,167,0.224059079483,0.224059079483
+SYN-HINF.s0,0,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,29,0.173652694611,0,167,0.224059079483,0.224059079483
 SYN-HINF.s0,0,supplied_real,normal,0,development,2,1,0,1,176,176,7,0.0397727272727,2,174,0.132180804875,0.132180804875
 SYN-HINF.s0,0,supplied_real,normal,0,development,2,6,0,1,176,176,7,0.0397727272727,2,174,0.132180804875,0.132180804875
 SYN-HINF.s0,0,supplied_real,normal,0,development,3,1,0,1,176,176,15,0.0852272727273,2,170,0.1781126594,0.1781126594
@@ -1175,12 +1175,12 @@ SYN-HINF.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,1,
 SYN-HINF.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,322,0.964071856287,0,334,0.0351518323914,0.0351518323914
 SYN-HINF.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,203,0.607784431138,0,334,0.151216398903,0.151216398903
 SYN-HINF.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,326,0.976047904192,0,334,0.0351518323914,0.0351518323914
-SYN-HINF.s1,1,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,1,0.0059880239521,0,167,0.1842159423,0.1842159423
-SYN-HINF.s1,1,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,1,0.0059880239521,0,167,0.1842159423,0.1842159423
-SYN-HINF.s1,1,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,8,0.0479041916168,0,167,0.181053511071,0.181053511071
-SYN-HINF.s1,1,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,8,0.0479041916168,0,167,0.181053511071,0.181053511071
-SYN-HINF.s1,1,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,12,0.0718562874251,0,167,0.22079253467,0.22079253467
-SYN-HINF.s1,1,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,18,0.107784431138,0,167,0.22079253467,0.22079253467
+SYN-HINF.s1,1,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,1,0.0059880239521,0,167,0.1842159423,0.1842159423
+SYN-HINF.s1,1,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,1,0.0059880239521,0,167,0.1842159423,0.1842159423
+SYN-HINF.s1,1,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,8,0.0479041916168,0,167,0.181053511071,0.181053511071
+SYN-HINF.s1,1,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,8,0.0479041916168,0,167,0.181053511071,0.181053511071
+SYN-HINF.s1,1,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,12,0.0718562874251,0,167,0.22079253467,0.22079253467
+SYN-HINF.s1,1,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,18,0.107784431138,0,167,0.22079253467,0.22079253467
 SYN-HINF.s1,1,supplied_real,normal,0,development,2,1,0,1,176,176,1,0.00568181818182,2,174,0.183792263653,0.183792263653
 SYN-HINF.s1,1,supplied_real,normal,0,development,2,6,0,1,176,176,1,0.00568181818182,2,174,0.183792263653,0.183792263653
 SYN-HINF.s1,1,supplied_real,normal,0,development,3,1,0,1,176,176,9,0.0511363636364,2,170,0.181125902688,0.181125902688
@@ -1307,12 +1307,12 @@ SYN-HINF.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,1,
 SYN-HINF.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,326,0.976047904192,0,334,0.0275162829744,0.0275162829744
 SYN-HINF.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,256,0.766467065868,0,334,0.130758772654,0.130758772654
 SYN-HINF.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,331,0.991017964072,0,334,0.0275162829744,0.0275162829744
-SYN-HINF.s2,2,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,3,0.0179640718563,0,167,0.16392248831,0.16392248831
-SYN-HINF.s2,2,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,7,0.0419161676647,0,167,0.16392248831,0.16392248831
-SYN-HINF.s2,2,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,16,0.0958083832335,0,167,0.183153000044,0.183153000044
-SYN-HINF.s2,2,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,24,0.14371257485,0,167,0.183153000044,0.183153000044
-SYN-HINF.s2,2,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,17,0.101796407186,0,167,0.21240064842,0.21240064842
-SYN-HINF.s2,2,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,29,0.173652694611,0,167,0.21240064842,0.21240064842
+SYN-HINF.s2,2,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,3,0.0179640718563,0,167,0.16392248831,0.16392248831
+SYN-HINF.s2,2,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,7,0.0419161676647,0,167,0.16392248831,0.16392248831
+SYN-HINF.s2,2,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,16,0.0958083832335,0,167,0.183153000044,0.183153000044
+SYN-HINF.s2,2,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,24,0.14371257485,0,167,0.183153000044,0.183153000044
+SYN-HINF.s2,2,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,17,0.101796407186,0,167,0.21240064842,0.21240064842
+SYN-HINF.s2,2,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,29,0.173652694611,0,167,0.21240064842,0.21240064842
 SYN-HINF.s2,2,supplied_real,normal,0,development,2,1,0,1,176,176,3,0.0170454545455,2,174,0.162919986799,0.162919986799
 SYN-HINF.s2,2,supplied_real,normal,0,development,2,6,0,1,176,176,7,0.0397727272727,2,174,0.162919986799,0.162919986799
 SYN-HINF.s2,2,supplied_real,normal,0,development,3,1,0,1,176,176,15,0.0852272727273,2,170,0.178860413665,0.178860413665
@@ -1439,12 +1439,12 @@ SYN-HMORE.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,1
 SYN-HMORE.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,323,0.967065868263,0,334,0.0217109254786,0.0217109254786
 SYN-HMORE.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,228,0.682634730539,0,334,0.17951744793,0.17951744793
 SYN-HMORE.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,326,0.976047904192,0,334,0.0217109254786,0.0217109254786
-SYN-HMORE.s0,0,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,7,0.0419161676647,0,167,0.104593375487,0.104593375487
-SYN-HMORE.s0,0,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,7,0.0419161676647,0,167,0.104593375487,0.104593375487
-SYN-HMORE.s0,0,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,16,0.0958083832335,0,167,0.166187282657,0.166187282657
-SYN-HMORE.s0,0,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,16,0.0958083832335,0,167,0.166187282657,0.166187282657
-SYN-HMORE.s0,0,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,26,0.155688622754,0,167,0.208762055094,0.208762055094
-SYN-HMORE.s0,0,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,31,0.185628742515,0,167,0.208762055094,0.208762055094
+SYN-HMORE.s0,0,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,7,0.0419161676647,0,167,0.104593375487,0.104593375487
+SYN-HMORE.s0,0,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,7,0.0419161676647,0,167,0.104593375487,0.104593375487
+SYN-HMORE.s0,0,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,16,0.0958083832335,0,167,0.166187282657,0.166187282657
+SYN-HMORE.s0,0,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,16,0.0958083832335,0,167,0.166187282657,0.166187282657
+SYN-HMORE.s0,0,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,26,0.155688622754,0,167,0.208762055094,0.208762055094
+SYN-HMORE.s0,0,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,31,0.185628742515,0,167,0.208762055094,0.208762055094
 SYN-HMORE.s0,0,supplied_real,normal,0,development,2,1,0,1,176,176,7,0.0397727272727,2,174,0.104302191213,0.104302191213
 SYN-HMORE.s0,0,supplied_real,normal,0,development,2,6,0,1,176,176,7,0.0397727272727,2,174,0.104302191213,0.104302191213
 SYN-HMORE.s0,0,supplied_real,normal,0,development,3,1,0,1,176,176,13,0.0738636363636,2,170,0.163009272954,0.163009272954
@@ -1571,12 +1571,12 @@ SYN-HMORE.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,1
 SYN-HMORE.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,322,0.964071856287,0,334,0.0521320688816,0.0521320688816
 SYN-HMORE.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,214,0.640718562874,0,334,0.186275278288,0.186275278288
 SYN-HMORE.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,327,0.979041916168,0,334,0.0521320688816,0.0521320688816
-SYN-HMORE.s1,1,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,1,0.0059880239521,0,167,0.124089699125,0.124089699125
-SYN-HMORE.s1,1,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,1,0.0059880239521,0,167,0.124089699125,0.124089699125
-SYN-HMORE.s1,1,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,8,0.0479041916168,0,167,0.15806912162,0.15806912162
-SYN-HMORE.s1,1,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,8,0.0479041916168,0,167,0.15806912162,0.15806912162
-SYN-HMORE.s1,1,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,12,0.0718562874251,0,167,0.187111251427,0.187111251427
-SYN-HMORE.s1,1,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,20,0.119760479042,0,167,0.187111251427,0.187111251427
+SYN-HMORE.s1,1,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,1,0.0059880239521,0,167,0.124089699125,0.124089699125
+SYN-HMORE.s1,1,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,1,0.0059880239521,0,167,0.124089699125,0.124089699125
+SYN-HMORE.s1,1,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,8,0.0479041916168,0,167,0.15806912162,0.15806912162
+SYN-HMORE.s1,1,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,8,0.0479041916168,0,167,0.15806912162,0.15806912162
+SYN-HMORE.s1,1,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,12,0.0718562874251,0,167,0.187111251427,0.187111251427
+SYN-HMORE.s1,1,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,20,0.119760479042,0,167,0.187111251427,0.187111251427
 SYN-HMORE.s1,1,supplied_real,normal,0,development,2,1,0,1,176,176,1,0.00568181818182,2,174,0.123089803974,0.123089803974
 SYN-HMORE.s1,1,supplied_real,normal,0,development,2,6,0,1,176,176,1,0.00568181818182,2,174,0.123089803974,0.123089803974
 SYN-HMORE.s1,1,supplied_real,normal,0,development,3,1,0,1,176,176,9,0.0511363636364,2,170,0.157944041345,0.157944041345
@@ -1703,12 +1703,12 @@ SYN-HMORE.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,1
 SYN-HMORE.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,329,0.98502994012,0,334,0.0458668115849,0.0458668115849
 SYN-HMORE.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,258,0.77245508982,0,334,0.167505618718,0.167505618718
 SYN-HMORE.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,332,0.994011976048,0,334,0.0458668115849,0.0458668115849
-SYN-HMORE.s2,2,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,5,0.0299401197605,0,167,0.123415375419,0.123415375419
-SYN-HMORE.s2,2,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,6,0.0359281437126,0,167,0.123415375419,0.123415375419
-SYN-HMORE.s2,2,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,18,0.107784431138,0,167,0.170329564358,0.170329564358
-SYN-HMORE.s2,2,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,25,0.149700598802,0,167,0.170329564358,0.170329564358
-SYN-HMORE.s2,2,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,19,0.11377245509,0,167,0.174819188104,0.174819188104
-SYN-HMORE.s2,2,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,30,0.179640718563,0,167,0.174819188104,0.174819188104
+SYN-HMORE.s2,2,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,5,0.0299401197605,0,167,0.123415375419,0.123415375419
+SYN-HMORE.s2,2,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,6,0.0359281437126,0,167,0.123415375419,0.123415375419
+SYN-HMORE.s2,2,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,18,0.107784431138,0,167,0.170329564358,0.170329564358
+SYN-HMORE.s2,2,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,25,0.149700598802,0,167,0.170329564358,0.170329564358
+SYN-HMORE.s2,2,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,19,0.11377245509,0,167,0.174819188104,0.174819188104
+SYN-HMORE.s2,2,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,30,0.179640718563,0,167,0.174819188104,0.174819188104
 SYN-HMORE.s2,2,supplied_real,normal,0,development,2,1,0,1,176,176,6,0.0340909090909,2,174,0.122525560944,0.122525560944
 SYN-HMORE.s2,2,supplied_real,normal,0,development,2,6,0,1,176,176,6,0.0340909090909,2,174,0.122525560944,0.122525560944
 SYN-HMORE.s2,2,supplied_real,normal,0,development,3,1,0,1,176,176,19,0.107954545455,2,170,0.166565053655,0.166565053655
@@ -1835,12 +1835,12 @@ SYN-HOFF.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,1,
 SYN-HOFF.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,324,0.97005988024,0,334,0.00121486509602,0.00121486509602
 SYN-HOFF.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,223,0.667664670659,0,334,0.0572157181364,0.0572157181364
 SYN-HOFF.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,326,0.976047904192,0,334,0.00121486509602,0.00121486509602
-SYN-HOFF.s0,0,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,7,0.0419161676647,0,167,0.26148929425,0.26148929425
-SYN-HOFF.s0,0,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,7,0.0419161676647,0,167,0.26148929425,0.26148929425
-SYN-HOFF.s0,0,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,18,0.107784431138,0,167,0.389117374253,0.389117374253
-SYN-HOFF.s0,0,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,18,0.107784431138,0,167,0.389117374253,0.389117374253
-SYN-HOFF.s0,0,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,28,0.167664670659,0,167,0.465612557248,0.465612557248
-SYN-HOFF.s0,0,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,30,0.179640718563,0,167,0.465612557248,0.465612557248
+SYN-HOFF.s0,0,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,7,0.0419161676647,0,167,0.26148929425,0.26148929425
+SYN-HOFF.s0,0,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,7,0.0419161676647,0,167,0.26148929425,0.26148929425
+SYN-HOFF.s0,0,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,18,0.107784431138,0,167,0.389117374253,0.389117374253
+SYN-HOFF.s0,0,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,18,0.107784431138,0,167,0.389117374253,0.389117374253
+SYN-HOFF.s0,0,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,28,0.167664670659,0,167,0.465612557248,0.465612557248
+SYN-HOFF.s0,0,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,30,0.179640718563,0,167,0.465612557248,0.465612557248
 SYN-HOFF.s0,0,supplied_real,normal,0,development,2,1,0,1,176,176,7,0.0397727272727,2,174,0.260760272399,0.260760272399
 SYN-HOFF.s0,0,supplied_real,normal,0,development,2,6,0,1,176,176,7,0.0397727272727,2,174,0.260760272399,0.260760272399
 SYN-HOFF.s0,0,supplied_real,normal,0,development,3,1,0,1,176,176,19,0.107954545455,2,170,0.38415666651,0.38415666651
@@ -1967,12 +1967,12 @@ SYN-HOFF.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,1,
 SYN-HOFF.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,324,0.97005988024,0,334,0.00792036198361,0.00792036198361
 SYN-HOFF.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,207,0.619760479042,0,334,0.0444885474564,0.0444885474564
 SYN-HOFF.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,326,0.976047904192,0,334,0.00792036198361,0.00792036198361
-SYN-HOFF.s1,1,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,2,0.0119760479042,0,167,0.35566299907,0.35566299907
-SYN-HOFF.s1,1,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,2,0.0119760479042,0,167,0.35566299907,0.35566299907
-SYN-HOFF.s1,1,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,12,0.0718562874251,0,167,0.44511146501,0.44511146501
-SYN-HOFF.s1,1,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,12,0.0718562874251,0,167,0.44511146501,0.44511146501
-SYN-HOFF.s1,1,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,14,0.0838323353293,0,167,0.483264260024,0.483264260024
-SYN-HOFF.s1,1,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,20,0.119760479042,0,167,0.483264260024,0.483264260024
+SYN-HOFF.s1,1,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,2,0.0119760479042,0,167,0.35566299907,0.35566299907
+SYN-HOFF.s1,1,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,2,0.0119760479042,0,167,0.35566299907,0.35566299907
+SYN-HOFF.s1,1,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,12,0.0718562874251,0,167,0.44511146501,0.44511146501
+SYN-HOFF.s1,1,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,12,0.0718562874251,0,167,0.44511146501,0.44511146501
+SYN-HOFF.s1,1,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,14,0.0838323353293,0,167,0.483264260024,0.483264260024
+SYN-HOFF.s1,1,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,20,0.119760479042,0,167,0.483264260024,0.483264260024
 SYN-HOFF.s1,1,supplied_real,normal,0,development,2,1,0,1,176,176,2,0.0113636363636,2,174,0.355992534008,0.355992534008
 SYN-HOFF.s1,1,supplied_real,normal,0,development,2,6,0,1,176,176,2,0.0113636363636,2,174,0.355992534008,0.355992534008
 SYN-HOFF.s1,1,supplied_real,normal,0,development,3,1,0,1,176,176,11,0.0625,2,170,0.442450992947,0.442450992947
@@ -2099,12 +2099,12 @@ SYN-HOFF.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,1,
 SYN-HOFF.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,321,0.961077844311,0,334,0.00645425962499,0.00645425962499
 SYN-HOFF.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,238,0.712574850299,0,334,0.0484699756126,0.0484699756126
 SYN-HOFF.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,326,0.976047904192,0,334,0.00645425962499,0.00645425962499
-SYN-HOFF.s2,2,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,2,0.0119760479042,0,167,0.324195685497,0.324195685497
-SYN-HOFF.s2,2,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,9,0.0538922155689,0,167,0.324195685497,0.324195685497
-SYN-HOFF.s2,2,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,13,0.0778443113772,0,167,0.427419180936,0.427419180936
-SYN-HOFF.s2,2,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,22,0.131736526946,0,167,0.427419180936,0.427419180936
-SYN-HOFF.s2,2,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,14,0.0838323353293,0,167,0.464066742031,0.464066742031
-SYN-HOFF.s2,2,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,23,0.137724550898,0,167,0.464066742031,0.464066742031
+SYN-HOFF.s2,2,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,2,0.0119760479042,0,167,0.324195685497,0.324195685497
+SYN-HOFF.s2,2,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,9,0.0538922155689,0,167,0.324195685497,0.324195685497
+SYN-HOFF.s2,2,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,13,0.0778443113772,0,167,0.427419180936,0.427419180936
+SYN-HOFF.s2,2,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,22,0.131736526946,0,167,0.427419180936,0.427419180936
+SYN-HOFF.s2,2,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,14,0.0838323353293,0,167,0.464066742031,0.464066742031
+SYN-HOFF.s2,2,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,23,0.137724550898,0,167,0.464066742031,0.464066742031
 SYN-HOFF.s2,2,supplied_real,normal,0,development,2,1,0,1,176,176,2,0.0113636363636,2,174,0.322529465343,0.322529465343
 SYN-HOFF.s2,2,supplied_real,normal,0,development,2,6,0,1,176,176,10,0.0568181818182,2,174,0.322529465343,0.322529465343
 SYN-HOFF.s2,2,supplied_real,normal,0,development,3,1,0,1,176,176,13,0.0738636363636,2,170,0.419086128933,0.419086128933
@@ -2231,12 +2231,12 @@ SYN-HSEQ.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,1,
 SYN-HSEQ.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,321,0.961077844311,0,334,0.0174558540713,0.0174558540713
 SYN-HSEQ.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,227,0.679640718563,0,334,0.16693574126,0.16693574126
 SYN-HSEQ.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,323,0.967065868263,0,334,0.0174558540713,0.0174558540713
-SYN-HSEQ.s0,0,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,7,0.0419161676647,0,167,0.128355911961,0.128355911961
-SYN-HSEQ.s0,0,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,7,0.0419161676647,0,167,0.128355911961,0.128355911961
-SYN-HSEQ.s0,0,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,14,0.0838323353293,0,167,0.177486290957,0.177486290957
-SYN-HSEQ.s0,0,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,14,0.0838323353293,0,167,0.177486290957,0.177486290957
-SYN-HSEQ.s0,0,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,24,0.14371257485,0,167,0.220644192987,0.220644192987
-SYN-HSEQ.s0,0,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,28,0.167664670659,0,167,0.220644192987,0.220644192987
+SYN-HSEQ.s0,0,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,7,0.0419161676647,0,167,0.128355911961,0.128355911961
+SYN-HSEQ.s0,0,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,7,0.0419161676647,0,167,0.128355911961,0.128355911961
+SYN-HSEQ.s0,0,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,14,0.0838323353293,0,167,0.177486290957,0.177486290957
+SYN-HSEQ.s0,0,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,14,0.0838323353293,0,167,0.177486290957,0.177486290957
+SYN-HSEQ.s0,0,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,24,0.14371257485,0,167,0.220644192987,0.220644192987
+SYN-HSEQ.s0,0,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,28,0.167664670659,0,167,0.220644192987,0.220644192987
 SYN-HSEQ.s0,0,supplied_real,normal,0,development,2,1,0,1,176,176,7,0.0397727272727,2,174,0.128205010865,0.128205010865
 SYN-HSEQ.s0,0,supplied_real,normal,0,development,2,6,0,1,176,176,7,0.0397727272727,2,174,0.128205010865,0.128205010865
 SYN-HSEQ.s0,0,supplied_real,normal,0,development,3,1,0,1,176,176,12,0.0681818181818,2,170,0.173707447311,0.173707447311
@@ -2363,12 +2363,12 @@ SYN-HSEQ.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,1,
 SYN-HSEQ.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,322,0.964071856287,0,334,0.0384595348435,0.0384595348435
 SYN-HSEQ.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,210,0.62874251497,0,334,0.157952987228,0.157952987228
 SYN-HSEQ.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,326,0.976047904192,0,334,0.0384595348435,0.0384595348435
-SYN-HSEQ.s1,1,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,1,0.0059880239521,0,167,0.177190897645,0.177190897645
-SYN-HSEQ.s1,1,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,1,0.0059880239521,0,167,0.177190897645,0.177190897645
-SYN-HSEQ.s1,1,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,9,0.0538922155689,0,167,0.17385164377,0.17385164377
-SYN-HSEQ.s1,1,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,9,0.0538922155689,0,167,0.17385164377,0.17385164377
-SYN-HSEQ.s1,1,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,13,0.0778443113772,0,167,0.21391713976,0.21391713976
-SYN-HSEQ.s1,1,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,20,0.119760479042,0,167,0.21391713976,0.21391713976
+SYN-HSEQ.s1,1,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,1,0.0059880239521,0,167,0.177190897645,0.177190897645
+SYN-HSEQ.s1,1,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,1,0.0059880239521,0,167,0.177190897645,0.177190897645
+SYN-HSEQ.s1,1,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,9,0.0538922155689,0,167,0.17385164377,0.17385164377
+SYN-HSEQ.s1,1,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,9,0.0538922155689,0,167,0.17385164377,0.17385164377
+SYN-HSEQ.s1,1,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,13,0.0778443113772,0,167,0.21391713976,0.21391713976
+SYN-HSEQ.s1,1,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,20,0.119760479042,0,167,0.21391713976,0.21391713976
 SYN-HSEQ.s1,1,supplied_real,normal,0,development,2,1,0,1,176,176,1,0.00568181818182,2,174,0.176436970017,0.176436970017
 SYN-HSEQ.s1,1,supplied_real,normal,0,development,2,6,0,1,176,176,1,0.00568181818182,2,174,0.176436970017,0.176436970017
 SYN-HSEQ.s1,1,supplied_real,normal,0,development,3,1,0,1,176,176,9,0.0511363636364,2,170,0.173981682074,0.173981682074
@@ -2495,12 +2495,12 @@ SYN-HSEQ.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,1,
 SYN-HSEQ.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,327,0.979041916168,0,334,0.0286558425803,0.0286558425803
 SYN-HSEQ.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,258,0.77245508982,0,334,0.135710238827,0.135710238827
 SYN-HSEQ.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,330,0.988023952096,0,334,0.0286558425803,0.0286558425803
-SYN-HSEQ.s2,2,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,3,0.0179640718563,0,167,0.156648233451,0.156648233451
-SYN-HSEQ.s2,2,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,7,0.0419161676647,0,167,0.156648233451,0.156648233451
-SYN-HSEQ.s2,2,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,16,0.0958083832335,0,167,0.178306596095,0.178306596095
-SYN-HSEQ.s2,2,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,27,0.161676646707,0,167,0.178306596095,0.178306596095
-SYN-HSEQ.s2,2,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,17,0.101796407186,0,167,0.205110773981,0.205110773981
-SYN-HSEQ.s2,2,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,33,0.197604790419,0,167,0.205110773981,0.205110773981
+SYN-HSEQ.s2,2,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,3,0.0179640718563,0,167,0.156648233451,0.156648233451
+SYN-HSEQ.s2,2,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,7,0.0419161676647,0,167,0.156648233451,0.156648233451
+SYN-HSEQ.s2,2,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,16,0.0958083832335,0,167,0.178306596095,0.178306596095
+SYN-HSEQ.s2,2,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,27,0.161676646707,0,167,0.178306596095,0.178306596095
+SYN-HSEQ.s2,2,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,17,0.101796407186,0,167,0.205110773981,0.205110773981
+SYN-HSEQ.s2,2,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,33,0.197604790419,0,167,0.205110773981,0.205110773981
 SYN-HSEQ.s2,2,supplied_real,normal,0,development,2,1,0,1,176,176,3,0.0170454545455,2,174,0.155622776661,0.155622776661
 SYN-HSEQ.s2,2,supplied_real,normal,0,development,2,6,0,1,176,176,7,0.0397727272727,2,174,0.155622776661,0.155622776661
 SYN-HSEQ.s2,2,supplied_real,normal,0,development,3,1,0,1,176,176,14,0.0795454545455,2,170,0.174175866056,0.174175866056
@@ -2627,12 +2627,12 @@ SYN-HSHUFF.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,
 SYN-HSHUFF.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,324,0.97005988024,0,334,0.0147929754533,0.0147929754533
 SYN-HSHUFF.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,232,0.694610778443,0,334,0.160533541878,0.160533541878
 SYN-HSHUFF.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,326,0.976047904192,0,334,0.0147929754533,0.0147929754533
-SYN-HSHUFF.s0,0,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,7,0.0419161676647,0,167,0.140282679252,0.140282679252
-SYN-HSHUFF.s0,0,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,7,0.0419161676647,0,167,0.140282679252,0.140282679252
-SYN-HSHUFF.s0,0,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,20,0.119760479042,0,167,0.193720273384,0.193720273384
-SYN-HSHUFF.s0,0,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,20,0.119760479042,0,167,0.193720273384,0.193720273384
-SYN-HSHUFF.s0,0,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,30,0.179640718563,0,167,0.234065356127,0.234065356127
-SYN-HSHUFF.s0,0,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,33,0.197604790419,0,167,0.234065356127,0.234065356127
+SYN-HSHUFF.s0,0,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,7,0.0419161676647,0,167,0.140282679252,0.140282679252
+SYN-HSHUFF.s0,0,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,7,0.0419161676647,0,167,0.140282679252,0.140282679252
+SYN-HSHUFF.s0,0,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,20,0.119760479042,0,167,0.193720273384,0.193720273384
+SYN-HSHUFF.s0,0,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,20,0.119760479042,0,167,0.193720273384,0.193720273384
+SYN-HSHUFF.s0,0,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,30,0.179640718563,0,167,0.234065356127,0.234065356127
+SYN-HSHUFF.s0,0,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,33,0.197604790419,0,167,0.234065356127,0.234065356127
 SYN-HSHUFF.s0,0,supplied_real,normal,0,development,2,1,0,1,176,176,7,0.0397727272727,2,174,0.140941324703,0.140941324703
 SYN-HSHUFF.s0,0,supplied_real,normal,0,development,2,6,0,1,176,176,7,0.0397727272727,2,174,0.140941324703,0.140941324703
 SYN-HSHUFF.s0,0,supplied_real,normal,0,development,3,1,0,1,176,176,20,0.113636363636,2,170,0.190987131025,0.190987131025
@@ -2759,12 +2759,12 @@ SYN-HSHUFF.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,
 SYN-HSHUFF.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,322,0.964071856287,0,334,0.0287845411708,0.0287845411708
 SYN-HSHUFF.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,202,0.604790419162,0,334,0.136220151855,0.136220151855
 SYN-HSHUFF.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,325,0.973053892216,0,334,0.0287845411708,0.0287845411708
-SYN-HSHUFF.s1,1,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,2,0.0119760479042,0,167,0.203998970335,0.203998970335
-SYN-HSHUFF.s1,1,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,2,0.0119760479042,0,167,0.203998970335,0.203998970335
-SYN-HSHUFF.s1,1,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,11,0.0658682634731,0,167,0.198595860233,0.198595860233
-SYN-HSHUFF.s1,1,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,11,0.0658682634731,0,167,0.198595860233,0.198595860233
-SYN-HSHUFF.s1,1,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,13,0.0778443113772,0,167,0.238595880717,0.238595880717
-SYN-HSHUFF.s1,1,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,18,0.107784431138,0,167,0.238595880717,0.238595880717
+SYN-HSHUFF.s1,1,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,2,0.0119760479042,0,167,0.203998970335,0.203998970335
+SYN-HSHUFF.s1,1,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,2,0.0119760479042,0,167,0.203998970335,0.203998970335
+SYN-HSHUFF.s1,1,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,11,0.0658682634731,0,167,0.198595860233,0.198595860233
+SYN-HSHUFF.s1,1,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,11,0.0658682634731,0,167,0.198595860233,0.198595860233
+SYN-HSHUFF.s1,1,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,13,0.0778443113772,0,167,0.238595880717,0.238595880717
+SYN-HSHUFF.s1,1,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,18,0.107784431138,0,167,0.238595880717,0.238595880717
 SYN-HSHUFF.s1,1,supplied_real,normal,0,development,2,1,0,1,176,176,2,0.0113636363636,2,174,0.204285613163,0.204285613163
 SYN-HSHUFF.s1,1,supplied_real,normal,0,development,2,6,0,1,176,176,2,0.0113636363636,2,174,0.204285613163,0.204285613163
 SYN-HSHUFF.s1,1,supplied_real,normal,0,development,3,1,0,1,176,176,9,0.0511363636364,2,170,0.198744311813,0.198744311813
@@ -2891,12 +2891,12 @@ SYN-HSHUFF.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,
 SYN-HSHUFF.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,324,0.97005988024,0,334,0.0266628060543,0.0266628060543
 SYN-HSHUFF.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,237,0.709580838323,0,334,0.118796260136,0.118796260136
 SYN-HSHUFF.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,327,0.979041916168,0,334,0.0266628060543,0.0266628060543
-SYN-HSHUFF.s2,2,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,2,0.0119760479042,0,167,0.183741268099,0.183741268099
-SYN-HSHUFF.s2,2,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,9,0.0538922155689,0,167,0.183741268099,0.183741268099
-SYN-HSHUFF.s2,2,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,13,0.0778443113772,0,167,0.196286172377,0.196286172377
-SYN-HSHUFF.s2,2,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,21,0.125748502994,0,167,0.196286172377,0.196286172377
-SYN-HSHUFF.s2,2,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,14,0.0838323353293,0,167,0.234545897273,0.234545897273
-SYN-HSHUFF.s2,2,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,23,0.137724550898,0,167,0.234545897273,0.234545897273
+SYN-HSHUFF.s2,2,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,2,0.0119760479042,0,167,0.183741268099,0.183741268099
+SYN-HSHUFF.s2,2,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,9,0.0538922155689,0,167,0.183741268099,0.183741268099
+SYN-HSHUFF.s2,2,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,13,0.0778443113772,0,167,0.196286172377,0.196286172377
+SYN-HSHUFF.s2,2,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,21,0.125748502994,0,167,0.196286172377,0.196286172377
+SYN-HSHUFF.s2,2,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,14,0.0838323353293,0,167,0.234545897273,0.234545897273
+SYN-HSHUFF.s2,2,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,23,0.137724550898,0,167,0.234545897273,0.234545897273
 SYN-HSHUFF.s2,2,supplied_real,normal,0,development,2,1,0,1,176,176,2,0.0113636363636,2,174,0.182728805662,0.182728805662
 SYN-HSHUFF.s2,2,supplied_real,normal,0,development,2,6,0,1,176,176,10,0.0568181818182,2,174,0.182728805662,0.182728805662
 SYN-HSHUFF.s2,2,supplied_real,normal,0,development,3,1,0,1,176,176,13,0.0738636363636,2,170,0.191708687239,0.191708687239
@@ -3023,12 +3023,12 @@ SYN-OCE.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,1,3
 SYN-OCE.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,324,0.97005988024,0,334,0.000536237307418,0.000536237307418
 SYN-OCE.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,215,0.64371257485,0,334,0.048421128367,0.048421128367
 SYN-OCE.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,326,0.976047904192,0,334,0.000536237307418,0.000536237307418
-SYN-OCE.s0,0,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,7,0.0419161676647,0,167,0.374553091641,0.374553091641
-SYN-OCE.s0,0,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,7,0.0419161676647,0,167,0.374553091641,0.374553091641
-SYN-OCE.s0,0,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,17,0.101796407186,0,167,0.424480794944,0.424480794944
-SYN-OCE.s0,0,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,17,0.101796407186,0,167,0.424480794944,0.424480794944
-SYN-OCE.s0,0,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,26,0.155688622754,0,167,0.502833459252,0.502833459252
-SYN-OCE.s0,0,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,30,0.179640718563,0,167,0.502833459252,0.502833459252
+SYN-OCE.s0,0,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,7,0.0419161676647,0,167,0.374553091641,0.374553091641
+SYN-OCE.s0,0,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,7,0.0419161676647,0,167,0.374553091641,0.374553091641
+SYN-OCE.s0,0,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,17,0.101796407186,0,167,0.424480794944,0.424480794944
+SYN-OCE.s0,0,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,17,0.101796407186,0,167,0.424480794944,0.424480794944
+SYN-OCE.s0,0,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,26,0.155688622754,0,167,0.502833459252,0.502833459252
+SYN-OCE.s0,0,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,30,0.179640718563,0,167,0.502833459252,0.502833459252
 SYN-OCE.s0,0,supplied_real,normal,0,development,2,1,0,1,176,176,7,0.0397727272727,2,174,0.3719700001,0.3719700001
 SYN-OCE.s0,0,supplied_real,normal,0,development,2,6,0,1,176,176,7,0.0397727272727,2,174,0.3719700001,0.3719700001
 SYN-OCE.s0,0,supplied_real,normal,0,development,3,1,0,1,176,176,18,0.102272727273,2,170,0.417949093884,0.417949093884
@@ -3155,12 +3155,12 @@ SYN-OCE.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,1,3
 SYN-OCE.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,325,0.973053892216,0,334,0.00730641449269,0.00730641449269
 SYN-OCE.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,203,0.607784431138,0,334,0.0419952532952,0.0419952532952
 SYN-OCE.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,328,0.982035928144,0,334,0.00730641449269,0.00730641449269
-SYN-OCE.s1,1,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,5,0.0299401197605,0,167,0.377428697756,0.377428697756
-SYN-OCE.s1,1,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,5,0.0299401197605,0,167,0.377428697756,0.377428697756
-SYN-OCE.s1,1,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,12,0.0718562874251,0,167,0.488422092612,0.488422092612
-SYN-OCE.s1,1,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,12,0.0718562874251,0,167,0.488422092612,0.488422092612
-SYN-OCE.s1,1,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,14,0.0838323353293,0,167,0.512597132219,0.512597132219
-SYN-OCE.s1,1,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,20,0.119760479042,0,167,0.512597132219,0.512597132219
+SYN-OCE.s1,1,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,5,0.0299401197605,0,167,0.377428697756,0.377428697756
+SYN-OCE.s1,1,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,5,0.0299401197605,0,167,0.377428697756,0.377428697756
+SYN-OCE.s1,1,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,12,0.0718562874251,0,167,0.488422092612,0.488422092612
+SYN-OCE.s1,1,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,12,0.0718562874251,0,167,0.488422092612,0.488422092612
+SYN-OCE.s1,1,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,14,0.0838323353293,0,167,0.512597132219,0.512597132219
+SYN-OCE.s1,1,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,20,0.119760479042,0,167,0.512597132219,0.512597132219
 SYN-OCE.s1,1,supplied_real,normal,0,development,2,1,0,1,176,176,4,0.0227272727273,2,174,0.379000023211,0.379000023211
 SYN-OCE.s1,1,supplied_real,normal,0,development,2,6,0,1,176,176,4,0.0227272727273,2,174,0.379000023211,0.379000023211
 SYN-OCE.s1,1,supplied_real,normal,0,development,3,1,0,1,176,176,10,0.0568181818182,2,170,0.48547252771,0.48547252771
@@ -3287,12 +3287,12 @@ SYN-OCE.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,1,3
 SYN-OCE.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,319,0.955089820359,0,334,0.0078666249562,0.0078666249562
 SYN-OCE.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,226,0.676646706587,0,334,0.0440187469691,0.0440187469691
 SYN-OCE.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,327,0.979041916168,0,334,0.0078666249562,0.0078666249562
-SYN-OCE.s2,2,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,2,0.0119760479042,0,167,0.349909980082,0.349909980082
-SYN-OCE.s2,2,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,2,0.0119760479042,0,167,0.349909980082,0.349909980082
-SYN-OCE.s2,2,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,13,0.0778443113772,0,167,0.468660175373,0.468660175373
-SYN-OCE.s2,2,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,13,0.0778443113772,0,167,0.468660175373,0.468660175373
-SYN-OCE.s2,2,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,14,0.0838323353293,0,167,0.493724568052,0.493724568052
-SYN-OCE.s2,2,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,17,0.101796407186,0,167,0.493724568052,0.493724568052
+SYN-OCE.s2,2,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,2,0.0119760479042,0,167,0.349909980082,0.349909980082
+SYN-OCE.s2,2,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,2,0.0119760479042,0,167,0.349909980082,0.349909980082
+SYN-OCE.s2,2,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,13,0.0778443113772,0,167,0.468660175373,0.468660175373
+SYN-OCE.s2,2,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,13,0.0778443113772,0,167,0.468660175373,0.468660175373
+SYN-OCE.s2,2,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,14,0.0838323353293,0,167,0.493724568052,0.493724568052
+SYN-OCE.s2,2,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,17,0.101796407186,0,167,0.493724568052,0.493724568052
 SYN-OCE.s2,2,supplied_real,normal,0,development,2,1,0,1,176,176,3,0.0170454545455,2,174,0.350993199324,0.350993199324
 SYN-OCE.s2,2,supplied_real,normal,0,development,2,6,0,1,176,176,3,0.0170454545455,2,174,0.350993199324,0.350993199324
 SYN-OCE.s2,2,supplied_real,normal,0,development,3,1,0,1,176,176,14,0.0795454545455,2,170,0.459029329845,0.459029329845
@@ -3419,12 +3419,12 @@ SYN-OLFF.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,1,
 SYN-OLFF.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,242,0.724550898204,0,334,0.0216091907114,0.0216091907114
 SYN-OLFF.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,78,0.233532934132,0,334,0.0606980760511,0.0606980760511
 SYN-OLFF.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,259,0.775449101796,0,334,0.0216091907114,0.0216091907114
-SYN-OLFF.s0,0,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,1,0.0059880239521,0,167,0.314202993792,0.314202993792
-SYN-OLFF.s0,0,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,1,0.0059880239521,0,167,0.314202993792,0.314202993792
-SYN-OLFF.s0,0,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,7,0.0419161676647,0,167,0.725510763861,0.725510763861
-SYN-OLFF.s0,0,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,7,0.0419161676647,0,167,0.725510763861,0.725510763861
-SYN-OLFF.s0,0,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,9,0.0538922155689,0,167,0.78094527819,0.78094527819
-SYN-OLFF.s0,0,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,12,0.0718562874251,0,167,0.78094527819,0.78094527819
+SYN-OLFF.s0,0,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,1,0.0059880239521,0,167,0.314202993792,0.314202993792
+SYN-OLFF.s0,0,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,1,0.0059880239521,0,167,0.314202993792,0.314202993792
+SYN-OLFF.s0,0,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,7,0.0419161676647,0,167,0.725510763861,0.725510763861
+SYN-OLFF.s0,0,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,7,0.0419161676647,0,167,0.725510763861,0.725510763861
+SYN-OLFF.s0,0,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,9,0.0538922155689,0,167,0.78094527819,0.78094527819
+SYN-OLFF.s0,0,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,12,0.0718562874251,0,167,0.78094527819,0.78094527819
 SYN-OLFF.s0,0,supplied_real,normal,0,development,2,1,0,1,176,176,1,0.00568181818182,2,174,0.313569031018,0.313569031018
 SYN-OLFF.s0,0,supplied_real,normal,0,development,2,6,0,1,176,176,1,0.00568181818182,2,174,0.313569031018,0.313569031018
 SYN-OLFF.s0,0,supplied_real,normal,0,development,3,1,0,1,176,176,9,0.0511363636364,2,170,0.729417900545,0.729417900545
@@ -3551,12 +3551,12 @@ SYN-OLFF.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,1,
 SYN-OLFF.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,149,0.446107784431,0,334,0.191529071523,0.191529071523
 SYN-OLFF.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,56,0.167664670659,0,334,0.210801320991,0.210801320991
 SYN-OLFF.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,187,0.559880239521,0,334,0.191529071523,0.191529071523
-SYN-OLFF.s1,1,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,0,0,0,167,0.51753787899,0.51753787899
-SYN-OLFF.s1,1,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,0,0,0,167,0.51753787899,0.51753787899
-SYN-OLFF.s1,1,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,1,0.0059880239521,0,167,0.746453069884,0.746453069884
-SYN-OLFF.s1,1,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,1,0.0059880239521,0,167,0.746453069884,0.746453069884
-SYN-OLFF.s1,1,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,1,0.0059880239521,0,167,0.495667656083,0.495667656083
-SYN-OLFF.s1,1,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,11,0.0658682634731,0,167,0.495667656083,0.495667656083
+SYN-OLFF.s1,1,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,0,0,0,167,0.51753787899,0.51753787899
+SYN-OLFF.s1,1,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,0,0,0,167,0.51753787899,0.51753787899
+SYN-OLFF.s1,1,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,1,0.0059880239521,0,167,0.746453069884,0.746453069884
+SYN-OLFF.s1,1,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,1,0.0059880239521,0,167,0.746453069884,0.746453069884
+SYN-OLFF.s1,1,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,1,0.0059880239521,0,167,0.495667656083,0.495667656083
+SYN-OLFF.s1,1,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,11,0.0658682634731,0,167,0.495667656083,0.495667656083
 SYN-OLFF.s1,1,supplied_real,normal,0,development,2,1,0,1,176,176,0,0,2,174,0.518978942142,0.518978942142
 SYN-OLFF.s1,1,supplied_real,normal,0,development,2,6,0,1,176,176,0,0,2,174,0.518978942142,0.518978942142
 SYN-OLFF.s1,1,supplied_real,normal,0,development,3,1,0,1,176,176,2,0.0113636363636,2,170,0.750471963973,0.750471963973
@@ -3683,12 +3683,12 @@ SYN-OLFF.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,1,
 SYN-OLFF.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,149,0.446107784431,0,334,0.21145749969,0.21145749969
 SYN-OLFF.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,154,0.461077844311,0,334,0.179303110872,0.179303110872
 SYN-OLFF.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,167,0.5,0,334,0.21145749969,0.21145749969
-SYN-OLFF.s2,2,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,2,0.0119760479042,0,167,0.405021532228,0.405021532228
-SYN-OLFF.s2,2,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,2,0.0119760479042,0,167,0.405021532228,0.405021532228
-SYN-OLFF.s2,2,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,7,0.0419161676647,0,167,0.483907102,0.483907102
-SYN-OLFF.s2,2,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,7,0.0419161676647,0,167,0.483907102,0.483907102
-SYN-OLFF.s2,2,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,8,0.0479041916168,0,167,0.500570338772,0.500570338772
-SYN-OLFF.s2,2,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,20,0.119760479042,0,167,0.500570338772,0.500570338772
+SYN-OLFF.s2,2,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,2,0.0119760479042,0,167,0.405021532228,0.405021532228
+SYN-OLFF.s2,2,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,2,0.0119760479042,0,167,0.405021532228,0.405021532228
+SYN-OLFF.s2,2,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,7,0.0419161676647,0,167,0.483907102,0.483907102
+SYN-OLFF.s2,2,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,7,0.0419161676647,0,167,0.483907102,0.483907102
+SYN-OLFF.s2,2,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,8,0.0479041916168,0,167,0.500570338772,0.500570338772
+SYN-OLFF.s2,2,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,20,0.119760479042,0,167,0.500570338772,0.500570338772
 SYN-OLFF.s2,2,supplied_real,normal,0,development,2,1,0,1,176,176,3,0.0170454545455,2,174,0.405826966707,0.405826966707
 SYN-OLFF.s2,2,supplied_real,normal,0,development,2,6,0,1,176,176,3,0.0170454545455,2,174,0.405826966707,0.405826966707
 SYN-OLFF.s2,2,supplied_real,normal,0,development,3,1,0,1,176,176,7,0.0397727272727,2,170,0.483796497664,0.483796497664
@@ -3815,12 +3815,12 @@ SYN-OVCE.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,1,
 SYN-OVCE.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,323,0.967065868263,0,334,0.000536237307418,0.000536237307418
 SYN-OVCE.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,223,0.667664670659,0,334,0.048421128367,0.048421128367
 SYN-OVCE.s0,0,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,326,0.976047904192,0,334,0.000536237307418,0.000536237307418
-SYN-OVCE.s0,0,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,5,0.0299401197605,0,167,0.289259710546,0.289259710546
-SYN-OVCE.s0,0,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,5,0.0299401197605,0,167,0.289259710546,0.289259710546
-SYN-OVCE.s0,0,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,16,0.0958083832335,0,167,0.424480794944,0.424480794944
-SYN-OVCE.s0,0,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,16,0.0958083832335,0,167,0.424480794944,0.424480794944
-SYN-OVCE.s0,0,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,26,0.155688622754,0,167,0.502833459252,0.502833459252
-SYN-OVCE.s0,0,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,30,0.179640718563,0,167,0.502833459252,0.502833459252
+SYN-OVCE.s0,0,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,5,0.0299401197605,0,167,0.289259710546,0.289259710546
+SYN-OVCE.s0,0,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,5,0.0299401197605,0,167,0.289259710546,0.289259710546
+SYN-OVCE.s0,0,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,16,0.0958083832335,0,167,0.424480794944,0.424480794944
+SYN-OVCE.s0,0,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,16,0.0958083832335,0,167,0.424480794944,0.424480794944
+SYN-OVCE.s0,0,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,26,0.155688622754,0,167,0.502833459252,0.502833459252
+SYN-OVCE.s0,0,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,30,0.179640718563,0,167,0.502833459252,0.502833459252
 SYN-OVCE.s0,0,supplied_real,normal,0,development,2,1,0,1,176,176,6,0.0340909090909,2,174,0.288129983196,0.288129983196
 SYN-OVCE.s0,0,supplied_real,normal,0,development,2,6,0,1,176,176,6,0.0340909090909,2,174,0.288129983196,0.288129983196
 SYN-OVCE.s0,0,supplied_real,normal,0,development,3,1,0,1,176,176,18,0.102272727273,2,170,0.417949093884,0.417949093884
@@ -3947,12 +3947,12 @@ SYN-OVCE.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,1,
 SYN-OVCE.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,323,0.967065868263,0,334,0.00730641449269,0.00730641449269
 SYN-OVCE.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,199,0.595808383234,0,334,0.0419952532952,0.0419952532952
 SYN-OVCE.s1,1,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,326,0.976047904192,0,334,0.00730641449269,0.00730641449269
-SYN-OVCE.s1,1,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,2,0.0119760479042,0,167,0.388898949097,0.388898949097
-SYN-OVCE.s1,1,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,2,0.0119760479042,0,167,0.388898949097,0.388898949097
-SYN-OVCE.s1,1,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,9,0.0538922155689,0,167,0.488422092612,0.488422092612
-SYN-OVCE.s1,1,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,9,0.0538922155689,0,167,0.488422092612,0.488422092612
-SYN-OVCE.s1,1,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,11,0.0658682634731,0,167,0.512597132219,0.512597132219
-SYN-OVCE.s1,1,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,17,0.101796407186,0,167,0.512597132219,0.512597132219
+SYN-OVCE.s1,1,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,2,0.0119760479042,0,167,0.388898949097,0.388898949097
+SYN-OVCE.s1,1,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,2,0.0119760479042,0,167,0.388898949097,0.388898949097
+SYN-OVCE.s1,1,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,9,0.0538922155689,0,167,0.488422092612,0.488422092612
+SYN-OVCE.s1,1,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,9,0.0538922155689,0,167,0.488422092612,0.488422092612
+SYN-OVCE.s1,1,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,11,0.0658682634731,0,167,0.512597132219,0.512597132219
+SYN-OVCE.s1,1,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,17,0.101796407186,0,167,0.512597132219,0.512597132219
 SYN-OVCE.s1,1,supplied_real,normal,0,development,2,1,0,1,176,176,2,0.0113636363636,2,174,0.389786314756,0.389786314756
 SYN-OVCE.s1,1,supplied_real,normal,0,development,2,6,0,1,176,176,2,0.0113636363636,2,174,0.389786314756,0.389786314756
 SYN-OVCE.s1,1,supplied_real,normal,0,development,3,1,0,1,176,176,8,0.0454545454545,2,170,0.48547252771,0.48547252771
@@ -4079,12 +4079,12 @@ SYN-OVCE.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,1,
 SYN-OVCE.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,1,1,3,334,167,319,0.955089820359,0,334,0.0078666249562,0.0078666249562
 SYN-OVCE.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,1,334,167,232,0.694610778443,0,334,0.0440187469691,0.0440187469691
 SYN-OVCE.s2,2,hypothetical degradation,AI2_constant_shift,2,development,4,6,1,3,334,167,326,0.976047904192,0,334,0.0078666249562,0.0078666249562
-SYN-OVCE.s2,2,hypothetical degradation,all_channel_gain,0.02,development,2,1,0,1,167,167,2,0.0119760479042,0,167,0.361006332155,0.361006332155
-SYN-OVCE.s2,2,hypothetical degradation,all_channel_gain,0.02,development,2,6,0,1,167,167,6,0.0359281437126,0,167,0.361006332155,0.361006332155
-SYN-OVCE.s2,2,hypothetical degradation,all_channel_gain,0.02,development,3,1,0,1,167,167,13,0.0778443113772,0,167,0.468660175373,0.468660175373
-SYN-OVCE.s2,2,hypothetical degradation,all_channel_gain,0.02,development,3,6,0,1,167,167,21,0.125748502994,0,167,0.468660175373,0.468660175373
-SYN-OVCE.s2,2,hypothetical degradation,all_channel_gain,0.02,development,4,1,0,1,167,167,14,0.0838323353293,0,167,0.493724568052,0.493724568052
-SYN-OVCE.s2,2,hypothetical degradation,all_channel_gain,0.02,development,4,6,0,1,167,167,22,0.131736526946,0,167,0.493724568052,0.493724568052
+SYN-OVCE.s2,2,measurement corruption,all_channel_gain,0.02,development,2,1,0,1,167,167,2,0.0119760479042,0,167,0.361006332155,0.361006332155
+SYN-OVCE.s2,2,measurement corruption,all_channel_gain,0.02,development,2,6,0,1,167,167,6,0.0359281437126,0,167,0.361006332155,0.361006332155
+SYN-OVCE.s2,2,measurement corruption,all_channel_gain,0.02,development,3,1,0,1,167,167,13,0.0778443113772,0,167,0.468660175373,0.468660175373
+SYN-OVCE.s2,2,measurement corruption,all_channel_gain,0.02,development,3,6,0,1,167,167,21,0.125748502994,0,167,0.468660175373,0.468660175373
+SYN-OVCE.s2,2,measurement corruption,all_channel_gain,0.02,development,4,1,0,1,167,167,14,0.0838323353293,0,167,0.493724568052,0.493724568052
+SYN-OVCE.s2,2,measurement corruption,all_channel_gain,0.02,development,4,6,0,1,167,167,22,0.131736526946,0,167,0.493724568052,0.493724568052
 SYN-OVCE.s2,2,supplied_real,normal,0,development,2,1,0,1,176,176,1,0.00568181818182,2,174,0.358879989742,0.358879989742
 SYN-OVCE.s2,2,supplied_real,normal,0,development,2,6,0,1,176,176,7,0.0397727272727,2,174,0.358879989742,0.358879989742
 SYN-OVCE.s2,2,supplied_real,normal,0,development,3,1,0,1,176,176,13,0.0738636363636,2,170,0.459029329845,0.459029329845

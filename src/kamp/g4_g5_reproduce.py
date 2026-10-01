@@ -36,20 +36,23 @@ def worker():
     from kamp.synth.prefix_scenarios import build,audit,OUTPUT_DIR
     from kamp.g4_g5_run import run_correction,run_controls,close_development,freeze_final,run_final,OUT,acceptance
     from kamp.normal_loss_readout import run as loss_run,summarize
-    from kamp.g4_g5_report import development,final
+    from kamp.g4_g5_report import generate
+    from kamp.g4_prefix_diagnostics import development
     import pandas as pd
     print('FRESH COPY: BASELINE',flush=True);baseline()
     print('FRESH COPY: GENERATOR',flush=True)
     build(OUTPUT_DIR,review_reference='research/reviews/G4_P_v1_design_review.md');audit(OUTPUT_DIR)
     print('FRESH COPY: PRIMARY TRAINING',flush=True);run_correction()
     t,_=acceptance(pd.read_csv(OUT/'results.csv'));t.to_csv(OUT/'primary_acceptance_checks.csv',index=False,float_format='%.12g')
-    summarize(OUT,'primary').to_csv(OUT/'primary_normal_loss_checkpoint.csv',index=False,float_format='%.12g')
+    primary_loss=summarize(OUT,'primary')
+    for filename in ('primary_normal_loss_checkpoint.csv','normal_loss_primary.csv'):
+        primary_loss.to_csv(OUT/filename,index=False,float_format='%.12g')
     for scope in ('forward','reverse'):
         print('FRESH COPY: '+scope,flush=True);run_controls(scope)
         p=OUT/'controls'/scope
         summarize(p,scope).to_csv(p/'normal_loss_checkpoint.csv',index=False,float_format='%.12g')
     print('FRESH COPY: DEVELOPMENT CLOSE',flush=True);close_development();loss_run();development()
-    print('FRESH COPY: FIXED FINAL READ',flush=True);freeze_final();run_final();final()
+    print('FRESH COPY: FIXED FINAL READ',flush=True);freeze_final();run_final();generate()
     print('FRESH COPY CLOSED',flush=True)
 
 
@@ -84,7 +87,11 @@ def run_fresh():
         subprocess.run(['git','init','--quiet'],cwd=fresh,check=True)
         subprocess.run(['git','add','src','configs','notebooks'],cwd=fresh,check=True)
         subprocess.run(['git','-c','user.name=KAMP reproduction','-c','user.email=reproduction@local','commit','--quiet','-m','Local reproduction snapshot'],cwd=fresh,check=True)
-        env=os.environ.copy();env['PYTHONPATH']=str(fresh/'src');env['MPLCONFIGDIR']=str(Path(temp)/'mpl')
+        env=os.environ.copy()
+        dependency_paths=[p for p in env.get('PYTHONPATH','').split(os.pathsep)
+                          if p and Path(p).resolve()!=ROOT/'src']
+        env['PYTHONPATH']=os.pathsep.join([str(fresh/'src')]+dependency_paths)
+        env['MPLCONFIGDIR']=str(Path(temp)/'mpl')
         with (AUDIT/'stdout.txt').open('w') as log:
             result=subprocess.run([sys.executable,'-m','kamp.g4_g5_reproduce','--worker'],cwd=fresh,env=env,stdout=log,stderr=subprocess.STDOUT)
         if result.returncode:raise RuntimeError('fresh-copy worker failed; see results/g5/reproduction/stdout.txt')

@@ -41,7 +41,16 @@ def normalize_metadata(meta):
     out=meta.copy()
     out['role']=out.role.replace({'train':'training','dev':'development'})
     out['label']=out.generated_label.astype(int)
-    out['evidence']=out.evidence_class if 'evidence_class' in out else 'hypothetical degradation'
+    # In-memory chronological controls omit these descriptive fields.
+    # Recover them from the frozen card, never treat Track A as a fault.
+    from kamp.synth.prefix_scenarios import frozen_config
+    specs=frozen_config()['scenarios']
+    for field in ('evidence_class','lane','control_role'):
+        declared=out.card_id.map({card:spec[field] for card,spec in specs.items()})
+        if declared.isna().any():raise ValueError('unknown synthetic card metadata')
+        if field not in out:out[field]=declared
+        elif not out[field].eq(declared).all():raise ValueError('metadata disagrees with frozen card: '+field)
+    out['evidence']=out.evidence_class
     for n in NS:
         out[f'visible_n{n}']=out[f'prefix_visible_n{n}'].astype(bool)
     return out

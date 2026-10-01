@@ -38,11 +38,55 @@ def recovery_comparison(loss):
     return frame
 
 
+def normal_alarm_fixes():
+    from scipy.stats import spearmanr
+    rows=[]
+    for scope,path in [('primary',OUT),('forward',OUT/'controls'/'forward'),('reverse',OUT/'controls'/'reverse')]:
+        selected=[]
+        for chunk in pd.read_csv(path/'predictions.csv.gz', usecols=['detector','case_id','family','prefix',
+                'budget','alarm','score'], chunksize=100000):
+            selected.append(chunk[chunk.family.eq('normal') & chunk.prefix.eq(4) & chunk.budget.eq(1)])
+        q=pd.concat(selected,ignore_index=True)
+        for seed in (0,1,2):
+            a=q[q.detector.eq(f'SYN-HCAP.s{seed}')].set_index('case_id')
+            b=q[q.detector.eq(f'SYN-HSEQ.s{seed}')].set_index('case_id').loc[a.index]
+            ok=a.score.notna() & b.score.notna()
+            rows.append(dict(scope=scope,seed=seed,normal_parents=len(a),finite_scores=int(ok.sum()),
+                HCAP_alarms=int(a.alarm.sum()),HSEQ_alarms=int(b.alarm.sum()),
+                fixed=int((a.alarm.eq(1)&b.alarm.eq(0)).sum()),broken=int((a.alarm.eq(0)&b.alarm.eq(1)).sum()),
+                score_rank_spearman=float(spearmanr(a.loc[ok,'score'],b.loc[ok,'score']).statistic)))
+    pd.DataFrame(rows).to_csv(OUT/'posthoc_normal_alarm_fixes.csv',index=False,float_format='%.12g')
+
+
+def probability_coverage():
+    rows=[]
+    for scope,path in [('primary',OUT),('forward',OUT/'controls'/'forward'),
+            ('reverse',OUT/'controls'/'reverse'),('locked',FINAL/'locked'),
+            ('retrospective',FINAL/'retrospective')]:
+        kept=[]
+        for chunk in pd.read_csv(path/'predictions.csv.gz',usecols=['detector','seed','family',
+                'prefix','budget','probability','alarm','abstain'],chunksize=100000):
+            kept.append(chunk[chunk.family.eq('normal')])
+        normal=pd.concat(kept,ignore_index=True)
+        for key,g in normal.groupby(['detector','seed','prefix','budget']):
+            missing=g.probability.isna()
+            rows.append(dict(scope=scope,**dict(zip(['detector','seed','prefix','budget'],key)),
+                normal_parents=len(g),finite_probability_parents=int((~missing).sum()),
+                undefined_probability=int(missing.sum()),alarms=int(g.alarm.sum()),
+                alarming_with_undefined_point_probability=int((g.alarm.eq(1)&missing).sum()),
+                abstentions=int(g.abstain.sum())))
+    pd.DataFrame(rows).to_csv(FINAL/'normal_probability_coverage.csv',index=False)
+
+
 def generate():
+    from kamp.artifact_storage import restore_all
+    restore_all(ROOT/'results')
     verdict = json.loads((OUT/'development_verdict.json').read_text())
     loss = pd.read_csv(OUT/'normal_loss_priority.csv')
     loss['mode'] = loss.detector.str.replace(r'\.s[0-9]+$', '', regex=True)
     recovered = recovery_comparison(loss)
+    normal_alarm_fixes()
+    probability_coverage()
     final_loss = pd.concat([
         summarize(FINAL/'locked', 'locked', model_out=OUT, evaluation_range=(412, 471)),
         summarize(FINAL/'retrospective', 'retrospective', model_out=OUT, evaluation_range=(472, 598))
@@ -77,9 +121,11 @@ def generate():
     diagnostics = []
     for scope, path in [('primary', OUT), ('forward', OUT/'controls'/'forward'),
                         ('reverse', OUT/'controls'/'reverse'), ('locked', FINAL/'locked')]:
-        pp = pd.read_csv(path/'predictions.csv.gz', usecols=['detector','seed','family','severity',
-             'parent_id','prefix','budget','onset','label','alarm','prefix_visible'])
-        absent = pp[pp.label.eq(1) & pp.prefix_visible.isin([False, 0, 'False', 'false'])]
+        kept=[]
+        for chunk in pd.read_csv(path/'predictions.csv.gz', usecols=['detector','seed','family','severity',
+             'parent_id','prefix','budget','onset','label','alarm','prefix_visible'],chunksize=100000):
+            kept.append(chunk[chunk.label.eq(1) & chunk.prefix_visible.isin([False, 0, 'False', 'false'])])
+        absent=pd.concat(kept,ignore_index=True)
         keys = ['detector','seed','family','severity','prefix','budget','onset']
         for key, g in absent.groupby(keys, dropna=False):
             per_parent = g.groupby('parent_id').alarm.mean()
@@ -106,6 +152,9 @@ def generate():
     text += 'BCE reductions do not establish fewer thresholded alarms or unique failure-teacher utility. '
     text += 'Compare HSEQ to HINF, HCAP, shuffled targeting and the extra-normal HMORE rival; preserve all failures in acceptance_checks.csv. '
     text += 'Normal-only risk is a local guidance objective. Weak/held-family safeguards and both chronological directions remain separate checks.\n\n'
+    text += 'An earlier n2/n3 alarm can coexist with an undefined n4 probability. All such alarms remain in the full-policy denominator; '
+    text += 'normal_probability_coverage.csv records them explicitly. Finite-cohort loss does not close the original probability-coverage issue '
+    text += 'or certify the probability-model rubric row. Matched B is a score-only diagnostic here.\n\n'
     text += f'All {len(recovered)} preserved rounded chronological observations agree with the rerun: '
     text += f'{bool(recovered.agrees_with_rounded_observation.all())}. This is numerical summary agreement, not byte recovery of lost models.\n\n'
     text += 'First n2/n3/n4 alarms occur after 0.1/0.2/0.3 seconds of burst observation; actual physical failure onset is unavailable. '

@@ -1,0 +1,17 @@
+{
+  "status": "pre-correction control evidence-class hashes; no model/label/numeric correction",
+  "hashes": {
+    "results/g4/sequential_v3/controls/forward/models.json": "6f786ead7f9c1d1480ab625c777efd4a040c72c03e193d472643fbc1dcd44f25",
+    "results/g4/sequential_v3/controls/forward/predictions.csv.gz": "6ed4597e5e04828c4f809ab6e25e783540671a171e5f33e853fb81143303c366",
+    "results/g4/sequential_v3/controls/forward/results.csv": "245269dd9a7440fa489ee34950fe3c074cffedf855c70ef61ca580a6731ceb00",
+    "results/g4/sequential_v3/controls/forward/thresholds.csv": "c7558e1c078f777d91473ad33f739071cdc8e74067fa678d0f3936c3163c3161",
+    "results/g4/sequential_v3/controls/forward/paired_errors.csv": "63bcea9540012e27d7b74e441585cc8c805d732c4243f0016b890173952465ac",
+    "results/g4/sequential_v3/controls/forward/generator_parameters.json": "c704886efca87d4da935f524ca8a18449c1a3c5b055e70248904a3e228f27fb6",
+    "results/g4/sequential_v3/controls/reverse/models.json": "929673380e36586341e1ef7eaa02b08caf5da41aff477cd40c24421378652f2b",
+    "results/g4/sequential_v3/controls/reverse/predictions.csv.gz": "c175b22e63c891c8a98b55a4de2c59f62d3e6249863111ff9053d131a0a917b6",
+    "results/g4/sequential_v3/controls/reverse/results.csv": "769b15c3f951a873e61d3190aa71e8032fc3313a3c94776c2df357cfa7900ba8",
+    "results/g4/sequential_v3/controls/reverse/thresholds.csv": "d89564bec6b454468e3400399aeb856ae980f0dd1ada9876a9b04e5ae9a9726d",
+    "results/g4/sequential_v3/controls/reverse/paired_errors.csv": "c8d058ee4bd9a8b3129713344cfcba341e1cd643bcede7cdd1a61fd61ebccc9b",
+    "results/g4/sequential_v3/controls/reverse/generator_parameters.json": "72e0d5082ab28416dcdc219f61e168fa6c99788ca20a7592244b41b8f1a6bff1"
+  }
+}

@@ -194,6 +194,19 @@ def freeze_final():
            'src/kamp/paper_code.py','src/kamp/source_training.py','src/kamp/prefix_sequential.py','src/kamp/g4_g5_run.py',
            'results/g4/sequential_v3/models.json','results/g4/sequential_v3/development_verdict.json']
     # Include every executable/source and raw-input dependency, not just adapters.
+    development_paths=[
+        'research/g4/AFTER_FAILURE_RESEARCH_2026-10-02.md',
+        'research/reviews/EXP015_recovered_result_checks.py',
+        'research/reviews/EXP015_recovered_artifact_audit.json',
+        'research/checkpoints/2026-10-02_FINAL_READ_READINESS.md',
+        'results/g4/sequential_v3/acceptance_checks.csv',
+        'results/g4/sequential_v3/normal_loss_priority.csv',
+        'results/g4/sequential_v3/normal_loss_priority_summary.csv',
+        'results/g4/sequential_v3/sensitivity_seed_summary.csv',
+        'results/g4/sequential_v3/posthoc_normal_alarm_fixes.csv']
+    for directory in [OUT,OUT/'controls/forward',OUT/'controls/reverse']:
+        development_paths.extend(str((directory/name).relative_to(ROOT))
+            for name in ('models.json','scope.json','results.csv','thresholds.csv','head_convergence.csv','cell_guard.csv'))
     paths=sorted(set(paths+[
         str(p.relative_to(ROOT)) for p in (ROOT/'src'/'kamp').rglob('*.py')]+[
         str(p.relative_to(ROOT)) for p in (ROOT/'data'/'raw').rglob('*') if p.is_file()]+[
@@ -204,7 +217,7 @@ def freeze_final():
         'data/generated/prefix_v1/config.json','data/generated/prefix_v1/scenario_manifest.json']+[
         str(p.relative_to(ROOT)) for p in (ROOT/'scripts').rglob('*.py')]+[
         str(p.relative_to(ROOT)) for p in (ROOT/'data'/'generated'/'prefix_v1').rglob('*')
-        if p.is_file() and p.name not in {'construction_report.json'}]))
+        if p.is_file() and p.name not in {'construction_report.json'}]+development_paths))
     manifest={'experiment':'EXP-016','development_verdict':verdict,'all_fixed_candidates_read':True,
         'no_new_fit_or_selection_after_read':True,'real_status':'already-consumed retrospective one abnormal recording',
         'locked_synthetic_threshold':'normal352–411 only; locked parent labels not used for threshold',

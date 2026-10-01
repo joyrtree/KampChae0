@@ -1,0 +1,16 @@
+[
+  {
+    "scope": "forward",
+    "prediction_rows": 1306278,
+    "numeric_and_identity_exact": true,
+    "models_and_thresholds_byte_identical": true,
+    "evidence_rows_corrected": 31062
+  },
+  {
+    "scope": "reverse",
+    "prediction_rows": 1306278,
+    "numeric_and_identity_exact": true,
+    "models_and_thresholds_byte_identical": true,
+    "evidence_rows_corrected": 31062
+  }
+]

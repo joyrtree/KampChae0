@@ -1,0 +1,25 @@
+{
+  "scopes": {
+    "primary": {
+      "constraints_pass": false,
+      "strict_normal_benefit": false,
+      "provisional_accept": false,
+      "note": "No severity-search branch; use the predeclared strict-normal-gain route."
+    },
+    "forward": {
+      "constraints_pass": false,
+      "strict_normal_benefit": false,
+      "provisional_accept": false,
+      "note": "No severity-search branch; use the predeclared strict-normal-gain route."
+    },
+    "reverse": {
+      "constraints_pass": false,
+      "strict_normal_benefit": false,
+      "provisional_accept": false,
+      "note": "No severity-search branch; use the predeclared strict-normal-gain route."
+    }
+  },
+  "verdict": "REJECT",
+  "deployment_recommendation": "retain original G3 B",
+  "selection_uses_locked_or_report": false
+}

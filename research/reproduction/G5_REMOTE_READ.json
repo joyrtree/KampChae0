@@ -1,0 +1,103 @@
+{
+  "files": {
+    "results/g5/final_v3/first_alarm_distribution.csv": {
+      "bytes": 1790,
+      "sha256": "61db53c71dbd6b239866f412b6b7f8501bc6415fd538999514889131fff70fc2"
+    },
+    "results/g5/final_v3/locked/normal_loss_common_ids.csv": {
+      "bytes": 2499,
+      "sha256": "2c7ce2bd4a7362cdc4cd5dd692a9cb45bee58648951096004fc388f11c8ea4fc"
+    },
+    "results/g5/final_v3/locked/paired_errors.csv": {
+      "bytes": 4774764,
+      "sha256": "a53870a00aa85242056f78ab528c3ee8816b36cc097c90a31cd7e5c8dd0b6e31"
+    },
+    "results/g5/final_v3/locked/predictions.csv.gz": {
+      "bytes": 7563614,
+      "sha256": "94f8e377c84dc5757c1465a2bfcffc6b0cfc30bead6c4fa889222b7c8bf986ea"
+    },
+    "results/g5/final_v3/locked/results.csv": {
+      "bytes": 558499,
+      "sha256": "c3152b227c2da323a55e0db0c81627898e797a1d89256267a36933d86b85e221"
+    },
+    "results/g5/final_v3/normal_loss.csv": {
+      "bytes": 48990,
+      "sha256": "65f5d79d383c23972fd69bd6de030bc490189f03634d157e3a2c17fd5245007b"
+    },
+    "results/g5/final_v3/normal_loss_summary.csv": {
+      "bytes": 34705,
+      "sha256": "689622059541f1d0ed9f852bb2c869039672c4eff4a8563fc18eb41dbcc7ab32"
+    },
+    "results/g5/final_v3/normal_probability_coverage.csv": {
+      "bytes": 39932,
+      "sha256": "0b60ca0f6ce60536ca338145143754027bd26b0086e9f158e3d629c3088343e0"
+    },
+    "results/g5/final_v3/onset_absent_alarm_diagnostics.csv": {
+      "bytes": 232857,
+      "sha256": "32b58d43daf1eb06fd6762813faf392c2b1e03cec36199a59d14988ea444ae5b"
+    },
+    "results/g5/final_v3/retrospective/normal_loss_common_ids.csv": {
+      "bytes": 7938,
+      "sha256": "123331e0f19a48201597e7a2bf9017f06af6ac8894b2413a66c2e033e44b3acb"
+    },
+    "results/g5/final_v3/retrospective/paired_errors.csv": {
+      "bytes": 481263,
+      "sha256": "122f80e20a442bf70f13040a41eb90755862fd5b81c933a7336f8bb4a22d487a"
+    },
+    "results/g5/final_v3/retrospective/predictions.csv.gz": {
+      "bytes": 498443,
+      "sha256": "5b459b05ed5e0229db47b344b66bc02ff511355cd0e88f7efd68cf9f8e2a57db"
+    },
+    "results/g5/final_v3/retrospective/results.csv": {
+      "bytes": 43385,
+      "sha256": "8d143dfea4d4ca1f1040e45063a606d2d9ff64682b715f3e9462079884c142c8"
+    },
+    "results/g5/final_v3/retrospective_metrics.csv": {
+      "bytes": 15053,
+      "sha256": "abda35737f85bb25ce1765488f5d4145ed7765b99dc908834ad703c3c93c4f12"
+    },
+    "results/g5/final_v3/retrospective_summary.csv": {
+      "bytes": 7334,
+      "sha256": "89039d1c2c760e4ab9b1fed826e418de2898b1eb50b9e5ea32df1b3d1c461d7a"
+    },
+    "results/g5/final_v3/thresholds.csv": {
+      "bytes": 38948,
+      "sha256": "94e384c88ebd79630a12ab1746697811f6bbd1a9315d4a859b6dda8387225f9e"
+    }
+  },
+  "fresh_installed_ci_environment": true,
+  "frozen_inputs_verified": 114,
+  "full_reproduction": "NOT_YET_RUN",
+  "human_scientific_acceptance": false,
+  "independent_g5_audit_sha256": "b9d54aedda8aeeb76e400869fd65f7e7ee12a6827b0115cc7e96c54ea3ea5a7c",
+  "matched_reference_sha256": {
+    "first_alarm_distribution.csv": "61db53c71dbd6b239866f412b6b7f8501bc6415fd538999514889131fff70fc2",
+    "locked/paired_errors.csv": "a53870a00aa85242056f78ab528c3ee8816b36cc097c90a31cd7e5c8dd0b6e31",
+    "locked/predictions.csv.gz": "94f8e377c84dc5757c1465a2bfcffc6b0cfc30bead6c4fa889222b7c8bf986ea",
+    "retrospective/predictions.csv.gz": "5b459b05ed5e0229db47b344b66bc02ff511355cd0e88f7efd68cf9f8e2a57db"
+  },
+  "new_fitting_or_selection": false,
+  "orchestration_sha256": "4ede7c1ce6648024a50ee46da984625a3bd322c4f61875df963dadea9fb08de3",
+  "original_freeze_unchanged": true,
+  "phase": "fixed_g5",
+  "registered_g4_verdict": "REJECT",
+  "registered_normal_only_calibration": true,
+  "restored_archive_views": 7,
+  "reviewer_source_sha256": "eaed268e29d7a788ab1bcb61e4116088ef036b55e0b6f5e21696f53e5ef65703",
+  "run_id": "37013874728",
+  "scientific_reference_count": 16,
+  "source_head": "167515ac90cdffc298e028808d05c9c62e8eb466",
+  "status": "PASS",
+  "submission_fallback": "original G3 B",
+  "versions": {
+    "ipykernel": "7.3.0",
+    "matplotlib": "3.10.8",
+    "nbconvert": "7.17.1",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "python": "3.12.14",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0",
+    "torch": "2.14.1+cpu"
+  }
+}

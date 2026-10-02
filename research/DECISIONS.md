@@ -446,3 +446,7 @@ Corrected chronological evidence metadata and paired exports do not change fitte
 - Original G5 reviewer source and Markdown were recovered from the critic's exact tool-call history; SHA256 and remote round-trip bytes match. Generated reviewer JSON is not invented.
 - Local execution is unavailable. Exact dependency wheels and Python3.12.14 are available for Ubuntu24.04; add a bounded GitHub Actions continuation to execute unchanged G5 source and the exact reviewer, then the original notebook Run-All. Jobs and automatic result publication are limited to this repository/branch and reviewed result paths.
 - Before G5 publication, require all114 frozen hashes and known locked/retrospective artifact hashes to match, and independent arithmetic review to pass. Before complete reproduction, require all16 scientific reference outputs. Preserve failed strict comparisons and actual errors without a new search or tolerance relaxation; use no force-push. Jobs are not reported as completed until actual run evidence is available.
+
+## 2026-10-02 — Fixed remote G5 read and complete scientific output delivery
+
+Unchanged source/models/raw/configuration and all 114 frozen input hashes were verified before and after execution. All 16 G5 outputs and exact known reference hashes pass; the recovered original G5 arithmetic reviewer passes. Runtime and exact artifact hashes are in research/reproduction/G5_REMOTE_READ.json. The original registered G4 negative result and G3 B remain. Full notebook reproduction is a separate next job.

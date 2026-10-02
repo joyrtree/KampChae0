@@ -1,25 +1,24 @@
 {
-  "schema": "g5_partial_delivery_v1",
-  "date_kst": "2026-10-02",
-  "repository": "joyrtree/KampChae0",
-  "branch": "kampye",
-  "parent_commit": "bda9df59dea7443dbe8748046c09c6728f1f2d40",
-  "complete_g5_delivery": false,
-  "frozen_manifest": {
-    "path": "results/g5/final_v3/freeze_manifest.json",
-    "sha256": "2d307bfa7c0a5931963a311d4f6d3cddd284c503383fb0d6cd50187e20da1334",
-    "input_count": 114,
-    "changed_by_this_checkpoint": false
-  },
-  "delivered_scientific_files": [
+  "archive_recovery_targets": [
     {
-      "path": "results/g5/final_v3/retrospective/predictions.csv.gz",
-      "git_blob_sha": "ff360281013fb6ff76df8633f2e35e144c381641",
-      "size_bytes": 498443,
-      "upload_sha_independently_verified": true
+      "part_count": 2,
+      "path": "results/g5/final_v3/locked/paired_errors.csv",
+      "sha256": "a53870a00aa85242056f78ab528c3ee8816b36cc097c90a31cd7e5c8dd0b6e31",
+      "size_bytes": 4774764
+    },
+    {
+      "part_count": 3,
+      "path": "results/g5/final_v3/locked/predictions.csv.gz",
+      "sha256": "94f8e377c84dc5757c1465a2bfcffc6b0cfc30bead6c4fa889222b7c8bf986ea",
+      "size_bytes": 7563614
     }
   ],
-  "missing_scientific_files": [
+  "branch": "kampye",
+  "complete_g5_delivery": true,
+  "complete_scientific_reference_set": true,
+  "date_kst": "2026-10-02",
+  "delivered_scientific_files": [
+    "results/g5/final_v3/first_alarm_distribution.csv",
     "results/g5/final_v3/locked/normal_loss_common_ids.csv",
     "results/g5/final_v3/locked/paired_errors.csv",
     "results/g5/final_v3/locked/predictions.csv.gz",
@@ -30,54 +29,28 @@
     "results/g5/final_v3/onset_absent_alarm_diagnostics.csv",
     "results/g5/final_v3/retrospective/normal_loss_common_ids.csv",
     "results/g5/final_v3/retrospective/paired_errors.csv",
+    "results/g5/final_v3/retrospective/predictions.csv.gz",
     "results/g5/final_v3/retrospective/results.csv",
+    "results/g5/final_v3/retrospective_metrics.csv",
+    "results/g5/final_v3/retrospective_summary.csv",
     "results/g5/final_v3/thresholds.csv"
   ],
+  "frozen_manifest": {
+    "changed_by_this_checkpoint": false,
+    "input_count": 114,
+    "path": "results/g5/final_v3/freeze_manifest.json",
+    "sha256": "2d307bfa7c0a5931963a311d4f6d3cddd284c503383fb0d6cd50187e20da1334"
+  },
+  "independent_g5_audit": "PASS",
   "missing_review_files": [
     "research/reviews/EXP015_2026_10_02_independent_checks.py",
     "research/reviews/EXP015_2026_10_02_independent_checks_corrected.py",
     "research/reviews/EXP015_2026_10_02_independent_audit.json",
-    "research/reviews/EXP015_2026_10_02_review.md",
-    "research/reviews/EXP016_2026-10-02_independent_checks.json"
+    "research/reviews/EXP015_2026_10_02_review.md"
   ],
+  "missing_scientific_files": [],
   "missing_supporting_files": [
-    "results/g4/sequential_v3/controls_recovery_comparison.csv",
-    "research/gates/G4_G5_2026-10-02_execution.md",
     "research/checkpoints/2026-10-02_G5_COMPLETED.md"
-  ],
-  "reproduction": {
-    "status": "NOT_VERIFIED",
-    "last_observed_stage": "DEVELOPMENT CLOSE after primary/forward/reverse training",
-    "missing_evidence": [
-      "results/g5/reproduction/audit.json",
-      "results/g5/reproduction/comparison.csv",
-      "results/g5/reproduction/stdout.txt"
-    ],
-    "fresh_environment": false,
-    "notebook_gui_verified": false,
-    "complete_reference_set_required": true,
-    "remote_route": "Fixed pinned GitHub Actions: unchanged G5 source scoring and exact recovered reviewer, then original notebook strict complete-reference replay.",
-    "remote_route_status": "PREPARED_NOT_RUN"
-  },
-  "scientific_disposition": {
-    "g4": "REJECT",
-    "submission_fallback": "original G3 B",
-    "new_selection": false,
-    "human_scientific_acceptance": false
-  },
-  "archive_recovery_targets": [
-    {
-      "path": "results/g5/final_v3/locked/paired_errors.csv",
-      "sha256": "a53870a00aa85242056f78ab528c3ee8816b36cc097c90a31cd7e5c8dd0b6e31",
-      "size_bytes": 4774764,
-      "part_count": 2
-    },
-    {
-      "path": "results/g5/final_v3/locked/predictions.csv.gz",
-      "sha256": "94f8e377c84dc5757c1465a2bfcffc6b0cfc30bead6c4fa889222b7c8bf986ea",
-      "size_bytes": 7563614,
-      "part_count": 3
-    }
   ],
   "notes": [
     "Review and execution findings were recorded before environment disconnection; unavailable original files are not replaced by invented outputs.",
@@ -85,6 +58,7 @@
     "Manifest is outside Run-All scientific result roots to avoid introducing a non-produced delivery audit into strict scientific-byte comparison.",
     "The frozen Run-All comparer enumerates existing reference files only; a PASS on a partial checkout cannot certify the omitted 15 G5 scientific references."
   ],
+  "parent_commit": "bda9df59dea7443dbe8748046c09c6728f1f2d40",
   "recovered_files": [
     {
       "path": "results/g5/final_v3/first_alarm_distribution.csv",
@@ -116,5 +90,96 @@
       "sha": "8cc2c21591b99b96922d8e88ff975929db55e4d0",
       "size": 26596
     }
-  ]
+  ],
+  "remote_fixed_read_record": "research/reproduction/G5_REMOTE_READ.json",
+  "repository": "joyrtree/KampChae0",
+  "reproduction": {
+    "complete_reference_set_required": true,
+    "fresh_environment": false,
+    "last_observed_stage": "DEVELOPMENT CLOSE after primary/forward/reverse training",
+    "missing_evidence": [
+      "results/g5/reproduction/audit.json",
+      "results/g5/reproduction/comparison.csv",
+      "results/g5/reproduction/stdout.txt"
+    ],
+    "notebook_gui_verified": false,
+    "remote_route": "Fixed pinned GitHub Actions: unchanged G5 source scoring and exact recovered reviewer, then original notebook strict complete-reference replay.",
+    "remote_route_status": "PREPARED_NOT_RUN",
+    "status": "PENDING_THIS_RUN",
+    "workflow_run_id": "37013874728"
+  },
+  "schema": "g5_partial_delivery_v1",
+  "scientific_disposition": {
+    "g4": "REJECT",
+    "human_scientific_acceptance": false,
+    "new_selection": false,
+    "submission_fallback": "original G3 B"
+  },
+  "scientific_file_sha256": {
+    "results/g5/final_v3/first_alarm_distribution.csv": {
+      "bytes": 1790,
+      "sha256": "61db53c71dbd6b239866f412b6b7f8501bc6415fd538999514889131fff70fc2"
+    },
+    "results/g5/final_v3/locked/normal_loss_common_ids.csv": {
+      "bytes": 2499,
+      "sha256": "2c7ce2bd4a7362cdc4cd5dd692a9cb45bee58648951096004fc388f11c8ea4fc"
+    },
+    "results/g5/final_v3/locked/paired_errors.csv": {
+      "bytes": 4774764,
+      "sha256": "a53870a00aa85242056f78ab528c3ee8816b36cc097c90a31cd7e5c8dd0b6e31"
+    },
+    "results/g5/final_v3/locked/predictions.csv.gz": {
+      "bytes": 7563614,
+      "sha256": "94f8e377c84dc5757c1465a2bfcffc6b0cfc30bead6c4fa889222b7c8bf986ea"
+    },
+    "results/g5/final_v3/locked/results.csv": {
+      "bytes": 558499,
+      "sha256": "c3152b227c2da323a55e0db0c81627898e797a1d89256267a36933d86b85e221"
+    },
+    "results/g5/final_v3/normal_loss.csv": {
+      "bytes": 48990,
+      "sha256": "65f5d79d383c23972fd69bd6de030bc490189f03634d157e3a2c17fd5245007b"
+    },
+    "results/g5/final_v3/normal_loss_summary.csv": {
+      "bytes": 34705,
+      "sha256": "689622059541f1d0ed9f852bb2c869039672c4eff4a8563fc18eb41dbcc7ab32"
+    },
+    "results/g5/final_v3/normal_probability_coverage.csv": {
+      "bytes": 39932,
+      "sha256": "0b60ca0f6ce60536ca338145143754027bd26b0086e9f158e3d629c3088343e0"
+    },
+    "results/g5/final_v3/onset_absent_alarm_diagnostics.csv": {
+      "bytes": 232857,
+      "sha256": "32b58d43daf1eb06fd6762813faf392c2b1e03cec36199a59d14988ea444ae5b"
+    },
+    "results/g5/final_v3/retrospective/normal_loss_common_ids.csv": {
+      "bytes": 7938,
+      "sha256": "123331e0f19a48201597e7a2bf9017f06af6ac8894b2413a66c2e033e44b3acb"
+    },
+    "results/g5/final_v3/retrospective/paired_errors.csv": {
+      "bytes": 481263,
+      "sha256": "122f80e20a442bf70f13040a41eb90755862fd5b81c933a7336f8bb4a22d487a"
+    },
+    "results/g5/final_v3/retrospective/predictions.csv.gz": {
+      "bytes": 498443,
+      "sha256": "5b459b05ed5e0229db47b344b66bc02ff511355cd0e88f7efd68cf9f8e2a57db"
+    },
+    "results/g5/final_v3/retrospective/results.csv": {
+      "bytes": 43385,
+      "sha256": "8d143dfea4d4ca1f1040e45063a606d2d9ff64682b715f3e9462079884c142c8"
+    },
+    "results/g5/final_v3/retrospective_metrics.csv": {
+      "bytes": 15053,
+      "sha256": "abda35737f85bb25ce1765488f5d4145ed7765b99dc908834ad703c3c93c4f12"
+    },
+    "results/g5/final_v3/retrospective_summary.csv": {
+      "bytes": 7334,
+      "sha256": "89039d1c2c760e4ab9b1fed826e418de2898b1eb50b9e5ea32df1b3d1c461d7a"
+    },
+    "results/g5/final_v3/thresholds.csv": {
+      "bytes": 38948,
+      "sha256": "94e384c88ebd79630a12ab1746697811f6bbd1a9315d4a859b6dda8387225f9e"
+    }
+  },
+  "scientific_reference_count": 16
 }

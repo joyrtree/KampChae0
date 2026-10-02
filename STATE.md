@@ -2,11 +2,11 @@
 
 ## Latest update — 2026-10-02 (supersedes historical sections below)
 
-The exact G5 retrospective predictions are committed; their saved-prediction-derived metrics, seed summary and byte-identical first-alarm distribution are now recovered. Exact original independent G5 reviewer source and Markdown are recovered with matching SHA256. Scientific delivery remains partial (12 outputs missing); the independent reviewer JSON is not yet restored. Evidence: research/recovery/EXP016_2026-10-02_retrospective_prediction_recovery.json.
+The fixed G5 read was re-executed from the unchanged 114-input freeze in a fresh pinned CI environment. All 16 scientific outputs are present, original locked prediction/pair hashes and retrospective reference hashes agree, and the exact recovered independent G5 reviewer passes. Large locked files use verified lossless parts. Evidence: research/reproduction/G5_REMOTE_READ.json.
 
-The local execution environment is unavailable. A bounded remote workflow uses exact Python3.12.14 and unchanged requirements_g4_g5.txt, verifies all114 frozen inputs, re-executes the fixed saved-state G5 read, requires exact known output hashes and reruns the original independent reviewer before publishing. It then executes the original Run-All notebook against the complete16-file reference set with unchanged strict comparison. These jobs are PREPARED, not yet certified run or PASS.
+Registered G4 REJECT and original G3 B fallback remain. No candidate fitting/selection or outcome-driven tuning occurred; registered normal-only calibration was used. Prior G4 reviewer delivery gaps remain listed in the delivery manifest.
 
-Registered G4 REJECT and original G3B submission fallback remain. No new candidate configuration or selection is authorized. Workflow/runtime records distinguish actual result completion, review, strict byte reproduction, GUI execution and human acceptance. Historical sections are retained below.
+Complete-reference headless notebook reproduction is still pending. Do not infer human acceptance, field calibration, physical lead time, GUI verification, a submission ZIP or compliance closure.
 
 Updated: 2026-09-30 — **Team REVISE of the revised G4 recommendation: synthetic-first G4-S PLAN is active; next stop is the named-card BUILD/use-mode/split gate.** The earlier revised gate package remains a historical real-only finding (`research/gates/G4_2026-09-30_rev2.md`).
 Backbone fallback fixed: **B**. This authorization changes the prospective harness route and permits PLAN/critique, not synthetic BUILD, unapproved experiments, or G5. The project is submittable from here — Run-All regenerates

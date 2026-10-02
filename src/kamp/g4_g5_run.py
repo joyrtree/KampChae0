@@ -188,6 +188,21 @@ def close_development():
     return summary
 
 
+def development_archive_paths():
+    paths=[OUT/'paired_errors.csv']
+    for name in ('forward','reverse'):
+        paths.extend(OUT/'controls'/name/filename for filename in
+                     ('predictions.csv.gz','training_weights.csv.gz','paired_errors.csv'))
+    return paths
+
+
+def checkpoint_development_storage():
+    from kamp.artifact_storage import archive_file,restore_file
+    for path in development_archive_paths():
+        restore_file(path)
+        archive_file(path)
+
+
 def freeze_final():
     verdict=json.loads((OUT/'development_verdict.json').read_text())
     paths=['configs/paper_sources.json','configs/prefix_sequential_v2.json','research/experiments/EXP-015/card.md',
@@ -195,6 +210,13 @@ def freeze_final():
            'results/g4/sequential_v3/models.json','results/g4/sequential_v3/development_verdict.json']
     # Include every executable/source and raw-input dependency, not just adapters.
     development_paths=[
+        'configs/prefix_study_v1.json',
+        'research/g4/scenarios/SC-P_v1.md',
+        'research/g4/EXECUTION_SCOPE_2026-10-01.md',
+        'research/reviews/G4_P_v1_design_review.md',
+        'research/checkpoints/2026-10-02_controls_observation_partial.json',
+        'research/experiments/EXP-013/card.md',
+        'results/g3/exp004_scores.csv',
         'research/g4/AFTER_FAILURE_RESEARCH_2026-10-02.md',
         'research/reviews/EXP015_recovered_result_checks.py',
         'research/reviews/EXP015_recovered_artifact_audit.json',
@@ -206,7 +228,14 @@ def freeze_final():
         'results/g4/sequential_v3/posthoc_normal_alarm_fixes.csv']
     for directory in [OUT,OUT/'controls/forward',OUT/'controls/reverse']:
         development_paths.extend(str((directory/name).relative_to(ROOT))
-            for name in ('models.json','scope.json','results.csv','thresholds.csv','head_convergence.csv','cell_guard.csv'))
+            for name in ('models.json','scope.json','results.csv','thresholds.csv','head_convergence.csv','cell_guard.csv',
+                         'predictions.csv.gz','training_weights.csv.gz','paired_errors.csv'))
+    development_paths.append(str((OUT/'source_checks.json').relative_to(ROOT)))
+    for name in ('forward','reverse'):
+        development_paths.append(str((OUT/'controls'/name/'generator_parameters.json').relative_to(ROOT)))
+    checkpoint_development_storage()
+    development_paths.extend(str((Path(str(path)+'.parts')/'manifest.json').relative_to(ROOT))
+                             for path in development_archive_paths())
     paths=sorted(set(paths+[
         str(p.relative_to(ROOT)) for p in (ROOT/'src'/'kamp').rglob('*.py')]+[
         str(p.relative_to(ROOT)) for p in (ROOT/'data'/'raw').rglob('*') if p.is_file()]+[

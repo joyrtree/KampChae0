@@ -36,7 +36,7 @@ def worker():
     from kamp.synth.prefix_scenarios import build,audit,OUTPUT_DIR
     from kamp.g4_g5_run import run_correction,run_controls,close_development,freeze_final,run_final,OUT,acceptance
     from kamp.normal_loss_readout import run as loss_run,summarize
-    from kamp.g4_g5_report import generate
+    from kamp.g4_g5_report import generate,normal_alarm_fixes
     from kamp.g4_prefix_diagnostics import development
     import pandas as pd
     print('FRESH COPY: BASELINE',flush=True);baseline()
@@ -51,7 +51,7 @@ def worker():
         print('FRESH COPY: '+scope,flush=True);run_controls(scope)
         p=OUT/'controls'/scope
         summarize(p,scope).to_csv(p/'normal_loss_checkpoint.csv',index=False,float_format='%.12g')
-    print('FRESH COPY: DEVELOPMENT CLOSE',flush=True);close_development();loss_run();development()
+    print('FRESH COPY: DEVELOPMENT CLOSE',flush=True);close_development();loss_run();development();normal_alarm_fixes()
     print('FRESH COPY: FIXED FINAL READ',flush=True);freeze_final();run_final();generate()
     print('FRESH COPY CLOSED',flush=True)
 

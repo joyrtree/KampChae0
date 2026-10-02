@@ -1,0 +1,70 @@
+{
+  "recorded_date_kst": "2026-10-03",
+  "original_notebook": {
+    "run_id": 37013874728,
+    "status": "MISMATCH",
+    "files_compared": 104,
+    "files_passed": 87,
+    "files_failed": 17,
+    "g5_scientific_outputs_byte_identical": 16
+  },
+  "diagnostic": {
+    "run_id": 37036546775,
+    "status": "MISMATCH",
+    "capture_job_conclusion": "success",
+    "files_compared": 104,
+    "files_passed": 64,
+    "files_failed": 40,
+    "g5_scientific_outputs_byte_identical": 11,
+    "g5_scientific_outputs_with_numeric_differences": 5,
+    "elapsed_seconds": 1082.40069937706
+  },
+  "frozen_inputs_verified": 114,
+  "reference_artifacts_changed": false,
+  "original_reproduction_evidence_preserved": true,
+  "prediction_case_alignment_and_discrete_decisions": "All8 differing prediction tables retain identical row counts, headers, case IDs and all fields other than numerical score/threshold/probability columns.",
+  "predictions_compared": 3566840,
+  "g5_max_absolute_probability_difference": 1.000088900582341e-12,
+  "all_prediction_max_absolute_probability_difference": 3.294808870180077e-12,
+  "all_prediction_max_absolute_score_difference": 3.0000137485330924e-8,
+  "models": [
+    {
+      "path": "results/g4/sequential_v3/controls/forward/models.json",
+      "fields": 26436,
+      "numeric_fields": 26436,
+      "max_abs": 1.258437798412615e-12,
+      "where": "$.SYN-OLFF.s1.2.weights[0][1][14]",
+      "nonnumeric": []
+    },
+    {
+      "path": "results/g4/sequential_v3/controls/reverse/models.json",
+      "fields": 26429,
+      "numeric_fields": 26429,
+      "max_abs": 6.6606442583605485e-12,
+      "where": "$.SYN-HFAIL.s0.2.weights[2][0]",
+      "nonnumeric": []
+    },
+    {
+      "path": "results/g4/sequential_v3/models.json",
+      "fields": 1043,
+      "numeric_fields": 1043,
+      "max_abs": 3.7414515929867775e-14,
+      "where": "$.SYN-HINF.s2.3.weights[3]",
+      "nonnumeric": []
+    }
+  ],
+  "exp013_nonexcluded_json_failure": {
+    "field": "runtime.platform",
+    "original": "Linux-6.18.44-x86_64-with-glibc2.39",
+    "regenerated": "Linux-6.17.0-1022-azure-x86_64-with-glibc2.39"
+  },
+  "interpretation": "Observed numerical differences explain scientific SHA mismatches; hardware/BLAS effects are plausible but were not isolated causally. No tolerance or strict comparison was changed; no portable byte-identity PASS is certified.",
+  "full_evidence": "research/reproduction/strict_mismatch_diagnostic/report.json",
+  "failing_regenerated_files": "research/reproduction/strict_mismatch_diagnostic/regenerated/",
+  "scientific_disposition": {
+    "g4": "REJECT",
+    "fallback": "original G3 B",
+    "new_selection": false,
+    "human_scientific_acceptance": false
+  }
+}

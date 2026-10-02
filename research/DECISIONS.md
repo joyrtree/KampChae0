@@ -445,7 +445,7 @@ Corrected chronological evidence metadata and paired exports do not change fitte
 - Actual saved prediction gzip was CRC32/ISIZE/UTF-8 and case/grid audited, with 27,528 rows and31 detectors. Derived retrospective metrics186rows and seed summary66rows follow the frozen source definitions. The first-alarm distribution matches its original Git blob and SHA256 exactly. This is arithmetic recovery from existing predictions, not new scoring or calibration.
 - Original G5 reviewer source and Markdown were recovered from the critic's exact tool-call history; SHA256 and remote round-trip bytes match. Generated reviewer JSON is not invented.
 - Local execution is unavailable. Exact dependency wheels and Python3.12.14 are available for Ubuntu24.04; add a bounded GitHub Actions continuation to execute unchanged G5 source and the exact reviewer, then the original notebook Run-All. Jobs and automatic result publication are limited to this repository/branch and reviewed result paths.
-- Before G5 publication, require all114 frozen hashes and known locked/retrospective artifact hashes to match, and independent arithmetic review to pass. Before complete reproduction, require all16 scientific reference outputs. Preserve failed strict comparisons and actual errors without a new search or tolerance relaxation; use no force-push. Jobs are not reported as completed until actual run evidence is available.
+- Before G5 publication, require all 114 frozen hashes and known locked/retrospective artifact hashes to match, and independent arithmetic review to pass. Before complete reproduction, require all 16 scientific reference outputs. Preserve failed strict comparisons and actual errors without a new search or tolerance relaxation; use no force-push. Jobs are not reported as completed until actual run evidence is available.
 
 ## 2026-10-02 — Fixed remote G5 read and complete scientific output delivery
 
@@ -454,3 +454,11 @@ Unchanged source/models/raw/configuration and all 114 frozen input hashes were v
 ## 2026-10-02 — Headless notebook reproduction result: MISMATCH
 
 The original notebook was executed against the complete reviewed G5 reference set with exact Python/package pins. No scientific comparison rule was weakened. Actual status and failed paths are recorded in research/reproduction/G5_NOTEBOOK_REPRODUCTION.json; original audit/comparison/stdout evidence is preserved. Registered G4 REJECT and original G3 B remain.
+
+## 2026-10-03 — Preserve actual strict mismatch diagnostics without changing the scientific reference
+
+- Run 37036546775 completed its observation/preservation job and published actual regenerated failing files in commit91a1f7e969777644e1ed6275402cd688bea2312d. Its scientific strict comparison remains MISMATCH:64/104 pass,40 fail. Original notebook run 37013874728 remains MISMATCH:87/104 pass,17 fail. These are separate executions; the original run matched all 16 G5 outputs, while the diagnostic matches11/16 and measures numerical changes in five.
+- All 8 differing prediction tables retain identical case alignment and discrete decisions across 3,566,840 rows. Differing result tables change only Brier columns. Max G5 probability difference1.000088900582341e-12; max prediction probability difference3.294808870180077e-12. No tolerance was relaxed, no refit/selection changed, and no portable byte-identity PASS is asserted.
+- EXP013 summary's nonexcluded difference is runtime.platform. The diagnostic records CPU/BLAS context; hardware causality was not isolated. Actual field differences and lossless failing regenerated files are preserved outside scientific result roots.
+- Original reproduction audit/comparison/stdout committed bytes and all 114 frozen reference inputs remain unchanged. G4 REJECT and original G3 B remain.
+- Three exact G4 reviewer source/Markdown payloads remain undelivered after automatic approval review rejected their exact upload scope. Existing approval for prediction/results delivery is not requested again. The original G4 audit JSON bytes remain unavailable and are not invented.

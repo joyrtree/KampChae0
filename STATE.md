@@ -1,12 +1,14 @@
-# Project State (read first; keep under ~80 lines)
+# Project State (read first; historical sections follow)
 
-## Latest update — 2026-10-02 (supersedes historical sections below)
+## Latest update — 2026-10-03 (supersedes historical sections below)
 
-Complete fixed G5 scientific outputs and the recovered independent G5 arithmetic audit are committed. Original G4 REJECT and G3 B fallback remain; all 114 fixed inputs are unchanged.
+[VERIFIED] Fixed G5 execution, all 16 scientific reference outputs and exact independent G5 audit JSON are committed. All 114 frozen reference inputs remain unchanged. Original G4 REJECT and original G3 B fallback remain.
 
-Headless execution of the original G4/G5 Run-All notebook has status MISMATCH. Exact comparison details: results/g5/reproduction/audit.json and comparison.csv when available; execution context: research/reproduction/G5_NOTEBOOK_REPRODUCTION.json. The frozen strict comparison was not relaxed. A failure is retained as evidence. The module's fresh_environment=false describes its inner worker; the outer CI environment was freshly installed.
+Strict reproduction remains MISMATCH. Original notebook:87/104 files pass, with all 16 G5 outputs byte-identical. Separate observed diagnostic:64/104 files pass; five G5 outputs have measured numerical differences. Across 3,566,840 rows in all 8 differing prediction tables, case alignment and discrete decisions are unchanged. Max G5 probability difference is1.000088900582341e-12. Full strict byte identity is not certified; no comparison rule was relaxed.
 
-No desktop GUI run, submission ZIP, field calibration, physical lead time, human scientific acceptance or compliance closure is inferred. Remaining prior G4 reviewer delivery gaps are explicit in the delivery manifest.
+Original notebook audit/comparison/stdout bytes are preserved. Actual failing regenerated files, numerical differences and CPU/BLAS context are committed separately. Read research/checkpoints/2026-10-02_G5_COMPLETED.md and research/reproduction/STRICT_MISMATCH_SUMMARY_2026-10-03.json before rerunning anything. Diagnostic run 37036546775 completed and published its actual evidence.
+
+Remaining delivery: three exact G4 reviewer source/Markdown payloads need explicit upload approval because automatic review rejected their upload scope. Original G4 audit JSON bytes are unavailable; an approved reviewer execution may produce a new actual audit. Exact paths/hashes are in research/checkpoints/2026-10-02_G5_DELIVERY_MANIFEST.json. No new mechanism, selection, GUI verification, submission ZIP or human scientific acceptance is inferred.
 
 Updated: 2026-09-30 — **Team REVISE of the revised G4 recommendation: synthetic-first G4-S PLAN is active; next stop is the named-card BUILD/use-mode/split gate.** The earlier revised gate package remains a historical real-only finding (`research/gates/G4_2026-09-30_rev2.md`).
 Backbone fallback fixed: **B**. This authorization changes the prospective harness route and permits PLAN/critique, not synthetic BUILD, unapproved experiments, or G5. The project is submittable from here — Run-All regenerates

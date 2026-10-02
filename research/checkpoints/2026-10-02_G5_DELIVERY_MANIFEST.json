@@ -49,14 +49,15 @@
     "research/reviews/EXP015_2026_10_02_review.md"
   ],
   "missing_scientific_files": [],
-  "missing_supporting_files": [
-    "research/checkpoints/2026-10-02_G5_COMPLETED.md"
-  ],
+  "missing_supporting_files": [],
   "notes": [
-    "Review and execution findings were recorded before environment disconnection; unavailable original files are not replaced by invented outputs.",
-    "Missing large outputs may be delivered through original verified lossless .parts archives instead of duplicate full files.",
-    "Manifest is outside Run-All scientific result roots to avoid introducing a non-produced delivery audit into strict scientific-byte comparison.",
-    "The frozen Run-All comparer enumerates existing reference files only; a PASS on a partial checkout cannot certify the omitted 15 G5 scientific references."
+    "All16 fixed G5 scientific reference files are delivered, including two verified lossless archives.",
+    "The exact recovered G5 reviewer was executed; regenerated reviewer JSON matches the original SHA256.",
+    "Original strict Run-All mismatch evidence is preserved; no scientific comparison was weakened.",
+    "Three exact G4 reviewer source/Markdown payloads are recovered and hash verified but not uploaded. The original G4 audit JSON bytes remain unavailable; no substitute is presented as byte recovery.",
+    "Scientific G4 REJECT and original G3 B fallback remain unchanged.",
+    "A second observed strict replay has40 mismatches of104, including five G5 outputs with measured numerical differences; this is not represented as portable byte-identity reproduction.",
+    "All8 differing prediction tables preserve case alignment and discrete decisions; maxG5 probability difference1.000088900582341e-12. Original evidence and all114 frozen references remain unchanged."
   ],
   "parent_commit": "bda9df59dea7443dbe8748046c09c6728f1f2d40",
   "recovered_files": [
@@ -98,16 +99,32 @@
     "evidence_record": "research/reproduction/G5_NOTEBOOK_REPRODUCTION.json",
     "fresh_environment": false,
     "fresh_installed_ci_environment": true,
-    "last_observed_stage": "DEVELOPMENT CLOSE after primary/forward/reverse training",
+    "last_observed_stage": "Full original Run-All worker finished and all104 references compared",
     "missing_evidence": [],
     "notebook_gui_verified": false,
     "notebook_step_outcome": "failure",
     "remote_route": "Fixed pinned GitHub Actions: unchanged G5 source scoring and exact recovered reviewer, then original notebook strict complete-reference replay.",
-    "remote_route_status": "PREPARED_NOT_RUN",
+    "remote_route_status": "COMPLETED_WITH_STRICT_MISMATCH",
     "status": "MISMATCH",
-    "workflow_run_id": "37013874728"
+    "workflow_run_id": "37013874728",
+    "diagnostic_workflow_run_id": 37036546775,
+    "diagnostic_record": "research/reproduction/strict_mismatch_diagnostic/report.json",
+    "original_run_status": "MISMATCH",
+    "original_files_compared": 104,
+    "original_files_passed": 87,
+    "original_files_failed": 17,
+    "diagnostic_status": "MISMATCH",
+    "diagnostic_capture_completed": true,
+    "diagnostic_files_compared": 104,
+    "diagnostic_files_passed": 64,
+    "diagnostic_files_failed": 40,
+    "diagnostic_discrete_prediction_decisions_unchanged": true,
+    "summary_record": "research/reproduction/STRICT_MISMATCH_SUMMARY_2026-10-03.json",
+    "original_g5_outputs_byte_identical": 16,
+    "diagnostic_g5_outputs_byte_identical": 11,
+    "diagnostic_g5_outputs_numeric_differences": 5
   },
-  "schema": "g5_partial_delivery_v1",
+  "schema": "g5_delivery_v2",
   "scientific_disposition": {
     "g4": "REJECT",
     "human_scientific_acceptance": false,
@@ -180,5 +197,28 @@
       "sha256": "94e384c88ebd79630a12ab1746697811f6bbd1a9315d4a859b6dda8387225f9e"
     }
   },
-  "scientific_reference_count": 16
+  "scientific_reference_count": 16,
+  "pending_exact_review_uploads": [
+    {
+      "path": "research/reviews/EXP015_2026_10_02_independent_checks.py",
+      "bytes": 18985,
+      "sha256": "50563673a254a28e60b111df9eb5e671551df0ed39116b6b05444ebe9b01abbb"
+    },
+    {
+      "path": "research/reviews/EXP015_2026_10_02_independent_checks_corrected.py",
+      "bytes": 19253,
+      "sha256": "17ecf113cc447136511f6c0fdb9f75acb0361bab636c75143656738a2cda12d4"
+    },
+    {
+      "path": "research/reviews/EXP015_2026_10_02_review.md",
+      "bytes": 7714,
+      "sha256": "e593469f5aabd9e825469b17068eac83a6045a1f386ae62a5be3c4bf4092ebb6"
+    }
+  ],
+  "approval_review_block": {
+    "action": "Upload three exact G4 reviewer source/Markdown payloads to joyrtree/KampChae0:kampye",
+    "reason": "Automatic approval review rejected the exact reviewer payload uploads because the prior explicit approval was interpreted as covering prediction/result files only.",
+    "new_explicit_payload_approval_received": false
+  },
+  "last_updated_date_kst": "2026-10-03"
 }

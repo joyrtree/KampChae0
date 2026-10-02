@@ -1,0 +1,599 @@
+{
+  "recorded_date_kst": "2026-10-03",
+  "scope": "Failure-cause investigation plus explicitly requested original Run-All",
+  "registered_strict_comparison_changed": false,
+  "reference_artifacts_changed": false,
+  "prior_executions": {
+    "recorded_date_kst": "2026-10-03",
+    "original_notebook": {
+      "run_id": 37013874728,
+      "status": "MISMATCH",
+      "files_compared": 104,
+      "files_passed": 87,
+      "files_failed": 17,
+      "g5_scientific_outputs_byte_identical": 16
+    },
+    "diagnostic": {
+      "run_id": 37036546775,
+      "status": "MISMATCH",
+      "capture_job_conclusion": "success",
+      "files_compared": 104,
+      "files_passed": 64,
+      "files_failed": 40,
+      "g5_scientific_outputs_byte_identical": 11,
+      "g5_scientific_outputs_with_numeric_differences": 5,
+      "elapsed_seconds": 1082.40069937706
+    },
+    "frozen_inputs_verified": 114,
+    "reference_artifacts_changed": false,
+    "original_reproduction_evidence_preserved": true,
+    "prediction_case_alignment_and_discrete_decisions": "All8 differing prediction tables retain identical row counts, headers, case IDs and all fields other than numerical score/threshold/probability columns.",
+    "predictions_compared": 3566840,
+    "g5_max_absolute_probability_difference": 1.000088900582341e-12,
+    "all_prediction_max_absolute_probability_difference": 3.294808870180077e-12,
+    "all_prediction_max_absolute_score_difference": 3.0000137485330924e-8,
+    "models": [
+      {
+        "path": "results/g4/sequential_v3/controls/forward/models.json",
+        "fields": 26436,
+        "numeric_fields": 26436,
+        "max_abs": 1.258437798412615e-12,
+        "where": "$.SYN-OLFF.s1.2.weights[0][1][14]",
+        "nonnumeric": []
+      },
+      {
+        "path": "results/g4/sequential_v3/controls/reverse/models.json",
+        "fields": 26429,
+        "numeric_fields": 26429,
+        "max_abs": 6.6606442583605485e-12,
+        "where": "$.SYN-HFAIL.s0.2.weights[2][0]",
+        "nonnumeric": []
+      },
+      {
+        "path": "results/g4/sequential_v3/models.json",
+        "fields": 1043,
+        "numeric_fields": 1043,
+        "max_abs": 3.7414515929867775e-14,
+        "where": "$.SYN-HINF.s2.3.weights[3]",
+        "nonnumeric": []
+      }
+    ],
+    "exp013_nonexcluded_json_failure": {
+      "field": "runtime.platform",
+      "original": "Linux-6.18.44-x86_64-with-glibc2.39",
+      "regenerated": "Linux-6.17.0-1022-azure-x86_64-with-glibc2.39"
+    },
+    "interpretation": "Observed numerical differences explain scientific SHA mismatches; hardware/BLAS effects are plausible but were not isolated causally. No tolerance or strict comparison was changed; no portable byte-identity PASS is certified.",
+    "full_evidence": "research/reproduction/strict_mismatch_diagnostic/report.json",
+    "failing_regenerated_files": "research/reproduction/strict_mismatch_diagnostic/regenerated/",
+    "scientific_disposition": {
+      "g4": "REJECT",
+      "fallback": "original G3 B",
+      "new_selection": false,
+      "human_scientific_acceptance": false
+    }
+  },
+  "forensic_categories": {
+    "diagnostic_failed_files": 40,
+    "environment_metadata": 1,
+    "numerical_content": 37,
+    "propagated_hash_records": 2
+  },
+  "primary_model_divergence": {
+    "changed_numeric_fields": 1043,
+    "first_persisted_difference": "Seven H* final heads weights[2]/weights[3]",
+    "source_models_teachers_encoders_scalers_identical": true,
+    "max_absolute_coefficient_difference": 3.7414515929867775e-14
+  },
+  "control_model_divergence": {
+    "first_persisted_difference": "Saved source and teacher weights already differ; transient training features were not recorded",
+    "forward_fields": 26436,
+    "reverse_fields": 26429,
+    "scalers_identical": true
+  },
+  "controlled_probe": {
+    "run_id": 37044246152,
+    "publication_commit": "9ae50a9487b315edfd2ef71f5db314f8e8cb500b",
+    "full_report": "research/reproduction/cause_probe/report.json",
+    "seconds": 12.062615218999994,
+    "arrays_per_variant": 1215,
+    "contrasts": {
+      "repeatability": {
+        "changed_arrays": 0,
+        "identity_changes": 0
+      },
+      "threads_haswell": {
+        "changed_arrays": 0,
+        "identity_changes": 0
+      },
+      "threads_sandybridge": {
+        "changed_arrays": 0,
+        "identity_changes": 0
+      },
+      "kernel_2_threads": {
+        "changed_arrays": 890,
+        "identity_changes": 0
+      },
+      "kernel_1_thread": {
+        "changed_arrays": 890,
+        "identity_changes": 0
+      }
+    },
+    "groups": {
+      "kernel_2_threads": {
+        "B_center": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "B_covariance": {
+          "arrays": 9,
+          "changed_arrays": 9,
+          "changed_elements": 1105,
+          "max_abs": 3.3306690738754696e-16
+        },
+        "B_mean": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "B_precision": {
+          "arrays": 9,
+          "changed_arrays": 9,
+          "changed_elements": 1997,
+          "max_abs": 8.616189006716013e-8
+        },
+        "B_rank": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "B_scale": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "B_scores": {
+          "arrays": 9,
+          "changed_arrays": 9,
+          "changed_elements": 1169,
+          "max_abs": 5.253468771115877e-10
+        },
+        "eval_ids": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "fit_ids": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "fixed_covariance_eigenvalues": {
+          "arrays": 9,
+          "changed_arrays": 8,
+          "changed_elements": 107,
+          "max_abs": 2.6645352591003757e-15
+        },
+        "fixed_covariance_precision": {
+          "arrays": 9,
+          "changed_arrays": 9,
+          "changed_elements": 1970,
+          "max_abs": 1.91274011740461e-7
+        },
+        "fixed_covariance_scores": {
+          "arrays": 9,
+          "changed_arrays": 9,
+          "changed_elements": 1165,
+          "max_abs": 5.953779691481031e-10
+        },
+        "fixed_normal_H_eigenvalues": {
+          "arrays": 9,
+          "changed_arrays": 9,
+          "changed_elements": 144,
+          "max_abs": 5.551115123125783e-16
+        },
+        "fixed_normal_solve": {
+          "arrays": 9,
+          "changed_arrays": 9,
+          "changed_elements": 150,
+          "max_abs": 1.9984014443252818e-14
+        },
+        "fixed_normal_solve_residual": {
+          "arrays": 9,
+          "changed_arrays": 9,
+          "changed_elements": 135,
+          "max_abs": 8.326672684688674e-17
+        },
+        "hidden": {
+          "arrays": 270,
+          "changed_arrays": 270,
+          "changed_elements": 129833,
+          "max_abs": 2.0539125955565396e-15
+        },
+        "logits": {
+          "arrays": 270,
+          "changed_arrays": 270,
+          "changed_elements": 27760,
+          "max_abs": 8.43769498715119e-15
+        },
+        "probability": {
+          "arrays": 270,
+          "changed_arrays": 270,
+          "changed_elements": 21600,
+          "max_abs": 1.3322676295501878e-15
+        },
+        "standardized": {
+          "arrays": 270,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        }
+      },
+      "threads_haswell": {
+        "B_center": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "B_covariance": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "B_mean": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "B_precision": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "B_rank": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "B_scale": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "B_scores": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "eval_ids": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "fit_ids": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "fixed_covariance_eigenvalues": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "fixed_covariance_precision": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "fixed_covariance_scores": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "fixed_normal_H_eigenvalues": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "fixed_normal_solve": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "fixed_normal_solve_residual": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "hidden": {
+          "arrays": 270,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "logits": {
+          "arrays": 270,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "probability": {
+          "arrays": 270,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "standardized": {
+          "arrays": 270,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        }
+      },
+      "repeatability": {
+        "B_center": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "B_covariance": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "B_mean": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "B_precision": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "B_rank": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "B_scale": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "B_scores": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "eval_ids": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "fit_ids": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "fixed_covariance_eigenvalues": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "fixed_covariance_precision": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "fixed_covariance_scores": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "fixed_normal_H_eigenvalues": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "fixed_normal_solve": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "fixed_normal_solve_residual": {
+          "arrays": 9,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "hidden": {
+          "arrays": 270,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "logits": {
+          "arrays": 270,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "probability": {
+          "arrays": 270,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        },
+        "standardized": {
+          "arrays": 270,
+          "changed_arrays": 0,
+          "changed_elements": 0,
+          "max_abs": 0
+        }
+      }
+    },
+    "guarded_files": 358,
+    "frozen_inputs_verified": 114
+  },
+  "confirmed": {
+    "metadata_failure": "runtime.platform survives declared exclusions and differs across the reference and reproduction host",
+    "controlled_numerical_mechanism": "Changing only loaded OpenBLAS CPU kernels changes fixed inference, covariance, fixed-covariance pseudoinverse and a single fixed normal-contribution linear solve",
+    "tested_thread_effect": "No difference for one versus two threads in either tested kernel"
+  },
+  "limits": [
+    "Historic original-run CPU dispatch was not recorded; sole attribution of all training mismatches is not established.",
+    "Fixed solve omits positive Hessian contribution and performs no optimization.",
+    "The controlled probe does not test thresholded alarms; unchanged discrete decisions belong to the preserved full replay."
+  ],
+  "requested_original_run_all": {
+    "run_id": 37044246152,
+    "publication_commit": "e1b33a970bb82cc9916bec0b99d539fb844ac217",
+    "report": "research/reproduction/run_all_2026_10_03/report.json",
+    "status": "MISMATCH",
+    "nbconvert_exit_code": 1,
+    "seconds": 748.202804911,
+    "files_compared": 104,
+    "files_passed": 87,
+    "files_failed": 17,
+    "g5_scientific_outputs_byte_identical": 16,
+    "failed_paths": [
+      "results/g4/exp013/summary.json",
+      "results/g4/sequential_v3/controls/forward/cell_guard.csv",
+      "results/g4/sequential_v3/controls/forward/head_convergence.csv",
+      "results/g4/sequential_v3/controls/forward/models.json",
+      "results/g4/sequential_v3/controls/forward/predictions.csv.gz",
+      "results/g4/sequential_v3/controls/forward/results.csv",
+      "results/g4/sequential_v3/controls/forward/thresholds.csv",
+      "results/g4/sequential_v3/controls/forward/training_weights.csv.gz",
+      "results/g4/sequential_v3/controls/reverse/cell_guard.csv",
+      "results/g4/sequential_v3/controls/reverse/head_convergence.csv",
+      "results/g4/sequential_v3/controls/reverse/models.json",
+      "results/g4/sequential_v3/controls/reverse/predictions.csv.gz",
+      "results/g4/sequential_v3/controls/reverse/results.csv",
+      "results/g4/sequential_v3/controls/reverse/thresholds.csv",
+      "results/g4/sequential_v3/controls/reverse/training_weights.csv.gz",
+      "results/g4/sequential_v3/normal_loss_priority_summary.csv",
+      "results/g5/final_v3/freeze_manifest.json"
+    ],
+    "original_notebook_sha256": "182f6076d26096ad37384bf1fa10a6c348c7730a21d47352c5c664fc6f3c0cba",
+    "frozen_inputs_verified": 114,
+    "guarded_reference_paths": 169,
+    "original_reproduction_evidence_preserved": true,
+    "regenerated_hash_comparison": {
+      "new_g5_science_pass": 16,
+      "first_compare": {
+        "same_regenerated_files": 99,
+        "different_regenerated_files": [
+          "results/g4/exp013/provenance.json",
+          "results/g4/exp013/summary.json",
+          "results/g4/sequential_v3/controls/forward/runtime.json",
+          "results/g4/sequential_v3/controls/reverse/runtime.json",
+          "results/g4/sequential_v3/runtime.json"
+        ],
+        "expected_changed": []
+      },
+      "diagnostic_compare": {
+        "same_regenerated_files": 62,
+        "different_regenerated_files": [
+          "results/g4/exp013/checks.csv",
+          "results/g4/exp013/fit_diagnostics.csv",
+          "results/g4/exp013/normal_controls_predictions.csv",
+          "results/g4/exp013/normal_controls_scores.csv",
+          "results/g4/exp013/policy_predictions.csv",
+          "results/g4/exp013/predictions.csv",
+          "results/g4/exp013/probabilities.csv",
+          "results/g4/exp013/provenance.json",
+          "results/g4/exp013/score_comparison.csv",
+          "results/g4/exp013/scores.csv",
+          "results/g4/exp013/summary.json",
+          "results/g4/exp013/threshold_policies.json",
+          "results/g4/exp013/thresholds.csv",
+          "results/g4/sequential_v3/cell_guard.csv",
+          "results/g4/sequential_v3/controls/forward/cell_guard.csv",
+          "results/g4/sequential_v3/controls/forward/head_convergence.csv",
+          "results/g4/sequential_v3/controls/forward/models.json",
+          "results/g4/sequential_v3/controls/forward/predictions.csv.gz",
+          "results/g4/sequential_v3/controls/forward/runtime.json",
+          "results/g4/sequential_v3/controls/forward/thresholds.csv",
+          "results/g4/sequential_v3/controls/forward/training_weights.csv.gz",
+          "results/g4/sequential_v3/controls/reverse/cell_guard.csv",
+          "results/g4/sequential_v3/controls/reverse/head_convergence.csv",
+          "results/g4/sequential_v3/controls/reverse/models.json",
+          "results/g4/sequential_v3/controls/reverse/predictions.csv.gz",
+          "results/g4/sequential_v3/controls/reverse/results.csv",
+          "results/g4/sequential_v3/controls/reverse/runtime.json",
+          "results/g4/sequential_v3/controls/reverse/thresholds.csv",
+          "results/g4/sequential_v3/controls/reverse/training_weights.csv.gz",
+          "results/g4/sequential_v3/head_convergence.csv",
+          "results/g4/sequential_v3/models.json",
+          "results/g4/sequential_v3/normal_loss_priority_summary.csv",
+          "results/g4/sequential_v3/predictions.csv.gz",
+          "results/g4/sequential_v3/runtime.json",
+          "results/g4/sequential_v3/thresholds.csv",
+          "results/g4/sequential_v3/training_weights.csv.gz",
+          "results/g5/final_v3/freeze_manifest.json",
+          "results/g5/final_v3/locked/predictions.csv.gz",
+          "results/g5/final_v3/locked/results.csv",
+          "results/g5/final_v3/normal_loss_summary.csv",
+          "results/g5/final_v3/retrospective/predictions.csv.gz",
+          "results/g5/final_v3/thresholds.csv"
+        ],
+        "expected_changed": []
+      }
+    },
+    "latest_machine": "AMD EPYC 9V74, AVX512 flags",
+    "earlier_diagnostic_machine": "AMD EPYC 7763, no AVX512 flags",
+    "latest_default_blas_dispatch": "Not recorded; no specific kernel inferred as a fact"
+  },
+  "scientific_disposition": {
+    "g4": "REJECT",
+    "fallback": "original G3 B",
+    "new_selection": false,
+    "human_scientific_acceptance": false
+  },
+  "git_preservation": {
+    "prior_commit": "fb0ba3cf46a0466abc43d873ea4c1e816c4e61ca",
+    "probe_publication": "9ae50a9487b315edfd2ef71f5db314f8e8cb500b",
+    "requested_run_all_publication": "e1b33a970bb82cc9916bec0b99d539fb844ac217",
+    "prior_tracked_files": 613,
+    "changed_prior_paths": [],
+    "source_notebook_references_preserved": true
+  }
+}

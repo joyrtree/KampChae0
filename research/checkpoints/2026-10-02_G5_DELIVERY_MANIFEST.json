@@ -51,7 +51,8 @@
     "The G4 audit JSON is actual stdout from the unchanged corrected reviewer executed this run; its hash and any match to the known original audit hash are recorded.",
     "All 3 G4 scopes include full prediction counts 462210/1306278/1306278; no missing-prediction skip is accepted.",
     "All 114 frozen references, all 16 saved G5 outputs and prior reproduction evidence are unchanged.",
-    "Both prior strict reproduction MISMATCH records remain; arithmetic reviewer PASS does not change G4 REJECT or original G3 B."
+    "Both prior strict reproduction MISMATCH records remain; arithmetic reviewer PASS does not change G4 REJECT or original G3 B.",
+    "Requested original Run-All completed again:87/104pass17fail; all16G5scienceoutputsbyte-identical. Controlled BLAS kernel sensitivity observed; historic cause boundaries and both prior MISMATCH records preserved."
   ],
   "parent_commit": "bda9df59dea7443dbe8748046c09c6728f1f2d40",
   "recovered_files": [
@@ -93,7 +94,7 @@
     "evidence_record": "research/reproduction/G5_NOTEBOOK_REPRODUCTION.json",
     "fresh_environment": false,
     "fresh_installed_ci_environment": true,
-    "last_observed_stage": "Full original Run-All worker finished and all104 references compared",
+    "last_observed_stage": "Requested original notebook finished with 87/104 pass and17 strict failures; actual evidence published",
     "missing_evidence": [],
     "notebook_gui_verified": false,
     "notebook_step_outcome": "failure",
@@ -116,7 +117,42 @@
     "summary_record": "research/reproduction/STRICT_MISMATCH_SUMMARY_2026-10-03.json",
     "original_g5_outputs_byte_identical": 16,
     "diagnostic_g5_outputs_byte_identical": 11,
-    "diagnostic_g5_outputs_numeric_differences": 5
+    "diagnostic_g5_outputs_numeric_differences": 5,
+    "latest_requested_workflow_run_id": 37044246152,
+    "latest_requested_execution": {
+      "status": "MISMATCH",
+      "files_compared": 104,
+      "files_passed": 87,
+      "files_failed": 17,
+      "g5_outputs_byte_identical": 16,
+      "elapsed_seconds": 748.202804911,
+      "nbconvert_exit_code": 1,
+      "record": "research/reproduction/run_all_2026_10_03/report.json",
+      "audit": "research/reproduction/run_all_2026_10_03/audit.json",
+      "original_notebook_unchanged": true,
+      "prior_reproduction_evidence_preserved": true,
+      "frozen_inputs_verified": 114,
+      "guarded_reference_paths": 169,
+      "reference_artifacts_changed": false,
+      "publication_commit": "e1b33a970bb82cc9916bec0b99d539fb844ac217"
+    },
+    "controlled_cause_probe": {
+      "status": "COMPLETED",
+      "workflow_run_id": 37044246152,
+      "record": "research/reproduction/cause_probe/report.json",
+      "same_configuration_changed_arrays": 0,
+      "same_kernel_thread_changed_arrays": 0,
+      "kernel_changed_arrays": 890,
+      "arrays_per_variant": 1215,
+      "no_network_or_head_optimization": true,
+      "closed_form_baseline_reconstructed": true,
+      "guarded_files": 358,
+      "frozen_inputs_verified": 114,
+      "sole_historical_training_cause_proven": false
+    },
+    "regenerated_first_latest_byte_targets_identical": 99,
+    "cause_report": "research/reproduction/2026-10-03_REPRODUCTION_CAUSE.md",
+    "cause_record": "research/reproduction/REPRODUCTION_CAUSE_2026-10-03.json"
   },
   "schema": "g5_delivery_v2",
   "scientific_disposition": {

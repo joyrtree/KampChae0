@@ -1,0 +1,103 @@
+{
+  "status": "MISMATCH",
+  "request": "User explicitly requested original Run-All execution",
+  "source_head": "9ae50a9487b315edfd2ef71f5db314f8e8cb500b",
+  "github_run_id": "37044246152",
+  "notebook": "notebooks/G4_G5_RUN_ALL.ipynb",
+  "original_notebook_sha256": "182f6076d26096ad37384bf1fa10a6c348c7730a21d47352c5c664fc6f3c0cba",
+  "notebook_cells_changed": false,
+  "original_strict_comparison_unchanged": true,
+  "nbconvert_command": [
+    "/opt/hostedtoolcache/Python/3.12.14/x64/bin/python",
+    "-m",
+    "nbconvert",
+    "--to",
+    "notebook",
+    "--execute",
+    "notebooks/G4_G5_RUN_ALL.ipynb",
+    "--output",
+    "G4_G5_RUN_ALL.executed.ipynb",
+    "--output-dir",
+    "/home/runner/work/KampChae0/KampChae0/research/reproduction/run_all_2026_10_03",
+    "--ExecutePreprocessor.timeout=-1"
+  ],
+  "nbconvert_exit_code": 1,
+  "nbconvert_allow_errors": false,
+  "elapsed_seconds": 748.202804911,
+  "fresh_scientific_audit_written": true,
+  "files_compared": 104,
+  "files_passed": 87,
+  "failed_paths": [
+    "results/g4/exp013/summary.json",
+    "results/g4/sequential_v3/controls/forward/cell_guard.csv",
+    "results/g4/sequential_v3/controls/forward/head_convergence.csv",
+    "results/g4/sequential_v3/controls/forward/models.json",
+    "results/g4/sequential_v3/controls/forward/predictions.csv.gz",
+    "results/g4/sequential_v3/controls/forward/results.csv",
+    "results/g4/sequential_v3/controls/forward/thresholds.csv",
+    "results/g4/sequential_v3/controls/forward/training_weights.csv.gz",
+    "results/g4/sequential_v3/controls/reverse/cell_guard.csv",
+    "results/g4/sequential_v3/controls/reverse/head_convergence.csv",
+    "results/g4/sequential_v3/controls/reverse/models.json",
+    "results/g4/sequential_v3/controls/reverse/predictions.csv.gz",
+    "results/g4/sequential_v3/controls/reverse/results.csv",
+    "results/g4/sequential_v3/controls/reverse/thresholds.csv",
+    "results/g4/sequential_v3/controls/reverse/training_weights.csv.gz",
+    "results/g4/sequential_v3/normal_loss_priority_summary.csv",
+    "results/g5/final_v3/freeze_manifest.json"
+  ],
+  "byte_identity_required": 99,
+  "frozen_inputs_verified": 114,
+  "scientific_reference_files_guarded": 169,
+  "changed_reference_paths": [],
+  "reference_artifacts_changed": false,
+  "original_reproduction_evidence_preserved": true,
+  "prior_replay_sha256": {
+    "audit.json": "8e747bce6bb8aeb4ea1e9763af72f33fa390b6b408b2ef606783b4aa81fe786b",
+    "comparison.csv": "a6a8245c54ab0b6d63cd56bac71f244228df8784d7142276de372c24506f1b0b",
+    "stdout.txt": "92b1c9824f537a1df2465fcf7a2eb206ad1770997c1ffc8159c8c668608fe4a2"
+  },
+  "captured_replay_sha256": {
+    "audit.json": "48d0cad9213bf4bcdc54b5a7317095837ac81b8abe134ca89dbb9ee7bd9a94d7",
+    "comparison.csv": "834ddbbd52ca0f07219d43320d8ab9f56244d92c8876f03857ef6c115203e788",
+    "stdout.txt": "47ce93f12aed1db4d1c33600415b0bd77649c35fec8b62625f64f6d0eeb524a0"
+  },
+  "executed_notebook_present": false,
+  "execution_error": null,
+  "capture_errors": [],
+  "restore_errors": [],
+  "frozen_guard_error": null,
+  "environment": {
+    "lscpu": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           48 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  2\nOn-line CPU(s) list:                     0,1\nVendor ID:                               AuthenticAMD\nModel name:                              AMD EPYC 9V74 80-Core Processor\nCPU family:                              25\nModel:                                   17\nThread(s) per core:                      2\nCore(s) per socket:                      1\nSocket(s):                               1\nStepping:                                1\nBogoMIPS:                                5192.25\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid aperfmperf tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves user_shstk avx512_bf16 clzero xsaveerptr rdpru arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold v_vmsave_vmload avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nVirtualization:                          AMD-V\nHypervisor vendor:                       Microsoft\nVirtualization type:                     full\nL1d cache:                               32 KiB (1 instance)\nL1i cache:                               32 KiB (1 instance)\nL2 cache:                                1 MiB (1 instance)\nL3 cache:                                32 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0,1\nVulnerability Gather data sampling:      Not affected\nVulnerability Ghostwrite:                Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Old microcode:             Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Not affected\nVulnerability Spec rstack overflow:      Vulnerable: Safe RET, no microcode\nVulnerability Spec store bypass:         Vulnerable\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Retpolines; STIBP disabled; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Vulnerable: No microcode\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Not affected\n",
+    "python": "3.12.14",
+    "platform": "Linux-6.17.0-1022-azure-x86_64-with-glibc2.39",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "torch": "2.14.1+cpu",
+      "matplotlib": "3.10.8",
+      "nbconvert": "7.17.1",
+      "ipykernel": "7.3.0"
+    },
+    "thread_environment": {
+      "PYTHONHASHSEED": "0",
+      "OMP_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null
+    }
+  },
+  "scientific_disposition": {
+    "g4": "REJECT",
+    "fallback": "original G3 B",
+    "new_selection": false,
+    "human_scientific_acceptance": false
+  },
+  "limitations": [
+    "Headless execution is not a GUI interaction.",
+    "A failed default nbconvert execution may not write an executed notebook; actual stdout and scientific audit are retained.",
+    "This replay uses the installed environment, not a newly created conda environment.",
+    "Earlier diagnostic regenerated files remain separate; this run records the new original audit without changing its comparator."
+  ]
+}

@@ -1,14 +1,12 @@
 # Project State (read first; keep under ~80 lines)
 
-## Latest update — 2026-10-02 (supersedes historical PLAN-only sections below)
+## Latest update — 2026-10-02 (supersedes historical sections below)
 
-The user authorizes bounded G4/G5 execution and commit/push, including actual-data per-case predictions to joyrtree/KampChae0, kampye. G3/raw/COMPETITION and frozen scientific values remain protected. Upload approval is not human scientific acceptance.
+The exact G5 retrospective predictions are committed; their saved-prediction-derived metrics, seed summary and byte-identical first-alarm distribution are now recovered. Exact original independent G5 reviewer source and Markdown are recovered with matching SHA256. Scientific delivery remains partial (12 outputs missing); the independent reviewer JSON is not yet restored. Evidence: research/recovery/EXP016_2026-10-02_retrospective_prediction_recovery.json.
 
-EXP01323/23 baseline checks and EXP015-v3 primary/forward/reverse G4 results are already remote. All three G4 scopes retain registered REJECT; original G3 B remains the submission fallback. The post-observation normal-loss interpretation remains separate.
+The local execution environment is unavailable. A bounded remote workflow uses exact Python3.12.14 and unchanged requirements_g4_g5.txt, verifies all114 frozen inputs, re-executes the fixed saved-state G5 read, requires exact known output hashes and reruns the original independent reviewer before publishing. It then executes the original Run-All notebook against the complete16-file reference set with unchanged strict comparison. These jobs are PREPARED, not yet certified run or PASS.
 
-Prior connected-session records report completed fixed G5 scoring and separate G4/G5 arithmetic reviews, with 114 frozen hashes unchanged. This delivery adds only the exact retrospective prediction gzip and explicit delivery records. Other G5 results/reviewer files remain absent from the branch; G5 delivery is PARTIAL. See research/checkpoints/2026-10-02_G5_PARTIAL_DELIVERY.md and its manifest for exact scope and recorded reviewer hashes.
-
-Fresh-copy Run-All's final comparison is NOT VERIFIED: the last observed stage was DEVELOPMENT CLOSE, then the local environment disconnected. No complete reproduction, notebook/GUI run, new conda installation, submission ZIP or favorable scientific gate decision is certified. Recover the missing artifacts and final audit without new tuning. Historical sections are retained below.
+Registered G4 REJECT and original G3B submission fallback remain. No new candidate configuration or selection is authorized. Workflow/runtime records distinguish actual result completion, review, strict byte reproduction, GUI execution and human acceptance. Historical sections are retained below.
 
 Updated: 2026-09-30 — **Team REVISE of the revised G4 recommendation: synthetic-first G4-S PLAN is active; next stop is the named-card BUILD/use-mode/split gate.** The earlier revised gate package remains a historical real-only finding (`research/gates/G4_2026-09-30_rev2.md`).
 Backbone fallback fixed: **B**. This authorization changes the prospective harness route and permits PLAN/critique, not synthetic BUILD, unapproved experiments, or G5. The project is submittable from here — Run-All regenerates

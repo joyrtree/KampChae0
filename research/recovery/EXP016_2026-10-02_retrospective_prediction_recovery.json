@@ -1,0 +1,81 @@
+{
+  "kind": "independent_prediction_derived_recovery",
+  "evaluated_at": "2026-10-02",
+  "source_repository": "joyrtree/KampChae0",
+  "source_commit": "9f9244f0409fbc31f7506870cb04a2a26dd3ab9b",
+  "predictions_path": "results/g5/final_v3/retrospective/predictions.csv.gz",
+  "predictions_gitblob": "ff360281013fb6ff76df8633f2e35e144c381641",
+  "gzipSHA256": "5b459b05ed5e0229db47b344b66bc02ff511355cd0e88f7efd68cf9f8e2a57db",
+  "csvSHA256": "87d4ed25f38ccbc1219944073f2cb27d2535b738901d26faddaa658e426ff9de",
+  "compression_validation": {
+    "compressedSize": 498443,
+    "uncompressedSize": 7139004,
+    "crc32": "a56c0c80",
+    "blocks": 21,
+    "flags": 0,
+    "compressedStart": 10
+  },
+  "shape_validation": {
+    "rowCount": 27528,
+    "identityCount": 27528,
+    "detectorStates": 31,
+    "distinctCases": 148,
+    "caseCounts": {
+      "0": 127,
+      "1": 21
+    }
+  },
+  "sequential_decision_validation": {
+    "alarmChecks": 27528,
+    "missingCounts": 1188
+  },
+  "probability_identity_validation": {
+    "parentChecks": 27528,
+    "probsChecks": 27528,
+    "finiteScoreMissingProbability": 878
+  },
+  "cumulative_abstention_checks": 27528,
+  "source_semantics": {
+    "metric_definition_blob": "ab235180756ee307bdc72a246b8cfa732167de07",
+    "summary_timing_definition_blob": "b2dc86d59777b7dc5365cf387057d8421ed744ea",
+    "policy_definition_blob": "2c06054c7deb9ff106545a242f9bdac5680d3755",
+    "metrics": "Group detector,seed,prefix,budget; TP=sum alarms at label1, FP=sum alarms at label0, FN=21-TP, TN=127-FP, F1=2TP/(2TP+FP+FN) if TP>0 else0; abstentions remain in denominator.",
+    "summary": "Remove trailing .s<seed>, group mode,prefix,budget; means and sample SD(ddof1); F1 first serialized with12significant digits and read back, as original pandas report.",
+    "timing": "Abnormal prefix4 only; first_alarm_prefix counts2/3/4, missed=21-sum alarm.",
+    "probability": "SYN saved sigmoid equals its saved score and denotes detector_specific_training_objective; B-MATCHED probability undefined."
+  },
+  "recovered_outputs": [
+    {
+      "path": "results/g5/final_v3/retrospective_metrics.csv",
+      "gitblob": "7f3f947216235938de8b6c7c7497db15c9700a49",
+      "sha256": "abda35737f85bb25ce1765488f5d4145ed7765b99dc908834ad703c3c93c4f12",
+      "bytes": 15053,
+      "rows": 186,
+      "status": "recomputed_from_saved_discrete_predictions; original-byte-identity unproven"
+    },
+    {
+      "path": "results/g5/final_v3/retrospective_summary.csv",
+      "gitblob": "71a1f346c64d826b677169dd6d2e9b1aff6a4898",
+      "sha256": "89039d1c2c760e4ab9b1fed826e418de2898b1eb50b9e5ea32df1b3d1c461d7a",
+      "bytes": 7334,
+      "rows": 66,
+      "status": "recomputed_with_fixed_source_aggregation; original-byte-identity unproven"
+    },
+    {
+      "path": "results/g5/final_v3/first_alarm_distribution.csv",
+      "gitblob": "814612f7c0d8d0cb085c421f335c77dba5a29b67",
+      "sha256": "61db53c71dbd6b239866f412b6b7f8501bc6415fd538999514889131fff70fc2",
+      "bytes": 1790,
+      "rows": 62,
+      "status": "byte-identical original recovered; both original delivery-draft GitblobSHA and SHA256 match"
+    }
+  ],
+  "new_fit_inference_or_calibration": false,
+  "limitations": [
+    "Saved score/threshold values were rounded to12 significant digits; all27528 saved cumulative decisions nevertheless agree with strict saved-score>saved-threshold replay. This is not fresh model inference.",
+    "This audit reads retrospective predictions only and does not assert locked read, whole frozen114-input verification, G4 acceptance, or full Run-All reproduction.",
+    "JavaScript sample-SD arithmetic implements the same statistical definition but may differ from pandas below displayed precision; original metrics/summary digests were not available to prove byte identity.",
+    "Data are retrospective,date-confounded,from one abnormal recording; no physical onset or advance-warning validation.",
+    "MatchedB is distinct from originalG3B; nothing here changes the originalG4negative verdict or submission fallback."
+  ]
+}

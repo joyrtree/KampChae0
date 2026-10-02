@@ -20,7 +20,6 @@
     }
   ],
   "missing_scientific_files": [
-    "results/g5/final_v3/first_alarm_distribution.csv",
     "results/g5/final_v3/locked/normal_loss_common_ids.csv",
     "results/g5/final_v3/locked/paired_errors.csv",
     "results/g5/final_v3/locked/predictions.csv.gz",
@@ -32,8 +31,6 @@
     "results/g5/final_v3/retrospective/normal_loss_common_ids.csv",
     "results/g5/final_v3/retrospective/paired_errors.csv",
     "results/g5/final_v3/retrospective/results.csv",
-    "results/g5/final_v3/retrospective_metrics.csv",
-    "results/g5/final_v3/retrospective_summary.csv",
     "results/g5/final_v3/thresholds.csv"
   ],
   "missing_review_files": [
@@ -41,9 +38,7 @@
     "research/reviews/EXP015_2026_10_02_independent_checks_corrected.py",
     "research/reviews/EXP015_2026_10_02_independent_audit.json",
     "research/reviews/EXP015_2026_10_02_review.md",
-    "research/reviews/EXP016_2026-10-02_independent_checks.py",
-    "research/reviews/EXP016_2026-10-02_independent_checks.json",
-    "research/reviews/EXP016_2026-10-02_review.md"
+    "research/reviews/EXP016_2026-10-02_independent_checks.json"
   ],
   "missing_supporting_files": [
     "results/g4/sequential_v3/controls_recovery_comparison.csv",
@@ -60,7 +55,9 @@
     ],
     "fresh_environment": false,
     "notebook_gui_verified": false,
-    "complete_reference_set_required": true
+    "complete_reference_set_required": true,
+    "remote_route": "Fixed pinned GitHub Actions: unchanged G5 source scoring and exact recovered reviewer, then original notebook strict complete-reference replay.",
+    "remote_route_status": "PREPARED_NOT_RUN"
   },
   "scientific_disposition": {
     "g4": "REJECT",
@@ -87,5 +84,37 @@
     "Missing large outputs may be delivered through original verified lossless .parts archives instead of duplicate full files.",
     "Manifest is outside Run-All scientific result roots to avoid introducing a non-produced delivery audit into strict scientific-byte comparison.",
     "The frozen Run-All comparer enumerates existing reference files only; a PASS on a partial checkout cannot certify the omitted 15 G5 scientific references."
+  ],
+  "recovered_files": [
+    {
+      "path": "results/g5/final_v3/first_alarm_distribution.csv",
+      "sha": "814612f7c0d8d0cb085c421f335c77dba5a29b67",
+      "size": 1790
+    },
+    {
+      "path": "results/g5/final_v3/retrospective_metrics.csv",
+      "sha": "7f3f947216235938de8b6c7c7497db15c9700a49",
+      "size": 15053
+    },
+    {
+      "path": "results/g5/final_v3/retrospective_summary.csv",
+      "sha": "71a1f346c64d826b677169dd6d2e9b1aff6a4898",
+      "size": 7334
+    },
+    {
+      "path": "research/recovery/EXP016_2026-10-02_retrospective_prediction_recovery.json",
+      "sha": "7400e7399da3d22c6f89d3ea37ce2f66c004b088",
+      "size": 4047
+    },
+    {
+      "path": "research/reviews/EXP016_2026-10-02_review.md",
+      "sha": "10e5105f29358f9315c18653e3e381f73ef4cbeb",
+      "size": 12972
+    },
+    {
+      "path": "research/reviews/EXP016_2026-10-02_independent_checks.py",
+      "sha": "8cc2c21591b99b96922d8e88ff975929db55e4d0",
+      "size": 26596
+    }
   ]
 }

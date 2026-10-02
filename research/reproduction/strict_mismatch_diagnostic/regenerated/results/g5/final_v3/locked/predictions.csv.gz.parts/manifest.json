@@ -1,0 +1,24 @@
+{
+  "bytes": 7563590,
+  "filename": "predictions.csv.gz",
+  "part_bytes": 3145728,
+  "parts": [
+    {
+      "bytes": 3145728,
+      "name": "part-0000.bin",
+      "sha256": "685efb71f384b6a1d038e541cc618c3eb605624e588a2f809db0ff90f591bde2"
+    },
+    {
+      "bytes": 3145728,
+      "name": "part-0001.bin",
+      "sha256": "4986ffd0cd4745fec358e36604f64a425d63a0668000783dc559ebf7f35a4411"
+    },
+    {
+      "bytes": 1272134,
+      "name": "part-0002.bin",
+      "sha256": "1b12365871d7a3b712cd9bdd05c11e17286de8a35383babd457e8ed1387ab1ea"
+    }
+  ],
+  "sha256": "1f77f90c10c7a0ab0b9c158727110e172920e002c4cedda5869633fe4a94f280",
+  "version": 1
+}

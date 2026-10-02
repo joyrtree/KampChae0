@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/home/runner/work/KampChae0/KampChae0/research/reproduction/diagnose_fixed_reproduction.py", line 163, in diagnose
+    producer.run_fresh()
+  File "/home/runner/work/KampChae0/KampChae0/src/kamp/g4_g5_reproduce.py", line 115, in run_fresh
+    if not report['passed']:raise RuntimeError('fresh-copy reproduction mismatch; see comparison.csv')
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: fresh-copy reproduction mismatch; see comparison.csv

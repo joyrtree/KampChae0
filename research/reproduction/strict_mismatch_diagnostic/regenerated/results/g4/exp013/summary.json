@@ -1,0 +1,26 @@
+{
+  "checks_passed": 23,
+  "checks_total": 23,
+  "config_hash": "22bcd90ff823c337d251238244e79e275364d152bd22ac2b75432aa28b54f771",
+  "historical_score_sha256": "61e368ec0a091dc3ea142cf67f35faca66b2c240912c4539c107d40d12576859",
+  "limitations": [
+    "Current runtime differs from historical pins; this is numerical reproduction, not pinned-environment certification.",
+    "Real blocks were already consumed; one abnormal recording and no real failure lead time.",
+    "Undefined n4 probabilities remain explicit; alarms from earlier checks can coexist with missing probability.",
+    "44-burst controls apply floor(budget/120*44), so primary1/120 maps to0/44 and is degenerate."
+  ],
+  "pinned_environment_verified": false,
+  "planned_and_run": "unchanged B scores, amended policy, original normal controls, original Platt report path; no tuning",
+  "repository_head": "dd048c0aa6deaed43e048956511d7adbca026489",
+  "runtime": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "platform": "Linux-6.17.0-1022-azure-x86_64-with-glibc2.39",
+    "python": "3.12.14",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0"
+  },
+  "status": "PASS",
+  "utc": "2026-10-02T16:51:15.168917+00:00",
+  "wall_seconds": 2.96189558399999
+}

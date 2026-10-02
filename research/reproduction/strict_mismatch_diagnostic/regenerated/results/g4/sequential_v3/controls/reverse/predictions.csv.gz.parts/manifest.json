@@ -1,0 +1,44 @@
+{
+  "bytes": 20829448,
+  "filename": "predictions.csv.gz",
+  "part_bytes": 3145728,
+  "parts": [
+    {
+      "bytes": 3145728,
+      "name": "part-0000.bin",
+      "sha256": "c7e43727483ee627865acfaecf66a02baf0e9a7b1a08c6ca132d23a556ccc769"
+    },
+    {
+      "bytes": 3145728,
+      "name": "part-0001.bin",
+      "sha256": "e5b8307fdd9a130ee4c4404f8520d764ced468241bb158fe7b2276dc55c70a58"
+    },
+    {
+      "bytes": 3145728,
+      "name": "part-0002.bin",
+      "sha256": "e5d29a4dda021b56f56a76d81170a5d70aa0edc49587c65a11efb88f282ede01"
+    },
+    {
+      "bytes": 3145728,
+      "name": "part-0003.bin",
+      "sha256": "98313f7875537a4704756195ec32ee083ae1f0a4680fdf864254a232037689f7"
+    },
+    {
+      "bytes": 3145728,
+      "name": "part-0004.bin",
+      "sha256": "cb23be0522443852c4dc76bde1f9d78559deba8471e304c2c2477bd7130d7313"
+    },
+    {
+      "bytes": 3145728,
+      "name": "part-0005.bin",
+      "sha256": "e93ffb15dab5c233b24274fa9397035aad85f2abf47d8aa6c38e37d0601371ad"
+    },
+    {
+      "bytes": 1955080,
+      "name": "part-0006.bin",
+      "sha256": "5876ee397ae92d7ab2fa67107c98db28c1d7a1cc23ef56d64555d54b7b92b8ab"
+    }
+  ],
+  "sha256": "346edcea921fae8568df344a5d988e2a3d98c153e11328a0721ee54bd81f4096",
+  "version": 1
+}

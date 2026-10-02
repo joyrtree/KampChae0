@@ -1,0 +1,19 @@
+{
+  "bytes": 4308270,
+  "filename": "training_weights.csv.gz",
+  "part_bytes": 3145728,
+  "parts": [
+    {
+      "bytes": 3145728,
+      "name": "part-0000.bin",
+      "sha256": "87d9c44fcc48d89e3004b6fd95aaeda99f502515e80e0d5b7a9d0d7009c98d10"
+    },
+    {
+      "bytes": 1162542,
+      "name": "part-0001.bin",
+      "sha256": "d3f12dacc93b82437f14227be04f30488e33cb291febf2586bd11168af2bdb7d"
+    }
+  ],
+  "sha256": "6c64fdd609d15b882442349c00a6b289a6a43d28206de86eeac39ce20584cb9c",
+  "version": 1
+}

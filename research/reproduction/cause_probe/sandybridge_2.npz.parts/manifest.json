@@ -1,0 +1,24 @@
+{
+  "bytes": 9051069,
+  "filename": "sandybridge_2.npz",
+  "part_bytes": 3145728,
+  "parts": [
+    {
+      "bytes": 3145728,
+      "name": "part-0000.bin",
+      "sha256": "a3ad256267ae193e7c26ccfdbf11f574cb8ef6a09fd32e93c0f8acec49248ddd"
+    },
+    {
+      "bytes": 3145728,
+      "name": "part-0001.bin",
+      "sha256": "882e346e9f79c1e7e0483a122cde28627635cf5683edf522dccf8f673057ba7b"
+    },
+    {
+      "bytes": 2759613,
+      "name": "part-0002.bin",
+      "sha256": "b40901c57764d515c85aaf48bfd7a2f56e0d8a5e6aa1b29b213a8add3974e086"
+    }
+  ],
+  "sha256": "78ba818401ab57d250c66d6ead36c884bc1a14145f0da12ed91a4f5dfb58971c",
+  "version": 1
+}

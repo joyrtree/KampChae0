@@ -1,0 +1,68 @@
+{
+  "arrays": 1215,
+  "cpu_affinity_count": 2,
+  "environment": {
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_CORETYPE": "HASWELL",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OPENBLAS_VERBOSE": null,
+    "PYTHONHASHSEED": "0"
+  },
+  "fixed_matrices_sha256": "b37f4d60061e62247d4f23b03bd7819dd0f0bc534385455c138e8edb2e1863bf",
+  "model_checks": {
+    "forward": {
+      "model_sha256": "6f786ead7f9c1d1480ab625c777efd4a040c72c03e193d472643fbc1dcd44f25"
+    },
+    "primary": {
+      "model_sha256": "5b73fcf414f245f18830005907820bab76949b71653b4b5ef8d2fe496bfb5ef4"
+    },
+    "reverse": {
+      "model_sha256": "929673380e36586341e1ef7eaa02b08caf5da41aff477cd40c24421378652f2b"
+    }
+  },
+  "new_selection": false,
+  "new_training": false,
+  "normal_solve_scope": "normal-fit contribution plus ridge only; not the complete original training objective Hessian",
+  "numpy_runtime": "[{'numpy_version': '2.3.5',\n  'python': '3.12.14 (main, Aug 13 2026, 02:47:42) [GCC 13.3.0]',\n  'uname': uname_result(system='Linux', node='runnervm8df0l', release='6.17.0-1022-azure', version='#22-Ubuntu SMP Mon Jul 27 17:24:03 UTC 2026', machine='x86_64')},\n {'simd_extensions': {'baseline': ['SSE', 'SSE2', 'SSE3'],\n                      'found': ['SSSE3',\n                                'SSE41',\n                                'POPCNT',\n                                'SSE42',\n                                'AVX',\n                                'F16C',\n                                'FMA3',\n                                'AVX2'],\n                      'not_found': ['AVX512F',\n                                    'AVX512CD',\n                                    'AVX512_KNL',\n                                    'AVX512_KNM',\n                                    'AVX512_SKX',\n                                    'AVX512_CLX',\n                                    'AVX512_CNL',\n                                    'AVX512_ICL',\n                                    'AVX512_SPR']}},\n {'ignore_floating_point_errors_in_matmul': False},\n {'architecture': 'Haswell',\n  'filepath': '/opt/hostedtoolcache/Python/3.12.14/x64/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so',\n  'internal_api': 'openblas',\n  'num_threads': 1,\n  'prefix': 'libscipy_openblas',\n  'threading_layer': 'pthreads',\n  'user_api': 'blas',\n  'version': '0.3.30'},\n {'architecture': 'Haswell',\n  'filepath': '/opt/hostedtoolcache/Python/3.12.14/x64/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so',\n  'internal_api': 'openblas',\n  'num_threads': 1,\n  'prefix': 'libscipy_openblas',\n  'threading_layer': 'pthreads',\n  'user_api': 'blas',\n  'version': '0.3.30'},\n {'filepath': '/opt/hostedtoolcache/Python/3.12.14/x64/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0',\n  'internal_api': 'openmp',\n  'num_threads': 1,\n  'prefix': 'libgomp',\n  'user_api': 'openmp',\n  'version': None}]\n",
+  "original_strict_reproduction_disposition_changed": false,
+  "output_sha256": "8daa58d00cdef15e00c5b2685ac0cd03592438e398ba41a342b041898a70b39f",
+  "platform": "Linux-6.17.0-1022-azure-x86_64-with-glibc2.39",
+  "shared_inputs_sha256": "f801217a4e42a20dea072672eb94f326dce8df99696d04f2ab8c0b84dc496a89",
+  "threadpools": [
+    {
+      "architecture": "Haswell",
+      "filepath": "/opt/hostedtoolcache/Python/3.12.14/x64/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "threading_layer": "pthreads",
+      "user_api": "blas",
+      "version": "0.3.30"
+    },
+    {
+      "architecture": "Haswell",
+      "filepath": "/opt/hostedtoolcache/Python/3.12.14/x64/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "threading_layer": "pthreads",
+      "user_api": "blas",
+      "version": "0.3.30"
+    },
+    {
+      "filepath": "/opt/hostedtoolcache/Python/3.12.14/x64/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libgomp",
+      "user_api": "openmp",
+      "version": null
+    }
+  ],
+  "variant": "haswell_1",
+  "versions": {
+    "numpy": "2.3.5",
+    "python": "3.12.14",
+    "scipy": "1.17.0"
+  }
+}

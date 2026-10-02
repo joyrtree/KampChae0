@@ -1,0 +1,164 @@
+{
+  "feature_columns": [
+    "AI0_Vibration__mean",
+    "AI0_Vibration__sd",
+    "AI0_Vibration__min",
+    "AI0_Vibration__max",
+    "AI0_Vibration__mad1",
+    "AI1_Vibration__mean",
+    "AI1_Vibration__sd",
+    "AI1_Vibration__min",
+    "AI1_Vibration__max",
+    "AI1_Vibration__mad1",
+    "AI2_Current__mean",
+    "AI2_Current__sd",
+    "AI2_Current__min",
+    "AI2_Current__max",
+    "AI2_Current__mad1"
+  ],
+  "fixed_covariance_origin": "ModelB constructor once in prepare; identical covariance/Z bytes reused across all children",
+  "fixed_matrices_sha256": "b37f4d60061e62247d4f23b03bd7819dd0f0bc534385455c138e8edb2e1863bf",
+  "new_selection": false,
+  "new_training": false,
+  "normal_hessian_scope": "normal-fit contribution plus ridge only; not the complete original training objective Hessian",
+  "original_strict_reproduction_disposition_changed": false,
+  "prefixes": [
+    2,
+    3,
+    4
+  ],
+  "scope_metadata": {
+    "forward": {
+      "evaluation": [
+        176,
+        351
+      ],
+      "fit": [
+        0,
+        109
+      ],
+      "matrices": {
+        "2": {
+          "evaluation_rows": 174,
+          "fit_rows": 109,
+          "input_order": "frozen manifest order; causal evaluable normal rows only",
+          "normal_hessian_condition": 215.77317798355924,
+          "normal_hessian_dimension": 17,
+          "normal_hessian_min_eigenvalue": 0.0012406530899814721,
+          "solve_probe": "SYN-HCAP.s0 frozen encoder/head; normal-fit half-mass plus ridge .001; positive contribution omitted; no training"
+        },
+        "3": {
+          "evaluation_rows": 171,
+          "fit_rows": 108,
+          "input_order": "frozen manifest order; causal evaluable normal rows only",
+          "normal_hessian_condition": 485.2899993790733,
+          "normal_hessian_dimension": 17,
+          "normal_hessian_min_eigenvalue": 0.0011787054268589706,
+          "solve_probe": "SYN-HCAP.s0 frozen encoder/head; normal-fit half-mass plus ridge .001; positive contribution omitted; no training"
+        },
+        "4": {
+          "evaluation_rows": 167,
+          "fit_rows": 108,
+          "input_order": "frozen manifest order; causal evaluable normal rows only",
+          "normal_hessian_condition": 386.98704213794,
+          "normal_hessian_dimension": 17,
+          "normal_hessian_min_eigenvalue": 0.0011822909335076001,
+          "solve_probe": "SYN-HCAP.s0 frozen encoder/head; normal-fit half-mass plus ridge .001; positive contribution omitted; no training"
+        }
+      },
+      "model_path": "results/g4/sequential_v3/controls/forward/models.json",
+      "model_sha256": "6f786ead7f9c1d1480ab625c777efd4a040c72c03e193d472643fbc1dcd44f25",
+      "scope_path": "results/g4/sequential_v3/controls/forward/scope.json",
+      "scope_sha256": "114c385409cf642dd9981b98f7e819d15d7681e38c2b68a7caf530af037c5b35"
+    },
+    "primary": {
+      "evaluation": [
+        286,
+        351
+      ],
+      "fit": [
+        0,
+        219
+      ],
+      "matrices": {
+        "2": {
+          "evaluation_rows": 64,
+          "fit_rows": 218,
+          "input_order": "frozen manifest order; causal evaluable normal rows only",
+          "normal_hessian_condition": 311.20134689354035,
+          "normal_hessian_dimension": 17,
+          "normal_hessian_min_eigenvalue": 0.0011302902540948256,
+          "solve_probe": "SYN-HCAP.s0 frozen encoder/head; normal-fit half-mass plus ridge .001; positive contribution omitted; no training"
+        },
+        "3": {
+          "evaluation_rows": 62,
+          "fit_rows": 214,
+          "input_order": "frozen manifest order; causal evaluable normal rows only",
+          "normal_hessian_condition": 427.68890995549316,
+          "normal_hessian_dimension": 17,
+          "normal_hessian_min_eigenvalue": 0.0012716336130184664,
+          "solve_probe": "SYN-HCAP.s0 frozen encoder/head; normal-fit half-mass plus ridge .001; positive contribution omitted; no training"
+        },
+        "4": {
+          "evaluation_rows": 59,
+          "fit_rows": 211,
+          "input_order": "frozen manifest order; causal evaluable normal rows only",
+          "normal_hessian_condition": 289.5948667433855,
+          "normal_hessian_dimension": 17,
+          "normal_hessian_min_eigenvalue": 0.0012207988118322314,
+          "solve_probe": "SYN-HCAP.s0 frozen encoder/head; normal-fit half-mass plus ridge .001; positive contribution omitted; no training"
+        }
+      },
+      "model_path": "results/g4/sequential_v3/models.json",
+      "model_sha256": "5b73fcf414f245f18830005907820bab76949b71653b4b5ef8d2fe496bfb5ef4",
+      "scope_path": "results/g4/sequential_v3/scope.json",
+      "scope_sha256": "50c5dceba4cda1f16eec95d93f87876b672001b6715e009de1247a66b2d453af"
+    },
+    "reverse": {
+      "evaluation": [
+        0,
+        175
+      ],
+      "fit": [
+        242,
+        351
+      ],
+      "matrices": {
+        "2": {
+          "evaluation_rows": 174,
+          "fit_rows": 108,
+          "input_order": "frozen manifest order; causal evaluable normal rows only",
+          "normal_hessian_condition": 248.64890244674137,
+          "normal_hessian_dimension": 17,
+          "normal_hessian_min_eigenvalue": 0.0011464161667677402,
+          "solve_probe": "SYN-HCAP.s0 frozen encoder/head; normal-fit half-mass plus ridge .001; positive contribution omitted; no training"
+        },
+        "3": {
+          "evaluation_rows": 170,
+          "fit_rows": 106,
+          "input_order": "frozen manifest order; causal evaluable normal rows only",
+          "normal_hessian_condition": 284.3209026421421,
+          "normal_hessian_dimension": 17,
+          "normal_hessian_min_eigenvalue": 0.0014439126788186119,
+          "solve_probe": "SYN-HCAP.s0 frozen encoder/head; normal-fit half-mass plus ridge .001; positive contribution omitted; no training"
+        },
+        "4": {
+          "evaluation_rows": 167,
+          "fit_rows": 103,
+          "input_order": "frozen manifest order; causal evaluable normal rows only",
+          "normal_hessian_condition": 286.4650331041724,
+          "normal_hessian_dimension": 17,
+          "normal_hessian_min_eigenvalue": 0.0011128194808199272,
+          "solve_probe": "SYN-HCAP.s0 frozen encoder/head; normal-fit half-mass plus ridge .001; positive contribution omitted; no training"
+        }
+      },
+      "model_path": "results/g4/sequential_v3/controls/reverse/models.json",
+      "model_sha256": "929673380e36586341e1ef7eaa02b08caf5da41aff477cd40c24421378652f2b",
+      "scope_path": "results/g4/sequential_v3/controls/reverse/scope.json",
+      "scope_sha256": "b7bbe10cdb53ba1c26294860bde9d8a14ae20a61a0cd3dd8cc1ff329e048d293"
+    }
+  },
+  "shared_inputs_sha256": "f801217a4e42a20dea072672eb94f326dce8df99696d04f2ab8c0b84dc496a89",
+  "source_sha256": "7ecf2896d1750d4deb30337ff2489e9004b6a4b6dd25fad03582fa237eec286a",
+  "status": "PREPARED"
+}

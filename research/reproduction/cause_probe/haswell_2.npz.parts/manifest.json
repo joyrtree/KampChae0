@@ -1,0 +1,24 @@
+{
+  "bytes": 9050976,
+  "filename": "haswell_2.npz",
+  "part_bytes": 3145728,
+  "parts": [
+    {
+      "bytes": 3145728,
+      "name": "part-0000.bin",
+      "sha256": "e9e1f38122e46ab6bf28a0128b1f8b5e35f503380b2cf8efedc6f26af5a4fe6f"
+    },
+    {
+      "bytes": 3145728,
+      "name": "part-0001.bin",
+      "sha256": "99f3626a01ad7094142c839927571bc45578cdb8de574a93f26879880e2aac99"
+    },
+    {
+      "bytes": 2759520,
+      "name": "part-0002.bin",
+      "sha256": "c9b84f3eb80551dee7d6bb52f569464fbc0f78075a85b12a79ba8fa0c7d83466"
+    }
+  ],
+  "sha256": "8daa58d00cdef15e00c5b2685ac0cd03592438e398ba41a342b041898a70b39f",
+  "version": 1
+}

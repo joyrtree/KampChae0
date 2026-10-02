@@ -1,0 +1,91 @@
+{
+  "schema": "g5_partial_delivery_v1",
+  "date_kst": "2026-10-02",
+  "repository": "joyrtree/KampChae0",
+  "branch": "kampye",
+  "parent_commit": "bda9df59dea7443dbe8748046c09c6728f1f2d40",
+  "complete_g5_delivery": false,
+  "frozen_manifest": {
+    "path": "results/g5/final_v3/freeze_manifest.json",
+    "sha256": "2d307bfa7c0a5931963a311d4f6d3cddd284c503383fb0d6cd50187e20da1334",
+    "input_count": 114,
+    "changed_by_this_checkpoint": false
+  },
+  "delivered_scientific_files": [
+    {
+      "path": "results/g5/final_v3/retrospective/predictions.csv.gz",
+      "git_blob_sha": "ff360281013fb6ff76df8633f2e35e144c381641",
+      "size_bytes": 498443,
+      "upload_sha_independently_verified": true
+    }
+  ],
+  "missing_scientific_files": [
+    "results/g5/final_v3/first_alarm_distribution.csv",
+    "results/g5/final_v3/locked/normal_loss_common_ids.csv",
+    "results/g5/final_v3/locked/paired_errors.csv",
+    "results/g5/final_v3/locked/predictions.csv.gz",
+    "results/g5/final_v3/locked/results.csv",
+    "results/g5/final_v3/normal_loss.csv",
+    "results/g5/final_v3/normal_loss_summary.csv",
+    "results/g5/final_v3/normal_probability_coverage.csv",
+    "results/g5/final_v3/onset_absent_alarm_diagnostics.csv",
+    "results/g5/final_v3/retrospective/normal_loss_common_ids.csv",
+    "results/g5/final_v3/retrospective/paired_errors.csv",
+    "results/g5/final_v3/retrospective/results.csv",
+    "results/g5/final_v3/retrospective_metrics.csv",
+    "results/g5/final_v3/retrospective_summary.csv",
+    "results/g5/final_v3/thresholds.csv"
+  ],
+  "missing_review_files": [
+    "research/reviews/EXP015_2026_10_02_independent_checks.py",
+    "research/reviews/EXP015_2026_10_02_independent_checks_corrected.py",
+    "research/reviews/EXP015_2026_10_02_independent_audit.json",
+    "research/reviews/EXP015_2026_10_02_review.md",
+    "research/reviews/EXP016_2026-10-02_independent_checks.py",
+    "research/reviews/EXP016_2026-10-02_independent_checks.json",
+    "research/reviews/EXP016_2026-10-02_review.md"
+  ],
+  "missing_supporting_files": [
+    "results/g4/sequential_v3/controls_recovery_comparison.csv",
+    "research/gates/G4_G5_2026-10-02_execution.md",
+    "research/checkpoints/2026-10-02_G5_COMPLETED.md"
+  ],
+  "reproduction": {
+    "status": "NOT_VERIFIED",
+    "last_observed_stage": "DEVELOPMENT CLOSE after primary/forward/reverse training",
+    "missing_evidence": [
+      "results/g5/reproduction/audit.json",
+      "results/g5/reproduction/comparison.csv",
+      "results/g5/reproduction/stdout.txt"
+    ],
+    "fresh_environment": false,
+    "notebook_gui_verified": false,
+    "complete_reference_set_required": true
+  },
+  "scientific_disposition": {
+    "g4": "REJECT",
+    "submission_fallback": "original G3 B",
+    "new_selection": false,
+    "human_scientific_acceptance": false
+  },
+  "archive_recovery_targets": [
+    {
+      "path": "results/g5/final_v3/locked/paired_errors.csv",
+      "sha256": "a53870a00aa85242056f78ab528c3ee8816b36cc097c90a31cd7e5c8dd0b6e31",
+      "size_bytes": 4774764,
+      "part_count": 2
+    },
+    {
+      "path": "results/g5/final_v3/locked/predictions.csv.gz",
+      "sha256": "94f8e377c84dc5757c1465a2bfcffc6b0cfc30bead6c4fa889222b7c8bf986ea",
+      "size_bytes": 7563614,
+      "part_count": 3
+    }
+  ],
+  "notes": [
+    "Review and execution findings were recorded before environment disconnection; unavailable original files are not replaced by invented outputs.",
+    "Missing large outputs may be delivered through original verified lossless .parts archives instead of duplicate full files.",
+    "Manifest is outside Run-All scientific result roots to avoid introducing a non-produced delivery audit into strict scientific-byte comparison.",
+    "The frozen Run-All comparer enumerates existing reference files only; a PASS on a partial checkout cannot certify the omitted 15 G5 scientific references."
+  ]
+}

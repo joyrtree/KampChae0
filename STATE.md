@@ -2,13 +2,13 @@
 
 ## Latest update — 2026-10-02 (supersedes historical PLAN-only sections below)
 
-The user's explicit instruction authorizes bounded G4/G5 execution and commit/push: research/g4/EXECUTION_SCOPE_2026-10-01.md. Normal-loss priority is recorded separately as post-observation in research/g4/OBJECTIVE_PRIORITY_2026-10-01.md. G3/raw/COMPETITION and frozen scientific values remain unchanged. Execution is not human acceptance.
+The user authorizes bounded G4/G5 execution and commit/push, including actual-data per-case predictions to joyrtree/KampChae0, kampye. G3/raw/COMPETITION and frozen scientific values remain protected. Upload approval is not human scientific acceptance.
 
-EXP01323/23 baseline checks passed. EXP014 failed approximation is retained. EXP015-v3 primary and both chronological controls completed and are remotely backed up; all three fail registered normal/P03 alarm constraints, with no registered weak/held-family detection-tolerance failure. HSEQ reduces normal BCE versus HCAP, but extra-normal HMORE has lower BCE. First primary observations match the recovered fixed rerun; preserved partial chronological observations will also be compared.
+EXP01323/23 baseline checks and EXP015-v3 primary/forward/reverse G4 results are already remote. All three G4 scopes retain registered REJECT; original G3 B remains the submission fallback. The post-observation normal-loss interpretation remains separate.
 
-Latest completed result checkpoint: e83a5793743fa925b18832cef52309b2aee7ef59 on kampye. Corrected evidence-class pairing and reproducibility files are being validated for the next checkpoint. G5 outcome read remains pending the complete-input freeze. Review agents are unavailable due to usage limits: independently implemented arithmetic checks are producer-executed; complete independent result acceptance is NOT VERIFIED.
+Prior connected-session records report completed fixed G5 scoring and separate G4/G5 arithmetic reviews, with 114 frozen hashes unchanged. This delivery adds only the exact retrospective prediction gzip and explicit delivery records. Other G5 results/reviewer files remain absent from the branch; G5 delivery is PARTIAL. See research/checkpoints/2026-10-02_G5_PARTIAL_DELIVERY.md and its manifest for exact scope and recorded reviewer hashes.
 
-B remains the submission fallback. G4/G5 Run All uses an isolated fresh source copy and exact environment pins, preserves G3, verifies scientific bytes, and declares clock/local-HEAD exceptions. A new installed conda environment, GUI run and submission ZIP are not certified. Historical sections are retained below.
+Fresh-copy Run-All's final comparison is NOT VERIFIED: the last observed stage was DEVELOPMENT CLOSE, then the local environment disconnected. No complete reproduction, notebook/GUI run, new conda installation, submission ZIP or favorable scientific gate decision is certified. Recover the missing artifacts and final audit without new tuning. Historical sections are retained below.
 
 Updated: 2026-09-30 — **Team REVISE of the revised G4 recommendation: synthetic-first G4-S PLAN is active; next stop is the named-card BUILD/use-mode/split gate.** The earlier revised gate package remains a historical real-only finding (`research/gates/G4_2026-09-30_rev2.md`).
 Backbone fallback fixed: **B**. This authorization changes the prospective harness route and permits PLAN/critique, not synthetic BUILD, unapproved experiments, or G5. The project is submittable from here — Run-All regenerates

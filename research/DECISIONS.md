@@ -431,3 +431,11 @@ Corrected chronological evidence metadata and paired exports do not change fitte
 - Remote kampye at fa2fff06c7d0ff0325de70cc4aa3e00f995d5f6b already contains the primary/forward/reverse G4 result checkpoints and a prospective G5 manifest. An older restored local Git snapshot must not overwrite this newer tree. Restore verified remote bytes and preserve the original local snapshot.
 - Before candidate G5 scoring, independently review the current bytes, preserve the inconsistent previous manifest as historical evidence, repair the deterministic worker save order, expand the freeze to live/provenance dependencies, and verify exact scientific/storage reconstruction. Fixed source pins, training configurations, model coefficients, generator laws, G1 splits, budgets and N-to-2 policy remain unchanged.
 - Earlier automatic egress rejection remains historical; this current direct instruction explicitly names Git commit/push backup to the existing repository. Perform only the concrete authorized checkpoint and result writes, without force-push.
+
+## 2026-10-02 — Explicit payload approval and partial G5 delivery
+
+- The user explicitly replied "승인" to uploading completed G4/G5 results, including actual-data per-case predictions, to joyrtree/KampChae0 on kampye. This approval persists; do not request it again.
+- The retrospective prediction gzip upload succeeded and its Git SHA1 matched ff360281013fb6ff76df8633f2e35e144c381641 (498,443 bytes). This checkpoint attaches that existing blob to the branch without retransmitting it.
+- Delivery is PARTIAL: omitted fixed G5 tables, locked outputs, independent reviewer artifacts and final reproduction evidence are explicitly listed in research/checkpoints/2026-10-02_G5_DELIVERY_MANIFEST.json. Prior connected-session execution/review records are distinguished from files actually delivered here.
+- Registered G4 REJECT, original G3 B fallback, source-reuse limitations and post-observation normal-loss status remain unchanged. No raw/G3/COMPETITION or frozen input is modified.
+- Fresh-copy reproduction completion cannot be certified from the last observed DEVELOPMENT CLOSE log. Collect the real audit after workspace recovery; do not treat loss of connection as numerical PASS or mismatch, and do not weaken byte-comparison requirements.

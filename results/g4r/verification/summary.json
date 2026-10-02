@@ -1,0 +1,14 @@
+{
+  "passed": false,
+  "files_compared": 70,
+  "files_passed": 69,
+  "cells_compared": 62026218,
+  "rows_unmatched": 0,
+  "max_abs_numeric_difference": 8.649999927001772e-06,
+  "rtol": 1e-06,
+  "atol": 1e-09,
+  "failed": [
+    "results/g4r/sequential/models.json"
+  ],
+  "rule": "discrete decisions identical; continuous values within rtol/atol; provenance columns excluded"
+}

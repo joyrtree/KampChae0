@@ -1,0 +1,15 @@
+check,passed,observed,expected
+immutable raw press_data_normal.csv,True,f2d61cb3b3108f49a3305d2966b3a31f26942ac8af8ffc9eb531b432b945b0a7,f2d61cb3b3108f49a3305d2966b3a31f26942ac8af8ffc9eb531b432b945b0a7
+immutable raw outlier_data.csv,True,9fad8c238e63dba3257d8be32a32362548955c772171a95c0d2af61b0435ed2e,9fad8c238e63dba3257d8be32a32362548955c772171a95c0d2af61b0435ed2e
+case counts,True,"{'normal': 599, 'abnormal': 21}","{'normal': 599, 'abnormal': 21}"
+G3 score agreement,True,2.2737367544323206e-13,"atol 1e-7, rtol 1e-8"
+n2 pseudoinverse rank,True,6,6
+probability bounds,True,395,"[0,1]"
+primary_budget1,True,"{'abnormal_alarms': 18, 'misses': [3, 8, 18], 'first_n2_n3_n4_none': [12, 4, 2, 3], 'normal_report_alarms': 0}","{'abnormal_alarms': 18, 'misses': [3, 8, 18], 'first_n2_n3_n4_none': [12, 4, 2, 3], 'normal_report_alarms': 0}"
+primary_budget6,True,"{'abnormal_alarms': 18, 'misses': [3, 8, 18], 'first_n2_n3_n4_none': [12, 4, 2, 3], 'normal_report_alarms': 0}","{'abnormal_alarms': 18, 'misses': [3, 8, 18], 'first_n2_n3_n4_none': [12, 4, 2, 3], 'normal_report_alarms': 0}"
+forward_fit_early_report_late_budget1,True,8,8
+forward_fit_early_report_late_budget6,True,22,22
+backward_fit_late_report_early_budget1,True,2,2
+backward_fit_late_report_early_budget6,True,5,5
+prefix causality,True,0.0,0
+canonical grid probes,True,min 100.0000,>= 99.99

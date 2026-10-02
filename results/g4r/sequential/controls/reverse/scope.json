@@ -1,0 +1,21 @@
+{
+  "evaluation": [
+    0,
+    175
+  ],
+  "fit": [
+    242,
+    351
+  ],
+  "phase": "chronological_control",
+  "protocol_hash": "b6baa780bf58a86f571bf19e76bcdb7158cac61b70ca1b3769270312412fa574",
+  "reference": [
+    220,
+    241
+  ],
+  "seconds": 270.9430077075958,
+  "threshold": [
+    176,
+    219
+  ]
+}

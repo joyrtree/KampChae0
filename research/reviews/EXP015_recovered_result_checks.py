@@ -363,7 +363,8 @@ def audit_scope(name, out, parents):
         params = json.loads(read(relative / 'generator_parameters.json').read_text())
         close([params['injection_scales'][ch] for ch in CHANNELS], scale)
         assert params['parameter_fit_parent_ids'] == [f'N{i:03d}' for i in fit_ids]
-        assert params['source_parent_ids'] == sorted(meta.parent_id.unique().tolist())
+        # This file records generate_for_parents(fit, fit), not evaluation generation.
+        assert params['source_parent_ids'] == [f'N{i:03d}' for i in fit_ids]
     config = read('configs/prefix_sequential_v2.json')
     assert contract['config_hash'] == hashlib.sha256(config.read_bytes()).hexdigest()
     raw_ids = [f'N{i:03d}' for i in range(contract['evaluation'][0], contract['evaluation'][1] + 1)]

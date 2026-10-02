@@ -8,3 +8,8 @@ __pycache__/
 data/generated/**/*.npy
 .cache/
 *.log
+# Lossless views reconstructed from the committed .parts archives.
+results/g4/sequential_v3/paired_errors.csv
+results/g4/sequential_v3/controls/*/paired_errors.csv
+results/g4/sequential_v3/controls/*/predictions.csv.gz
+results/g4/sequential_v3/controls/*/training_weights.csv.gz

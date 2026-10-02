@@ -450,3 +450,7 @@ Corrected chronological evidence metadata and paired exports do not change fitte
 ## 2026-10-02 — Fixed remote G5 read and complete scientific output delivery
 
 Unchanged source/models/raw/configuration and all 114 frozen input hashes were verified before and after execution. All 16 G5 outputs and exact known reference hashes pass; the recovered original G5 arithmetic reviewer passes. Runtime and exact artifact hashes are in research/reproduction/G5_REMOTE_READ.json. The original registered G4 negative result and G3 B remain. Full notebook reproduction is a separate next job.
+
+## 2026-10-02 — Headless notebook reproduction result: MISMATCH
+
+The original notebook was executed against the complete reviewed G5 reference set with exact Python/package pins. No scientific comparison rule was weakened. Actual status and failed paths are recorded in research/reproduction/G5_NOTEBOOK_REPRODUCTION.json; original audit/comparison/stdout evidence is preserved. Registered G4 REJECT and original G3 B remain.

@@ -95,17 +95,16 @@
   "repository": "joyrtree/KampChae0",
   "reproduction": {
     "complete_reference_set_required": true,
+    "evidence_record": "research/reproduction/G5_NOTEBOOK_REPRODUCTION.json",
     "fresh_environment": false,
+    "fresh_installed_ci_environment": true,
     "last_observed_stage": "DEVELOPMENT CLOSE after primary/forward/reverse training",
-    "missing_evidence": [
-      "results/g5/reproduction/audit.json",
-      "results/g5/reproduction/comparison.csv",
-      "results/g5/reproduction/stdout.txt"
-    ],
+    "missing_evidence": [],
     "notebook_gui_verified": false,
+    "notebook_step_outcome": "failure",
     "remote_route": "Fixed pinned GitHub Actions: unchanged G5 source scoring and exact recovered reviewer, then original notebook strict complete-reference replay.",
     "remote_route_status": "PREPARED_NOT_RUN",
-    "status": "PENDING_THIS_RUN",
+    "status": "MISMATCH",
     "workflow_run_id": "37013874728"
   },
   "schema": "g5_partial_delivery_v1",

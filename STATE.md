@@ -2,11 +2,11 @@
 
 ## Latest update — 2026-10-02 (supersedes historical sections below)
 
-The fixed G5 read was re-executed from the unchanged 114-input freeze in a fresh pinned CI environment. All 16 scientific outputs are present, original locked prediction/pair hashes and retrospective reference hashes agree, and the exact recovered independent G5 reviewer passes. Large locked files use verified lossless parts. Evidence: research/reproduction/G5_REMOTE_READ.json.
+Complete fixed G5 scientific outputs and the recovered independent G5 arithmetic audit are committed. Original G4 REJECT and G3 B fallback remain; all 114 fixed inputs are unchanged.
 
-Registered G4 REJECT and original G3 B fallback remain. No candidate fitting/selection or outcome-driven tuning occurred; registered normal-only calibration was used. Prior G4 reviewer delivery gaps remain listed in the delivery manifest.
+Headless execution of the original G4/G5 Run-All notebook has status MISMATCH. Exact comparison details: results/g5/reproduction/audit.json and comparison.csv when available; execution context: research/reproduction/G5_NOTEBOOK_REPRODUCTION.json. The frozen strict comparison was not relaxed. A failure is retained as evidence. The module's fresh_environment=false describes its inner worker; the outer CI environment was freshly installed.
 
-Complete-reference headless notebook reproduction is still pending. Do not infer human acceptance, field calibration, physical lead time, GUI verification, a submission ZIP or compliance closure.
+No desktop GUI run, submission ZIP, field calibration, physical lead time, human scientific acceptance or compliance closure is inferred. Remaining prior G4 reviewer delivery gaps are explicit in the delivery manifest.
 
 Updated: 2026-09-30 — **Team REVISE of the revised G4 recommendation: synthetic-first G4-S PLAN is active; next stop is the named-card BUILD/use-mode/split gate.** The earlier revised gate package remains a historical real-only finding (`research/gates/G4_2026-09-30_rev2.md`).
 Backbone fallback fixed: **B**. This authorization changes the prospective harness route and permits PLAN/critique, not synthetic BUILD, unapproved experiments, or G5. The project is submittable from here — Run-All regenerates

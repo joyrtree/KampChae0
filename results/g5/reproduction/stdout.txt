@@ -1,0 +1,318 @@
+FRESH COPY: BASELINE
+{
+  "status": "PASS",
+  "config_hash": "22bcd90ff823c337d251238244e79e275364d152bd22ac2b75432aa28b54f771",
+  "checks": "23/23",
+  "max_score_abs_difference": 0.0,
+  "wall_seconds": 1.2198277040000107
+}
+FRESH COPY: GENERATOR
+FRESH COPY: PRIMARY TRAINING
+official-source fit seed=0 n=2 epoch=1
+official-source fit seed=0 n=2 epoch=30
+official-source fit seed=0 n=2 epoch=60
+official-source fit seed=0 n=2 epoch=120
+official-source fit seed=1 n=2 epoch=1
+official-source fit seed=1 n=2 epoch=30
+official-source fit seed=1 n=2 epoch=60
+official-source fit seed=1 n=2 epoch=120
+official-source fit seed=2 n=2 epoch=1
+official-source fit seed=2 n=2 epoch=30
+official-source fit seed=2 n=2 epoch=60
+official-source fit seed=2 n=2 epoch=120
+official-source fit seed=0 n=3 epoch=1
+official-source fit seed=0 n=3 epoch=30
+official-source fit seed=0 n=3 epoch=60
+official-source fit seed=0 n=3 epoch=120
+official-source fit seed=1 n=3 epoch=1
+official-source fit seed=1 n=3 epoch=30
+official-source fit seed=1 n=3 epoch=60
+official-source fit seed=1 n=3 epoch=120
+official-source fit seed=2 n=3 epoch=1
+official-source fit seed=2 n=3 epoch=30
+official-source fit seed=2 n=3 epoch=60
+official-source fit seed=2 n=3 epoch=120
+official-source fit seed=0 n=4 epoch=1
+official-source fit seed=0 n=4 epoch=30
+official-source fit seed=0 n=4 epoch=60
+official-source fit seed=0 n=4 epoch=120
+official-source fit seed=1 n=4 epoch=1
+official-source fit seed=1 n=4 epoch=30
+official-source fit seed=1 n=4 epoch=60
+official-source fit seed=1 n=4 epoch=120
+official-source fit seed=2 n=4 epoch=1
+official-source fit seed=2 n=4 epoch=30
+official-source fit seed=2 n=4 epoch=60
+official-source fit seed=2 n=4 epoch=120
+head SYN-HOFF seed=0 n=2
+head SYN-HCAP seed=0 n=2
+head SYN-HFAIL seed=0 n=2
+head SYN-HINF seed=0 n=2
+head SYN-HSEQ seed=0 n=2
+head SYN-HSHUFF seed=0 n=2
+head SYN-HMORE seed=0 n=2
+head SYN-HOFF seed=0 n=3
+head SYN-HCAP seed=0 n=3
+head SYN-HFAIL seed=0 n=3
+head SYN-HINF seed=0 n=3
+head SYN-HSEQ seed=0 n=3
+head SYN-HSHUFF seed=0 n=3
+head SYN-HMORE seed=0 n=3
+head SYN-HOFF seed=0 n=4
+head SYN-HCAP seed=0 n=4
+head SYN-HFAIL seed=0 n=4
+head SYN-HINF seed=0 n=4
+head SYN-HSEQ seed=0 n=4
+head SYN-HSHUFF seed=0 n=4
+head SYN-HMORE seed=0 n=4
+head SYN-HOFF seed=1 n=2
+head SYN-HCAP seed=1 n=2
+head SYN-HFAIL seed=1 n=2
+head SYN-HINF seed=1 n=2
+head SYN-HSEQ seed=1 n=2
+head SYN-HSHUFF seed=1 n=2
+head SYN-HMORE seed=1 n=2
+head SYN-HOFF seed=1 n=3
+head SYN-HCAP seed=1 n=3
+head SYN-HFAIL seed=1 n=3
+head SYN-HINF seed=1 n=3
+head SYN-HSEQ seed=1 n=3
+head SYN-HSHUFF seed=1 n=3
+head SYN-HMORE seed=1 n=3
+head SYN-HOFF seed=1 n=4
+head SYN-HCAP seed=1 n=4
+head SYN-HFAIL seed=1 n=4
+head SYN-HINF seed=1 n=4
+head SYN-HSEQ seed=1 n=4
+head SYN-HSHUFF seed=1 n=4
+head SYN-HMORE seed=1 n=4
+head SYN-HOFF seed=2 n=2
+head SYN-HCAP seed=2 n=2
+head SYN-HFAIL seed=2 n=2
+head SYN-HINF seed=2 n=2
+head SYN-HSEQ seed=2 n=2
+head SYN-HSHUFF seed=2 n=2
+head SYN-HMORE seed=2 n=2
+head SYN-HOFF seed=2 n=3
+head SYN-HCAP seed=2 n=3
+head SYN-HFAIL seed=2 n=3
+head SYN-HINF seed=2 n=3
+head SYN-HSEQ seed=2 n=3
+head SYN-HSHUFF seed=2 n=3
+head SYN-HMORE seed=2 n=3
+head SYN-HOFF seed=2 n=4
+head SYN-HCAP seed=2 n=4
+head SYN-HFAIL seed=2 n=4
+head SYN-HINF seed=2 n=4
+head SYN-HSEQ seed=2 n=4
+head SYN-HSHUFF seed=2 n=4
+head SYN-HMORE seed=2 n=4
+TRAINING ARTIFACTS SAVED
+CORRECTION CLOSED
+FRESH COPY: forward
+official-source fit seed=0 n=2 epoch=1
+official-source fit seed=0 n=2 epoch=30
+official-source fit seed=0 n=2 epoch=60
+official-source fit seed=0 n=2 epoch=120
+official-source fit seed=1 n=2 epoch=1
+official-source fit seed=1 n=2 epoch=30
+official-source fit seed=1 n=2 epoch=60
+official-source fit seed=1 n=2 epoch=120
+official-source fit seed=2 n=2 epoch=1
+official-source fit seed=2 n=2 epoch=30
+official-source fit seed=2 n=2 epoch=60
+official-source fit seed=2 n=2 epoch=120
+official-source fit seed=0 n=3 epoch=1
+official-source fit seed=0 n=3 epoch=30
+official-source fit seed=0 n=3 epoch=60
+official-source fit seed=0 n=3 epoch=120
+official-source fit seed=1 n=3 epoch=1
+official-source fit seed=1 n=3 epoch=30
+official-source fit seed=1 n=3 epoch=60
+official-source fit seed=1 n=3 epoch=120
+official-source fit seed=2 n=3 epoch=1
+official-source fit seed=2 n=3 epoch=30
+official-source fit seed=2 n=3 epoch=60
+official-source fit seed=2 n=3 epoch=120
+official-source fit seed=0 n=4 epoch=1
+official-source fit seed=0 n=4 epoch=30
+official-source fit seed=0 n=4 epoch=60
+official-source fit seed=0 n=4 epoch=120
+official-source fit seed=1 n=4 epoch=1
+official-source fit seed=1 n=4 epoch=30
+official-source fit seed=1 n=4 epoch=60
+official-source fit seed=1 n=4 epoch=120
+official-source fit seed=2 n=4 epoch=1
+official-source fit seed=2 n=4 epoch=30
+official-source fit seed=2 n=4 epoch=60
+official-source fit seed=2 n=4 epoch=120
+head SYN-HOFF seed=0 n=2
+head SYN-HCAP seed=0 n=2
+head SYN-HFAIL seed=0 n=2
+head SYN-HINF seed=0 n=2
+head SYN-HSEQ seed=0 n=2
+head SYN-HSHUFF seed=0 n=2
+head SYN-HMORE seed=0 n=2
+head SYN-HOFF seed=0 n=3
+head SYN-HCAP seed=0 n=3
+head SYN-HFAIL seed=0 n=3
+head SYN-HINF seed=0 n=3
+head SYN-HSEQ seed=0 n=3
+head SYN-HSHUFF seed=0 n=3
+head SYN-HMORE seed=0 n=3
+head SYN-HOFF seed=0 n=4
+head SYN-HCAP seed=0 n=4
+head SYN-HFAIL seed=0 n=4
+head SYN-HINF seed=0 n=4
+head SYN-HSEQ seed=0 n=4
+head SYN-HSHUFF seed=0 n=4
+head SYN-HMORE seed=0 n=4
+head SYN-HOFF seed=1 n=2
+head SYN-HCAP seed=1 n=2
+head SYN-HFAIL seed=1 n=2
+head SYN-HINF seed=1 n=2
+head SYN-HSEQ seed=1 n=2
+head SYN-HSHUFF seed=1 n=2
+head SYN-HMORE seed=1 n=2
+head SYN-HOFF seed=1 n=3
+head SYN-HCAP seed=1 n=3
+head SYN-HFAIL seed=1 n=3
+head SYN-HINF seed=1 n=3
+head SYN-HSEQ seed=1 n=3
+head SYN-HSHUFF seed=1 n=3
+head SYN-HMORE seed=1 n=3
+head SYN-HOFF seed=1 n=4
+head SYN-HCAP seed=1 n=4
+head SYN-HFAIL seed=1 n=4
+head SYN-HINF seed=1 n=4
+head SYN-HSEQ seed=1 n=4
+head SYN-HSHUFF seed=1 n=4
+head SYN-HMORE seed=1 n=4
+head SYN-HOFF seed=2 n=2
+head SYN-HCAP seed=2 n=2
+head SYN-HFAIL seed=2 n=2
+head SYN-HINF seed=2 n=2
+head SYN-HSEQ seed=2 n=2
+head SYN-HSHUFF seed=2 n=2
+head SYN-HMORE seed=2 n=2
+head SYN-HOFF seed=2 n=3
+head SYN-HCAP seed=2 n=3
+head SYN-HFAIL seed=2 n=3
+head SYN-HINF seed=2 n=3
+head SYN-HSEQ seed=2 n=3
+head SYN-HSHUFF seed=2 n=3
+head SYN-HMORE seed=2 n=3
+head SYN-HOFF seed=2 n=4
+head SYN-HCAP seed=2 n=4
+head SYN-HFAIL seed=2 n=4
+head SYN-HINF seed=2 n=4
+head SYN-HSEQ seed=2 n=4
+head SYN-HSHUFF seed=2 n=4
+head SYN-HMORE seed=2 n=4
+forward TRAINING ARTIFACTS SAVED
+CONTROLS CLOSED
+FRESH COPY: reverse
+official-source fit seed=0 n=2 epoch=1
+official-source fit seed=0 n=2 epoch=30
+official-source fit seed=0 n=2 epoch=60
+official-source fit seed=0 n=2 epoch=120
+official-source fit seed=1 n=2 epoch=1
+official-source fit seed=1 n=2 epoch=30
+official-source fit seed=1 n=2 epoch=60
+official-source fit seed=1 n=2 epoch=120
+official-source fit seed=2 n=2 epoch=1
+official-source fit seed=2 n=2 epoch=30
+official-source fit seed=2 n=2 epoch=60
+official-source fit seed=2 n=2 epoch=120
+official-source fit seed=0 n=3 epoch=1
+official-source fit seed=0 n=3 epoch=30
+official-source fit seed=0 n=3 epoch=60
+official-source fit seed=0 n=3 epoch=120
+official-source fit seed=1 n=3 epoch=1
+official-source fit seed=1 n=3 epoch=30
+official-source fit seed=1 n=3 epoch=60
+official-source fit seed=1 n=3 epoch=120
+official-source fit seed=2 n=3 epoch=1
+official-source fit seed=2 n=3 epoch=30
+official-source fit seed=2 n=3 epoch=60
+official-source fit seed=2 n=3 epoch=120
+official-source fit seed=0 n=4 epoch=1
+official-source fit seed=0 n=4 epoch=30
+official-source fit seed=0 n=4 epoch=60
+official-source fit seed=0 n=4 epoch=120
+official-source fit seed=1 n=4 epoch=1
+official-source fit seed=1 n=4 epoch=30
+official-source fit seed=1 n=4 epoch=60
+official-source fit seed=1 n=4 epoch=120
+official-source fit seed=2 n=4 epoch=1
+official-source fit seed=2 n=4 epoch=30
+official-source fit seed=2 n=4 epoch=60
+official-source fit seed=2 n=4 epoch=120
+head SYN-HOFF seed=0 n=2
+head SYN-HCAP seed=0 n=2
+head SYN-HFAIL seed=0 n=2
+head SYN-HINF seed=0 n=2
+head SYN-HSEQ seed=0 n=2
+head SYN-HSHUFF seed=0 n=2
+head SYN-HMORE seed=0 n=2
+head SYN-HOFF seed=0 n=3
+head SYN-HCAP seed=0 n=3
+head SYN-HFAIL seed=0 n=3
+head SYN-HINF seed=0 n=3
+head SYN-HSEQ seed=0 n=3
+head SYN-HSHUFF seed=0 n=3
+head SYN-HMORE seed=0 n=3
+head SYN-HOFF seed=0 n=4
+head SYN-HCAP seed=0 n=4
+head SYN-HFAIL seed=0 n=4
+head SYN-HINF seed=0 n=4
+head SYN-HSEQ seed=0 n=4
+head SYN-HSHUFF seed=0 n=4
+head SYN-HMORE seed=0 n=4
+head SYN-HOFF seed=1 n=2
+head SYN-HCAP seed=1 n=2
+head SYN-HFAIL seed=1 n=2
+head SYN-HINF seed=1 n=2
+head SYN-HSEQ seed=1 n=2
+head SYN-HSHUFF seed=1 n=2
+head SYN-HMORE seed=1 n=2
+head SYN-HOFF seed=1 n=3
+head SYN-HCAP seed=1 n=3
+head SYN-HFAIL seed=1 n=3
+head SYN-HINF seed=1 n=3
+head SYN-HSEQ seed=1 n=3
+head SYN-HSHUFF seed=1 n=3
+head SYN-HMORE seed=1 n=3
+head SYN-HOFF seed=1 n=4
+head SYN-HCAP seed=1 n=4
+head SYN-HFAIL seed=1 n=4
+head SYN-HINF seed=1 n=4
+head SYN-HSEQ seed=1 n=4
+head SYN-HSHUFF seed=1 n=4
+head SYN-HMORE seed=1 n=4
+head SYN-HOFF seed=2 n=2
+head SYN-HCAP seed=2 n=2
+head SYN-HFAIL seed=2 n=2
+head SYN-HINF seed=2 n=2
+head SYN-HSEQ seed=2 n=2
+head SYN-HSHUFF seed=2 n=2
+head SYN-HMORE seed=2 n=2
+head SYN-HOFF seed=2 n=3
+head SYN-HCAP seed=2 n=3
+head SYN-HFAIL seed=2 n=3
+head SYN-HINF seed=2 n=3
+head SYN-HSEQ seed=2 n=3
+head SYN-HSHUFF seed=2 n=3
+head SYN-HMORE seed=2 n=3
+head SYN-HOFF seed=2 n=4
+head SYN-HCAP seed=2 n=4
+head SYN-HFAIL seed=2 n=4
+head SYN-HINF seed=2 n=4
+head SYN-HSEQ seed=2 n=4
+head SYN-HSHUFF seed=2 n=4
+head SYN-HMORE seed=2 n=4
+reverse TRAINING ARTIFACTS SAVED
+CONTROLS CLOSED
+FRESH COPY: DEVELOPMENT CLOSE
+FRESH COPY: FIXED FINAL READ
+FRESH COPY CLOSED

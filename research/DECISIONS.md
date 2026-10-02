@@ -462,3 +462,9 @@ The original notebook was executed against the complete reviewed G5 reference se
 - EXP013 summary's nonexcluded difference is runtime.platform. The diagnostic records CPU/BLAS context; hardware causality was not isolated. Actual field differences and lossless failing regenerated files are preserved outside scientific result roots.
 - Original reproduction audit/comparison/stdout committed bytes and all 114 frozen reference inputs remain unchanged. G4 REJECT and original G3 B remain.
 - Three exact G4 reviewer source/Markdown payloads remain undelivered after automatic approval review rejected their exact upload scope. Existing approval for prediction/results delivery is not requested again. The original G4 audit JSON bytes remain unavailable and are not invented.
+
+## 2026-10-03 — Approved exact G4 review delivery and actual independent audit execution
+
+- The user explicitly approved the exact two G4 reviewer sources and review Markdown. All three original file hashes match. Execute the exact corrected reviewer without modifying it.
+- Actual reviewer execution passed on primary/forward/reverse with prediction counts 462210/1306278/1306278, 31 detector states per scope and no skipped predictions. Actual JSON: research/reviews/EXP015_2026_10_02_independent_audit.json; SHA256 f080b0ced47afa403be94cae7d7406414607b5e42e6cc29cd3f0eac04260f450. Match to prior known audit SHA256: False. No audit bytes or hash are invented. Full execution provenance: research/reproduction/G4_REVIEW_EXECUTION.json.
+- All 114 frozen input hashes, all 16 saved G5 outputs and previous strict comparison evidence remain unchanged. Independent arithmetic PASS does not reverse registered G4 REJECT, change original G3 B, resolve prior strict MISMATCH, introduce new selection or confer human scientific acceptance.

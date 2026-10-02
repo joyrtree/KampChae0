@@ -42,22 +42,16 @@
     "sha256": "2d307bfa7c0a5931963a311d4f6d3cddd284c503383fb0d6cd50187e20da1334"
   },
   "independent_g5_audit": "PASS",
-  "missing_review_files": [
-    "research/reviews/EXP015_2026_10_02_independent_checks.py",
-    "research/reviews/EXP015_2026_10_02_independent_checks_corrected.py",
-    "research/reviews/EXP015_2026_10_02_independent_audit.json",
-    "research/reviews/EXP015_2026_10_02_review.md"
-  ],
+  "missing_review_files": [],
   "missing_scientific_files": [],
   "missing_supporting_files": [],
   "notes": [
-    "All16 fixed G5 scientific reference files are delivered, including two verified lossless archives.",
-    "The exact recovered G5 reviewer was executed; regenerated reviewer JSON matches the original SHA256.",
-    "Original strict Run-All mismatch evidence is preserved; no scientific comparison was weakened.",
-    "Three exact G4 reviewer source/Markdown payloads are recovered and hash verified but not uploaded. The original G4 audit JSON bytes remain unavailable; no substitute is presented as byte recovery.",
-    "Scientific G4 REJECT and original G3 B fallback remain unchanged.",
-    "A second observed strict replay has40 mismatches of104, including five G5 outputs with measured numerical differences; this is not represented as portable byte-identity reproduction.",
-    "All8 differing prediction tables preserve case alignment and discrete decisions; maxG5 probability difference1.000088900582341e-12. Original evidence and all114 frozen references remain unchanged."
+    "All 16 fixed G5 scientific reference outputs and exact recovered G5 reviewer artifacts are delivered.",
+    "All 3 exact G4 reviewer source/Markdown payloads were explicitly approved on 2026-10-03 and delivered with matching hashes.",
+    "The G4 audit JSON is actual stdout from the unchanged corrected reviewer executed this run; its hash and any match to the known original audit hash are recorded.",
+    "All 3 G4 scopes include full prediction counts 462210/1306278/1306278; no missing-prediction skip is accepted.",
+    "All 114 frozen references, all 16 saved G5 outputs and prior reproduction evidence are unchanged.",
+    "Both prior strict reproduction MISMATCH records remain; arithmetic reviewer PASS does not change G4 REJECT or original G3 B."
   ],
   "parent_commit": "bda9df59dea7443dbe8748046c09c6728f1f2d40",
   "recovered_files": [
@@ -198,27 +192,49 @@
     }
   },
   "scientific_reference_count": 16,
-  "pending_exact_review_uploads": [
-    {
-      "path": "research/reviews/EXP015_2026_10_02_independent_checks.py",
-      "bytes": 18985,
-      "sha256": "50563673a254a28e60b111df9eb5e671551df0ed39116b6b05444ebe9b01abbb"
-    },
-    {
-      "path": "research/reviews/EXP015_2026_10_02_independent_checks_corrected.py",
-      "bytes": 19253,
-      "sha256": "17ecf113cc447136511f6c0fdb9f75acb0361bab636c75143656738a2cda12d4"
-    },
-    {
-      "path": "research/reviews/EXP015_2026_10_02_review.md",
-      "bytes": 7714,
-      "sha256": "e593469f5aabd9e825469b17068eac83a6045a1f386ae62a5be3c4bf4092ebb6"
-    }
-  ],
+  "pending_exact_review_uploads": [],
   "approval_review_block": {
     "action": "Upload three exact G4 reviewer source/Markdown payloads to joyrtree/KampChae0:kampye",
     "reason": "Automatic approval review rejected the exact reviewer payload uploads because the prior explicit approval was interpreted as covering prediction/result files only.",
-    "new_explicit_payload_approval_received": false
+    "new_explicit_payload_approval_received": true,
+    "resolved_with_explicit_user_approval": true,
+    "explicit_user_approval_date_kst": "2026-10-03"
   },
-  "last_updated_date_kst": "2026-10-03"
+  "last_updated_date_kst": "2026-10-03",
+  "approved_exact_review_uploads": [
+    {
+      "path": "research/reviews/EXP015_2026_10_02_independent_checks.py",
+      "sha256": "50563673a254a28e60b111df9eb5e671551df0ed39116b6b05444ebe9b01abbb",
+      "bytes": 18985
+    },
+    {
+      "path": "research/reviews/EXP015_2026_10_02_independent_checks_corrected.py",
+      "sha256": "17ecf113cc447136511f6c0fdb9f75acb0361bab636c75143656738a2cda12d4",
+      "bytes": 19253
+    },
+    {
+      "path": "research/reviews/EXP015_2026_10_02_review.md",
+      "sha256": "e593469f5aabd9e825469b17068eac83a6045a1f386ae62a5be3c4bf4092ebb6",
+      "bytes": 7714
+    }
+  ],
+  "g4_review_delivery": {
+    "status": "PASS",
+    "complete_scopes": [
+      "primary",
+      "forward",
+      "reverse"
+    ],
+    "reviewer_payloads_exact": true,
+    "audit_path": "research/reviews/EXP015_2026_10_02_independent_audit.json",
+    "audit_sha256": "f080b0ced47afa403be94cae7d7406414607b5e42e6cc29cd3f0eac04260f450",
+    "audit_execution_record": "research/reproduction/G4_REVIEW_EXECUTION.json",
+    "workflow_run_id": "37041404173",
+    "audit_generated_this_run": true,
+    "original_audit_known_sha256": "9d51c100ba009e2c87caa772e3ec8c7094d757942964dd4557276d279fd1e7d1",
+    "original_audit_hash_matches": false,
+    "notebook_reproduction_status": "MISMATCH",
+    "scientific_g4_verdict": "REJECT",
+    "submission_fallback": "original G3 B"
+  }
 }

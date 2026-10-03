@@ -18,3 +18,5 @@ data/generated/g4r_prefix_v1/
 results/g4r/**/predictions.csv.gz
 results/g4r/**/training_weights.csv.gz
 results/g4r/**/paired_errors.csv
+results/g5r/**/predictions.csv.gz
+results/g5r/**/paired_errors.csv

@@ -1,0 +1,1513 @@
+scope,detector,seed,budget,decision_prefix,seconds_observed,cell,detected,detection_rate
+retrospective_real,B-G3.s0,0,1/120,2,0.1,abnormal recording,12/21,0.571428571429
+retrospective_real,B-G3.s0,0,1/120,3,0.2,abnormal recording,16/21,0.761904761905
+retrospective_real,B-G3.s0,0,1/120,4,0.3,abnormal recording,18/21,0.857142857143
+retrospective_real,B-G3.s0,0,6/120,2,0.1,abnormal recording,12/21,0.571428571429
+retrospective_real,B-G3.s0,0,6/120,3,0.2,abnormal recording,16/21,0.761904761905
+retrospective_real,B-G3.s0,0,6/120,4,0.3,abnormal recording,18/21,0.857142857143
+retrospective_real,B-MATCHED.s0,0,1/120,2,0.1,abnormal recording,12/21,0.571428571429
+retrospective_real,B-MATCHED.s0,0,1/120,3,0.2,abnormal recording,16/21,0.761904761905
+retrospective_real,B-MATCHED.s0,0,1/120,4,0.3,abnormal recording,17/21,0.809523809524
+retrospective_real,B-MATCHED.s0,0,6/120,2,0.1,abnormal recording,13/21,0.619047619048
+retrospective_real,B-MATCHED.s0,0,6/120,3,0.2,abnormal recording,16/21,0.761904761905
+retrospective_real,B-MATCHED.s0,0,6/120,4,0.3,abnormal recording,18/21,0.857142857143
+retrospective_real,SYN-HCAP.s0,0,1/120,2,0.1,abnormal recording,4/21,0.190476190476
+retrospective_real,SYN-HCAP.s0,0,1/120,3,0.2,abnormal recording,11/21,0.52380952381
+retrospective_real,SYN-HCAP.s0,0,1/120,4,0.3,abnormal recording,14/21,0.666666666667
+retrospective_real,SYN-HCAP.s0,0,6/120,2,0.1,abnormal recording,9/21,0.428571428571
+retrospective_real,SYN-HCAP.s0,0,6/120,3,0.2,abnormal recording,14/21,0.666666666667
+retrospective_real,SYN-HCAP.s0,0,6/120,4,0.3,abnormal recording,17/21,0.809523809524
+retrospective_real,SYN-HCAP.s1,1,1/120,2,0.1,abnormal recording,3/21,0.142857142857
+retrospective_real,SYN-HCAP.s1,1,1/120,3,0.2,abnormal recording,5/21,0.238095238095
+retrospective_real,SYN-HCAP.s1,1,1/120,4,0.3,abnormal recording,16/21,0.761904761905
+retrospective_real,SYN-HCAP.s1,1,6/120,2,0.1,abnormal recording,3/21,0.142857142857
+retrospective_real,SYN-HCAP.s1,1,6/120,3,0.2,abnormal recording,6/21,0.285714285714
+retrospective_real,SYN-HCAP.s1,1,6/120,4,0.3,abnormal recording,17/21,0.809523809524
+retrospective_real,SYN-HCAP.s2,2,1/120,2,0.1,abnormal recording,1/21,0.047619047619
+retrospective_real,SYN-HCAP.s2,2,1/120,3,0.2,abnormal recording,10/21,0.47619047619
+retrospective_real,SYN-HCAP.s2,2,1/120,4,0.3,abnormal recording,16/21,0.761904761905
+retrospective_real,SYN-HCAP.s2,2,6/120,2,0.1,abnormal recording,6/21,0.285714285714
+retrospective_real,SYN-HCAP.s2,2,6/120,3,0.2,abnormal recording,11/21,0.52380952381
+retrospective_real,SYN-HCAP.s2,2,6/120,4,0.3,abnormal recording,17/21,0.809523809524
+retrospective_real,SYN-HFAIL.s0,0,1/120,2,0.1,abnormal recording,4/21,0.190476190476
+retrospective_real,SYN-HFAIL.s0,0,1/120,3,0.2,abnormal recording,11/21,0.52380952381
+retrospective_real,SYN-HFAIL.s0,0,1/120,4,0.3,abnormal recording,15/21,0.714285714286
+retrospective_real,SYN-HFAIL.s0,0,6/120,2,0.1,abnormal recording,9/21,0.428571428571
+retrospective_real,SYN-HFAIL.s0,0,6/120,3,0.2,abnormal recording,14/21,0.666666666667
+retrospective_real,SYN-HFAIL.s0,0,6/120,4,0.3,abnormal recording,17/21,0.809523809524
+retrospective_real,SYN-HFAIL.s1,1,1/120,2,0.1,abnormal recording,3/21,0.142857142857
+retrospective_real,SYN-HFAIL.s1,1,1/120,3,0.2,abnormal recording,5/21,0.238095238095
+retrospective_real,SYN-HFAIL.s1,1,1/120,4,0.3,abnormal recording,16/21,0.761904761905
+retrospective_real,SYN-HFAIL.s1,1,6/120,2,0.1,abnormal recording,3/21,0.142857142857
+retrospective_real,SYN-HFAIL.s1,1,6/120,3,0.2,abnormal recording,6/21,0.285714285714
+retrospective_real,SYN-HFAIL.s1,1,6/120,4,0.3,abnormal recording,17/21,0.809523809524
+retrospective_real,SYN-HFAIL.s2,2,1/120,2,0.1,abnormal recording,1/21,0.047619047619
+retrospective_real,SYN-HFAIL.s2,2,1/120,3,0.2,abnormal recording,10/21,0.47619047619
+retrospective_real,SYN-HFAIL.s2,2,1/120,4,0.3,abnormal recording,15/21,0.714285714286
+retrospective_real,SYN-HFAIL.s2,2,6/120,2,0.1,abnormal recording,5/21,0.238095238095
+retrospective_real,SYN-HFAIL.s2,2,6/120,3,0.2,abnormal recording,12/21,0.571428571429
+retrospective_real,SYN-HFAIL.s2,2,6/120,4,0.3,abnormal recording,17/21,0.809523809524
+retrospective_real,SYN-HINF.s0,0,1/120,2,0.1,abnormal recording,8/21,0.380952380952
+retrospective_real,SYN-HINF.s0,0,1/120,3,0.2,abnormal recording,12/21,0.571428571429
+retrospective_real,SYN-HINF.s0,0,1/120,4,0.3,abnormal recording,17/21,0.809523809524
+retrospective_real,SYN-HINF.s0,0,6/120,2,0.1,abnormal recording,9/21,0.428571428571
+retrospective_real,SYN-HINF.s0,0,6/120,3,0.2,abnormal recording,13/21,0.619047619048
+retrospective_real,SYN-HINF.s0,0,6/120,4,0.3,abnormal recording,17/21,0.809523809524
+retrospective_real,SYN-HINF.s1,1,1/120,2,0.1,abnormal recording,3/21,0.142857142857
+retrospective_real,SYN-HINF.s1,1,1/120,3,0.2,abnormal recording,6/21,0.285714285714
+retrospective_real,SYN-HINF.s1,1,1/120,4,0.3,abnormal recording,16/21,0.761904761905
+retrospective_real,SYN-HINF.s1,1,6/120,2,0.1,abnormal recording,6/21,0.285714285714
+retrospective_real,SYN-HINF.s1,1,6/120,3,0.2,abnormal recording,10/21,0.47619047619
+retrospective_real,SYN-HINF.s1,1,6/120,4,0.3,abnormal recording,19/21,0.904761904762
+retrospective_real,SYN-HINF.s2,2,1/120,2,0.1,abnormal recording,0/21,0
+retrospective_real,SYN-HINF.s2,2,1/120,3,0.2,abnormal recording,11/21,0.52380952381
+retrospective_real,SYN-HINF.s2,2,1/120,4,0.3,abnormal recording,16/21,0.761904761905
+retrospective_real,SYN-HINF.s2,2,6/120,2,0.1,abnormal recording,8/21,0.380952380952
+retrospective_real,SYN-HINF.s2,2,6/120,3,0.2,abnormal recording,13/21,0.619047619048
+retrospective_real,SYN-HINF.s2,2,6/120,4,0.3,abnormal recording,18/21,0.857142857143
+retrospective_real,SYN-HMORE.s0,0,1/120,2,0.1,abnormal recording,7/21,0.333333333333
+retrospective_real,SYN-HMORE.s0,0,1/120,3,0.2,abnormal recording,10/21,0.47619047619
+retrospective_real,SYN-HMORE.s0,0,1/120,4,0.3,abnormal recording,14/21,0.666666666667
+retrospective_real,SYN-HMORE.s0,0,6/120,2,0.1,abnormal recording,8/21,0.380952380952
+retrospective_real,SYN-HMORE.s0,0,6/120,3,0.2,abnormal recording,12/21,0.571428571429
+retrospective_real,SYN-HMORE.s0,0,6/120,4,0.3,abnormal recording,17/21,0.809523809524
+retrospective_real,SYN-HMORE.s1,1,1/120,2,0.1,abnormal recording,3/21,0.142857142857
+retrospective_real,SYN-HMORE.s1,1,1/120,3,0.2,abnormal recording,6/21,0.285714285714
+retrospective_real,SYN-HMORE.s1,1,1/120,4,0.3,abnormal recording,16/21,0.761904761905
+retrospective_real,SYN-HMORE.s1,1,6/120,2,0.1,abnormal recording,3/21,0.142857142857
+retrospective_real,SYN-HMORE.s1,1,6/120,3,0.2,abnormal recording,7/21,0.333333333333
+retrospective_real,SYN-HMORE.s1,1,6/120,4,0.3,abnormal recording,17/21,0.809523809524
+retrospective_real,SYN-HMORE.s2,2,1/120,2,0.1,abnormal recording,0/21,0
+retrospective_real,SYN-HMORE.s2,2,1/120,3,0.2,abnormal recording,12/21,0.571428571429
+retrospective_real,SYN-HMORE.s2,2,1/120,4,0.3,abnormal recording,18/21,0.857142857143
+retrospective_real,SYN-HMORE.s2,2,6/120,2,0.1,abnormal recording,7/21,0.333333333333
+retrospective_real,SYN-HMORE.s2,2,6/120,3,0.2,abnormal recording,13/21,0.619047619048
+retrospective_real,SYN-HMORE.s2,2,6/120,4,0.3,abnormal recording,19/21,0.904761904762
+retrospective_real,SYN-HOFF.s0,0,1/120,2,0.1,abnormal recording,4/21,0.190476190476
+retrospective_real,SYN-HOFF.s0,0,1/120,3,0.2,abnormal recording,9/21,0.428571428571
+retrospective_real,SYN-HOFF.s0,0,1/120,4,0.3,abnormal recording,14/21,0.666666666667
+retrospective_real,SYN-HOFF.s0,0,6/120,2,0.1,abnormal recording,9/21,0.428571428571
+retrospective_real,SYN-HOFF.s0,0,6/120,3,0.2,abnormal recording,14/21,0.666666666667
+retrospective_real,SYN-HOFF.s0,0,6/120,4,0.3,abnormal recording,17/21,0.809523809524
+retrospective_real,SYN-HOFF.s1,1,1/120,2,0.1,abnormal recording,3/21,0.142857142857
+retrospective_real,SYN-HOFF.s1,1,1/120,3,0.2,abnormal recording,5/21,0.238095238095
+retrospective_real,SYN-HOFF.s1,1,1/120,4,0.3,abnormal recording,15/21,0.714285714286
+retrospective_real,SYN-HOFF.s1,1,6/120,2,0.1,abnormal recording,3/21,0.142857142857
+retrospective_real,SYN-HOFF.s1,1,6/120,3,0.2,abnormal recording,6/21,0.285714285714
+retrospective_real,SYN-HOFF.s1,1,6/120,4,0.3,abnormal recording,17/21,0.809523809524
+retrospective_real,SYN-HOFF.s2,2,1/120,2,0.1,abnormal recording,1/21,0.047619047619
+retrospective_real,SYN-HOFF.s2,2,1/120,3,0.2,abnormal recording,9/21,0.428571428571
+retrospective_real,SYN-HOFF.s2,2,1/120,4,0.3,abnormal recording,15/21,0.714285714286
+retrospective_real,SYN-HOFF.s2,2,6/120,2,0.1,abnormal recording,4/21,0.190476190476
+retrospective_real,SYN-HOFF.s2,2,6/120,3,0.2,abnormal recording,11/21,0.52380952381
+retrospective_real,SYN-HOFF.s2,2,6/120,4,0.3,abnormal recording,16/21,0.761904761905
+retrospective_real,SYN-HSEQ.s0,0,1/120,2,0.1,abnormal recording,9/21,0.428571428571
+retrospective_real,SYN-HSEQ.s0,0,1/120,3,0.2,abnormal recording,12/21,0.571428571429
+retrospective_real,SYN-HSEQ.s0,0,1/120,4,0.3,abnormal recording,16/21,0.761904761905
+retrospective_real,SYN-HSEQ.s0,0,6/120,2,0.1,abnormal recording,9/21,0.428571428571
+retrospective_real,SYN-HSEQ.s0,0,6/120,3,0.2,abnormal recording,13/21,0.619047619048
+retrospective_real,SYN-HSEQ.s0,0,6/120,4,0.3,abnormal recording,17/21,0.809523809524
+retrospective_real,SYN-HSEQ.s1,1,1/120,2,0.1,abnormal recording,3/21,0.142857142857
+retrospective_real,SYN-HSEQ.s1,1,1/120,3,0.2,abnormal recording,6/21,0.285714285714
+retrospective_real,SYN-HSEQ.s1,1,1/120,4,0.3,abnormal recording,16/21,0.761904761905
+retrospective_real,SYN-HSEQ.s1,1,6/120,2,0.1,abnormal recording,5/21,0.238095238095
+retrospective_real,SYN-HSEQ.s1,1,6/120,3,0.2,abnormal recording,9/21,0.428571428571
+retrospective_real,SYN-HSEQ.s1,1,6/120,4,0.3,abnormal recording,18/21,0.857142857143
+retrospective_real,SYN-HSEQ.s2,2,1/120,2,0.1,abnormal recording,0/21,0
+retrospective_real,SYN-HSEQ.s2,2,1/120,3,0.2,abnormal recording,12/21,0.571428571429
+retrospective_real,SYN-HSEQ.s2,2,1/120,4,0.3,abnormal recording,16/21,0.761904761905
+retrospective_real,SYN-HSEQ.s2,2,6/120,2,0.1,abnormal recording,9/21,0.428571428571
+retrospective_real,SYN-HSEQ.s2,2,6/120,3,0.2,abnormal recording,14/21,0.666666666667
+retrospective_real,SYN-HSEQ.s2,2,6/120,4,0.3,abnormal recording,18/21,0.857142857143
+retrospective_real,SYN-HSHUFF.s0,0,1/120,2,0.1,abnormal recording,4/21,0.190476190476
+retrospective_real,SYN-HSHUFF.s0,0,1/120,3,0.2,abnormal recording,11/21,0.52380952381
+retrospective_real,SYN-HSHUFF.s0,0,1/120,4,0.3,abnormal recording,14/21,0.666666666667
+retrospective_real,SYN-HSHUFF.s0,0,6/120,2,0.1,abnormal recording,9/21,0.428571428571
+retrospective_real,SYN-HSHUFF.s0,0,6/120,3,0.2,abnormal recording,14/21,0.666666666667
+retrospective_real,SYN-HSHUFF.s0,0,6/120,4,0.3,abnormal recording,17/21,0.809523809524
+retrospective_real,SYN-HSHUFF.s1,1,1/120,2,0.1,abnormal recording,3/21,0.142857142857
+retrospective_real,SYN-HSHUFF.s1,1,1/120,3,0.2,abnormal recording,5/21,0.238095238095
+retrospective_real,SYN-HSHUFF.s1,1,1/120,4,0.3,abnormal recording,15/21,0.714285714286
+retrospective_real,SYN-HSHUFF.s1,1,6/120,2,0.1,abnormal recording,3/21,0.142857142857
+retrospective_real,SYN-HSHUFF.s1,1,6/120,3,0.2,abnormal recording,6/21,0.285714285714
+retrospective_real,SYN-HSHUFF.s1,1,6/120,4,0.3,abnormal recording,17/21,0.809523809524
+retrospective_real,SYN-HSHUFF.s2,2,1/120,2,0.1,abnormal recording,1/21,0.047619047619
+retrospective_real,SYN-HSHUFF.s2,2,1/120,3,0.2,abnormal recording,9/21,0.428571428571
+retrospective_real,SYN-HSHUFF.s2,2,1/120,4,0.3,abnormal recording,16/21,0.761904761905
+retrospective_real,SYN-HSHUFF.s2,2,6/120,2,0.1,abnormal recording,7/21,0.333333333333
+retrospective_real,SYN-HSHUFF.s2,2,6/120,3,0.2,abnormal recording,12/21,0.571428571429
+retrospective_real,SYN-HSHUFF.s2,2,6/120,4,0.3,abnormal recording,18/21,0.857142857143
+retrospective_real,SYN-OCE.s0,0,1/120,2,0.1,abnormal recording,4/21,0.190476190476
+retrospective_real,SYN-OCE.s0,0,1/120,3,0.2,abnormal recording,8/21,0.380952380952
+retrospective_real,SYN-OCE.s0,0,1/120,4,0.3,abnormal recording,15/21,0.714285714286
+retrospective_real,SYN-OCE.s0,0,6/120,2,0.1,abnormal recording,4/21,0.190476190476
+retrospective_real,SYN-OCE.s0,0,6/120,3,0.2,abnormal recording,10/21,0.47619047619
+retrospective_real,SYN-OCE.s0,0,6/120,4,0.3,abnormal recording,16/21,0.761904761905
+retrospective_real,SYN-OCE.s1,1,1/120,2,0.1,abnormal recording,6/21,0.285714285714
+retrospective_real,SYN-OCE.s1,1,1/120,3,0.2,abnormal recording,11/21,0.52380952381
+retrospective_real,SYN-OCE.s1,1,1/120,4,0.3,abnormal recording,17/21,0.809523809524
+retrospective_real,SYN-OCE.s1,1,6/120,2,0.1,abnormal recording,6/21,0.285714285714
+retrospective_real,SYN-OCE.s1,1,6/120,3,0.2,abnormal recording,11/21,0.52380952381
+retrospective_real,SYN-OCE.s1,1,6/120,4,0.3,abnormal recording,18/21,0.857142857143
+retrospective_real,SYN-OCE.s2,2,1/120,2,0.1,abnormal recording,5/21,0.238095238095
+retrospective_real,SYN-OCE.s2,2,1/120,3,0.2,abnormal recording,13/21,0.619047619048
+retrospective_real,SYN-OCE.s2,2,1/120,4,0.3,abnormal recording,16/21,0.761904761905
+retrospective_real,SYN-OCE.s2,2,6/120,2,0.1,abnormal recording,7/21,0.333333333333
+retrospective_real,SYN-OCE.s2,2,6/120,3,0.2,abnormal recording,13/21,0.619047619048
+retrospective_real,SYN-OCE.s2,2,6/120,4,0.3,abnormal recording,17/21,0.809523809524
+retrospective_real,SYN-OLFF.s0,0,1/120,2,0.1,abnormal recording,1/21,0.047619047619
+retrospective_real,SYN-OLFF.s0,0,1/120,3,0.2,abnormal recording,1/21,0.047619047619
+retrospective_real,SYN-OLFF.s0,0,1/120,4,0.3,abnormal recording,2/21,0.0952380952381
+retrospective_real,SYN-OLFF.s0,0,6/120,2,0.1,abnormal recording,1/21,0.047619047619
+retrospective_real,SYN-OLFF.s0,0,6/120,3,0.2,abnormal recording,1/21,0.047619047619
+retrospective_real,SYN-OLFF.s0,0,6/120,4,0.3,abnormal recording,3/21,0.142857142857
+retrospective_real,SYN-OLFF.s1,1,1/120,2,0.1,abnormal recording,6/21,0.285714285714
+retrospective_real,SYN-OLFF.s1,1,1/120,3,0.2,abnormal recording,7/21,0.333333333333
+retrospective_real,SYN-OLFF.s1,1,1/120,4,0.3,abnormal recording,7/21,0.333333333333
+retrospective_real,SYN-OLFF.s1,1,6/120,2,0.1,abnormal recording,6/21,0.285714285714
+retrospective_real,SYN-OLFF.s1,1,6/120,3,0.2,abnormal recording,8/21,0.380952380952
+retrospective_real,SYN-OLFF.s1,1,6/120,4,0.3,abnormal recording,8/21,0.380952380952
+retrospective_real,SYN-OLFF.s2,2,1/120,2,0.1,abnormal recording,0/21,0
+retrospective_real,SYN-OLFF.s2,2,1/120,3,0.2,abnormal recording,1/21,0.047619047619
+retrospective_real,SYN-OLFF.s2,2,1/120,4,0.3,abnormal recording,4/21,0.190476190476
+retrospective_real,SYN-OLFF.s2,2,6/120,2,0.1,abnormal recording,1/21,0.047619047619
+retrospective_real,SYN-OLFF.s2,2,6/120,3,0.2,abnormal recording,3/21,0.142857142857
+retrospective_real,SYN-OLFF.s2,2,6/120,4,0.3,abnormal recording,7/21,0.333333333333
+retrospective_real,SYN-OVCE.s0,0,1/120,2,0.1,abnormal recording,4/21,0.190476190476
+retrospective_real,SYN-OVCE.s0,0,1/120,3,0.2,abnormal recording,9/21,0.428571428571
+retrospective_real,SYN-OVCE.s0,0,1/120,4,0.3,abnormal recording,14/21,0.666666666667
+retrospective_real,SYN-OVCE.s0,0,6/120,2,0.1,abnormal recording,9/21,0.428571428571
+retrospective_real,SYN-OVCE.s0,0,6/120,3,0.2,abnormal recording,14/21,0.666666666667
+retrospective_real,SYN-OVCE.s0,0,6/120,4,0.3,abnormal recording,17/21,0.809523809524
+retrospective_real,SYN-OVCE.s1,1,1/120,2,0.1,abnormal recording,3/21,0.142857142857
+retrospective_real,SYN-OVCE.s1,1,1/120,3,0.2,abnormal recording,7/21,0.333333333333
+retrospective_real,SYN-OVCE.s1,1,1/120,4,0.3,abnormal recording,16/21,0.761904761905
+retrospective_real,SYN-OVCE.s1,1,6/120,2,0.1,abnormal recording,3/21,0.142857142857
+retrospective_real,SYN-OVCE.s1,1,6/120,3,0.2,abnormal recording,7/21,0.333333333333
+retrospective_real,SYN-OVCE.s1,1,6/120,4,0.3,abnormal recording,17/21,0.809523809524
+retrospective_real,SYN-OVCE.s2,2,1/120,2,0.1,abnormal recording,1/21,0.047619047619
+retrospective_real,SYN-OVCE.s2,2,1/120,3,0.2,abnormal recording,11/21,0.52380952381
+retrospective_real,SYN-OVCE.s2,2,1/120,4,0.3,abnormal recording,15/21,0.714285714286
+retrospective_real,SYN-OVCE.s2,2,6/120,2,0.1,abnormal recording,3/21,0.142857142857
+retrospective_real,SYN-OVCE.s2,2,6/120,3,0.2,abnormal recording,11/21,0.52380952381
+retrospective_real,SYN-OVCE.s2,2,6/120,4,0.3,abnormal recording,16/21,0.761904761905
+locked_synthetic,B-MATCHED,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,B-MATCHED,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0508474576271
+locked_synthetic,B-MATCHED,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,B-MATCHED,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0508474576271
+locked_synthetic,B-MATCHED,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,B-MATCHED,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0508474576271
+locked_synthetic,B-MATCHED,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.00847457627119
+locked_synthetic,B-MATCHED,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0423728813559
+locked_synthetic,B-MATCHED,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0169491525424
+locked_synthetic,B-MATCHED,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0508474576271
+locked_synthetic,B-MATCHED,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,B-MATCHED,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0508474576271
+locked_synthetic,B-MATCHED,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0169491525424
+locked_synthetic,B-MATCHED,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0508474576271
+locked_synthetic,B-MATCHED,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,B-MATCHED,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0508474576271
+locked_synthetic,B-MATCHED,mean of seeds,1/120,2,0.1,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,1/120,3,0.2,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0169491525424
+locked_synthetic,B-MATCHED,mean of seeds,1/120,4,0.3,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0508474576271
+locked_synthetic,B-MATCHED,mean of seeds,1/120,2,0.1,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,1/120,3,0.2,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,B-MATCHED,mean of seeds,1/120,4,0.3,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0508474576271
+locked_synthetic,B-MATCHED,mean of seeds,1/120,2,0.1,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,1/120,3,0.2,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.0169491525424
+locked_synthetic,B-MATCHED,mean of seeds,1/120,4,0.3,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.0508474576271
+locked_synthetic,B-MATCHED,mean of seeds,1/120,2,0.1,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,1/120,3,0.2,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0254237288136
+locked_synthetic,B-MATCHED,mean of seeds,1/120,4,0.3,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0593220338983
+locked_synthetic,B-MATCHED,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0169491525424
+locked_synthetic,B-MATCHED,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0508474576271
+locked_synthetic,B-MATCHED,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0593220338983
+locked_synthetic,B-MATCHED,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0762711864407
+locked_synthetic,B-MATCHED,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0169491525424
+locked_synthetic,B-MATCHED,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0508474576271
+locked_synthetic,B-MATCHED,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.372881355932
+locked_synthetic,B-MATCHED,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.398305084746
+locked_synthetic,B-MATCHED,mean of seeds,1/120,2,0.1,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,1/120,3,0.2,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.0169491525424
+locked_synthetic,B-MATCHED,mean of seeds,1/120,4,0.3,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.0508474576271
+locked_synthetic,B-MATCHED,mean of seeds,1/120,2,0.1,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,1/120,3,0.2,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.991525423729
+locked_synthetic,B-MATCHED,mean of seeds,1/120,4,0.3,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.991525423729
+locked_synthetic,B-MATCHED,mean of seeds,1/120,2,0.1,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.0254237288136
+locked_synthetic,B-MATCHED,mean of seeds,1/120,3,0.2,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.0338983050847
+locked_synthetic,B-MATCHED,mean of seeds,1/120,4,0.3,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.0677966101695
+locked_synthetic,B-MATCHED,mean of seeds,1/120,2,0.1,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,1/120,3,0.2,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,1
+locked_synthetic,B-MATCHED,mean of seeds,1/120,4,0.3,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,1
+locked_synthetic,B-MATCHED,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,B-MATCHED,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.101694915254
+locked_synthetic,B-MATCHED,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0254237288136
+locked_synthetic,B-MATCHED,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0932203389831
+locked_synthetic,B-MATCHED,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,B-MATCHED,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0932203389831
+locked_synthetic,B-MATCHED,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0254237288136
+locked_synthetic,B-MATCHED,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.110169491525
+locked_synthetic,B-MATCHED,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0169491525424
+locked_synthetic,B-MATCHED,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.101694915254
+locked_synthetic,B-MATCHED,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,B-MATCHED,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.101694915254
+locked_synthetic,B-MATCHED,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0169491525424
+locked_synthetic,B-MATCHED,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.101694915254
+locked_synthetic,B-MATCHED,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,B-MATCHED,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.101694915254
+locked_synthetic,B-MATCHED,mean of seeds,6/120,2,0.1,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,6/120,3,0.2,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0169491525424
+locked_synthetic,B-MATCHED,mean of seeds,6/120,4,0.3,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.110169491525
+locked_synthetic,B-MATCHED,mean of seeds,6/120,2,0.1,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,6/120,3,0.2,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0338983050847
+locked_synthetic,B-MATCHED,mean of seeds,6/120,4,0.3,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.118644067797
+locked_synthetic,B-MATCHED,mean of seeds,6/120,2,0.1,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.00847457627119
+locked_synthetic,B-MATCHED,mean of seeds,6/120,3,0.2,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.0423728813559
+locked_synthetic,B-MATCHED,mean of seeds,6/120,4,0.3,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.118644067797
+locked_synthetic,B-MATCHED,mean of seeds,6/120,2,0.1,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,6/120,3,0.2,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0423728813559
+locked_synthetic,B-MATCHED,mean of seeds,6/120,4,0.3,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.127118644068
+locked_synthetic,B-MATCHED,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0169491525424
+locked_synthetic,B-MATCHED,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0932203389831
+locked_synthetic,B-MATCHED,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.14406779661
+locked_synthetic,B-MATCHED,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.194915254237
+locked_synthetic,B-MATCHED,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0169491525424
+locked_synthetic,B-MATCHED,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0932203389831
+locked_synthetic,B-MATCHED,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.550847457627
+locked_synthetic,B-MATCHED,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.669491525424
+locked_synthetic,B-MATCHED,mean of seeds,6/120,2,0.1,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.00847457627119
+locked_synthetic,B-MATCHED,mean of seeds,6/120,3,0.2,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.0169491525424
+locked_synthetic,B-MATCHED,mean of seeds,6/120,4,0.3,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.110169491525
+locked_synthetic,B-MATCHED,mean of seeds,6/120,2,0.1,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,6/120,3,0.2,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,1
+locked_synthetic,B-MATCHED,mean of seeds,6/120,4,0.3,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,1
+locked_synthetic,B-MATCHED,mean of seeds,6/120,2,0.1,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.0677966101695
+locked_synthetic,B-MATCHED,mean of seeds,6/120,3,0.2,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.110169491525
+locked_synthetic,B-MATCHED,mean of seeds,6/120,4,0.3,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.322033898305
+locked_synthetic,B-MATCHED,mean of seeds,6/120,2,0.1,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0
+locked_synthetic,B-MATCHED,mean of seeds,6/120,3,0.2,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,1
+locked_synthetic,B-MATCHED,mean of seeds,6/120,4,0.3,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,1
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.045197740113
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0480225988701
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0480225988701
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0536723163841
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0480225988701
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0593220338983
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0480225988701
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0621468926554
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0197740112995
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.050847457627
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.045197740113
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0508474576271
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0141242937853
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0395480225989
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0508474576271
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.042372881356
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0480225988701
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,2,0.1,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,3,0.2,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0536723163842
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,4,0.3,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0762711864407
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,2,0.1,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,3,0.2,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0480225988701
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,4,0.3,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,2,0.1,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.0819209039547
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,3,0.2,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.183615819209
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,4,0.3,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.316384180791
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,2,0.1,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,3,0.2,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0677966101695
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,4,0.3,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.104519774011
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0621468926552
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0706214689264
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0706214689266
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0875706214689
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0677966101696
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.107344632768
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.138418079096
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.186440677966
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,2,0.1,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.121468926554
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,3,0.2,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.200564971751
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,4,0.3,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.274011299435
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,2,0.1,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,3,0.2,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.562146892655
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,4,0.3,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.677966101695
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,2,0.1,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.203389830508
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,3,0.2,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.412429378531
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,4,0.3,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.584745762712
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,2,0.1,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,3,0.2,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.901129943503
+locked_synthetic,SYN-HCAP,mean of seeds,1/120,4,0.3,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.966101694915
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0903954802261
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.135593220339
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0903954802261
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.132768361582
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0932203389831
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.138418079096
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0875706214689
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.135593220339
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0819209039549
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.121468926554
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0819209039547
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.118644067796
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0367231638418
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0960451977403
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.141242937853
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0847457627118
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.127118644068
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,2,0.1,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.04802259887
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,3,0.2,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.112994350283
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,4,0.3,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.200564971752
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,2,0.1,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,3,0.2,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0932203389829
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,4,0.3,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.149717514124
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,2,0.1,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.107344632768
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,3,0.2,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.24011299435
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,4,0.3,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.474576271186
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,2,0.1,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,3,0.2,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.124293785311
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,4,0.3,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.245762711864
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0960451977403
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.135593220339
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.121468926554
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.177966101695
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0677966101695
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.146892655367
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.220338983051
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.225988700565
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.330508474576
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,2,0.1,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.175141242938
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,3,0.2,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.271186440678
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,4,0.3,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.420903954802
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,2,0.1,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,3,0.2,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.627118644068
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,4,0.3,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.771186440678
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,2,0.1,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.279661016949
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,3,0.2,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.519774011299
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,4,0.3,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.714689265537
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,2,0.1,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,3,0.2,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.935028248588
+locked_synthetic,SYN-HCAP,mean of seeds,6/120,4,0.3,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.980225988701
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0536723163842
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0564971751413
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0536723163842
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0593220338982
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0536723163842
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0593220338983
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0536723163842
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0677966101695
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.045197740113
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0508474576271
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0508474576271
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0564971751413
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0423728813559
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0508474576271
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0508474576271
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0564971751413
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,2,0.1,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0254237288136
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,3,0.2,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0649717514123
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,4,0.3,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0875706214691
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,2,0.1,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,3,0.2,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0508474576271
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,4,0.3,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0593220338983
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,2,0.1,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.0734463276836
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,3,0.2,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.183615819209
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,4,0.3,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.313559322034
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,2,0.1,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,3,0.2,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0734463276837
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,4,0.3,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.124293785311
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0197740112994
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0593220338983
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0649717514124
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0790960451977
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.093220338983
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0734463276836
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.107344632768
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.152542372881
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.200564971752
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,2,0.1,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.101694915254
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,3,0.2,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.189265536723
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,4,0.3,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.251412429379
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,2,0.1,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,3,0.2,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.564971751413
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,4,0.3,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.683615819209
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,2,0.1,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.161016949152
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,3,0.2,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.40395480226
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,4,0.3,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.564971751412
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,2,0.1,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,3,0.2,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.909604519774
+locked_synthetic,SYN-HFAIL,mean of seeds,1/120,4,0.3,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.968926553672
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0875706214691
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.132768361582
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.090395480226
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.132768361582
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.090395480226
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.138418079096
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0847457627117
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.138418079096
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0423728813559
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.084745762712
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.121468926554
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0790960451977
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.121468926554
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0508474576271
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.104519774011
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.149717514124
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0762711864407
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.115819209039
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,2,0.1,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0536723163842
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,3,0.2,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.118644067797
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,4,0.3,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.203389830508
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,2,0.1,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,3,0.2,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0875706214691
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,4,0.3,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.141242937853
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,2,0.1,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.112994350282
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,3,0.2,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.25988700565
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,4,0.3,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.474576271187
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,2,0.1,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,3,0.2,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.110169491525
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,4,0.3,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.231638418079
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0338983050847
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0988700564971
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.138418079096
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.118644067797
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.175141242938
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0649717514124
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.14406779661
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.217514124294
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.225988700565
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.336158192091
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,2,0.1,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.172316384181
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,3,0.2,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.271186440678
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,4,0.3,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.409604519774
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,2,0.1,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,3,0.2,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.635593220339
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,4,0.3,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.774011299435
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,2,0.1,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.276836158192
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,3,0.2,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.514124293785
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,4,0.3,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.706214689266
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,2,0.1,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,3,0.2,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.932203389831
+locked_synthetic,SYN-HFAIL,mean of seeds,6/120,4,0.3,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.980225988701
+locked_synthetic,SYN-HINF,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HINF,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-HINF,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-HINF,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HINF,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-HINF,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-HINF,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HINF,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0536723163842
+locked_synthetic,SYN-HINF,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0621468926554
+locked_synthetic,SYN-HINF,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HINF,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0480225988701
+locked_synthetic,SYN-HINF,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0649717514124
+locked_synthetic,SYN-HINF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0197740112995
+locked_synthetic,SYN-HINF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0480225988701
+locked_synthetic,SYN-HINF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0536723163842
+locked_synthetic,SYN-HINF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HINF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0536723163842
+locked_synthetic,SYN-HINF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0536723163842
+locked_synthetic,SYN-HINF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0197740112995
+locked_synthetic,SYN-HINF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0593220338983
+locked_synthetic,SYN-HINF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0677966101695
+locked_synthetic,SYN-HINF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HINF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0508474576271
+locked_synthetic,SYN-HINF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-HINF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HINF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0706214689266
+locked_synthetic,SYN-HINF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0875706214689
+locked_synthetic,SYN-HINF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HINF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0593220338983
+locked_synthetic,SYN-HINF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0677966101695
+locked_synthetic,SYN-HINF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.0762711864406
+locked_synthetic,SYN-HINF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.206214689266
+locked_synthetic,SYN-HINF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.350282485876
+locked_synthetic,SYN-HINF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HINF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0875706214687
+locked_synthetic,SYN-HINF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.129943502825
+locked_synthetic,SYN-HINF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0197740112995
+locked_synthetic,SYN-HINF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0593220338983
+locked_synthetic,SYN-HINF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0706214689266
+locked_synthetic,SYN-HINF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HINF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0847457627117
+locked_synthetic,SYN-HINF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.104519774011
+locked_synthetic,SYN-HINF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HINF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0706214689267
+locked_synthetic,SYN-HINF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.104519774011
+locked_synthetic,SYN-HINF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HINF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.166666666666
+locked_synthetic,SYN-HINF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.223163841808
+locked_synthetic,SYN-HINF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.107344632768
+locked_synthetic,SYN-HINF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.209039548023
+locked_synthetic,SYN-HINF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.290960451977
+locked_synthetic,SYN-HINF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HINF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.598870056497
+locked_synthetic,SYN-HINF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.714689265537
+locked_synthetic,SYN-HINF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.231638418079
+locked_synthetic,SYN-HINF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.474576271186
+locked_synthetic,SYN-HINF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.612994350283
+locked_synthetic,SYN-HINF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HINF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.940677966102
+locked_synthetic,SYN-HINF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.983050847458
+locked_synthetic,SYN-HINF,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HINF,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.107344632768
+locked_synthetic,SYN-HINF,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.14406779661
+locked_synthetic,SYN-HINF,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HINF,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.104519774011
+locked_synthetic,SYN-HINF,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.141242937853
+locked_synthetic,SYN-HINF,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HINF,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.110169491525
+locked_synthetic,SYN-HINF,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.14406779661
+locked_synthetic,SYN-HINF,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HINF,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.104519774011
+locked_synthetic,SYN-HINF,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.155367231639
+locked_synthetic,SYN-HINF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HINF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.121468926554
+locked_synthetic,SYN-HINF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.152542372881
+locked_synthetic,SYN-HINF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HINF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.115819209039
+locked_synthetic,SYN-HINF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.14406779661
+locked_synthetic,SYN-HINF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0367231638418
+locked_synthetic,SYN-HINF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.11581920904
+locked_synthetic,SYN-HINF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.166666666667
+locked_synthetic,SYN-HINF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HINF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.104519774011
+locked_synthetic,SYN-HINF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.135593220339
+locked_synthetic,SYN-HINF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0508474576271
+locked_synthetic,SYN-HINF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.146892655367
+locked_synthetic,SYN-HINF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.223163841808
+locked_synthetic,SYN-HINF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HINF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.110169491525
+locked_synthetic,SYN-HINF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.158192090395
+locked_synthetic,SYN-HINF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.0988700564972
+locked_synthetic,SYN-HINF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.271186440678
+locked_synthetic,SYN-HINF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.485875706214
+locked_synthetic,SYN-HINF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HINF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.129943502825
+locked_synthetic,SYN-HINF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.237288135593
+locked_synthetic,SYN-HINF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HINF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.118644067797
+locked_synthetic,SYN-HINF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.155367231639
+locked_synthetic,SYN-HINF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HINF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.146892655367
+locked_synthetic,SYN-HINF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.19209039548
+locked_synthetic,SYN-HINF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0508474576271
+locked_synthetic,SYN-HINF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.172316384181
+locked_synthetic,SYN-HINF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.245762711864
+locked_synthetic,SYN-HINF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HINF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.274011299435
+locked_synthetic,SYN-HINF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.378531073446
+locked_synthetic,SYN-HINF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.180790960452
+locked_synthetic,SYN-HINF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.310734463277
+locked_synthetic,SYN-HINF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.446327683616
+locked_synthetic,SYN-HINF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HINF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.697740112994
+locked_synthetic,SYN-HINF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.824858757062
+locked_synthetic,SYN-HINF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.327683615819
+locked_synthetic,SYN-HINF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.59604519774
+locked_synthetic,SYN-HINF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.723163841808
+locked_synthetic,SYN-HINF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HINF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.95197740113
+locked_synthetic,SYN-HINF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.988700564972
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0480225988701
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0536723163842
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0734463276836
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.045197740113
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0508474576271
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0536723163842
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0649717514124
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0480225988701
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0536723163842
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,2,0.1,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0310734463277
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,3,0.2,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0706214689266
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,4,0.3,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0932203389831
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,2,0.1,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,3,0.2,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0621468926554
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,4,0.3,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0734463276836
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,2,0.1,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.0819209039547
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,3,0.2,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.194915254237
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,4,0.3,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.33615819209
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,2,0.1,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,3,0.2,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0762711864405
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,4,0.3,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.118644067797
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0593220338983
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0706214689266
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0875706214688
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.101694915254
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0762711864408
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.112994350282
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.169491525424
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.223163841808
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,2,0.1,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.0932203389829
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,3,0.2,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.203389830508
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,4,0.3,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.290960451978
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,2,0.1,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,3,0.2,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.612994350283
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,4,0.3,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.731638418079
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,2,0.1,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.237288135593
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,3,0.2,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.485875706215
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,4,0.3,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.59604519774
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,2,0.1,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,3,0.2,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.946327683616
+locked_synthetic,SYN-HMORE,mean of seeds,1/120,4,0.3,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.985875706215
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0621468926555
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.14406779661
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.169491525424
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0621468926555
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.141242937853
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.169491525424
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0621468926555
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.146892655367
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.180790960452
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0621468926555
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.141242937853
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.186440677966
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0536723163841
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.146892655367
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.169491525424
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0621468926555
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.146892655367
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.169491525424
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0593220338982
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.146892655367
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.194915254237
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0621468926555
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.146892655367
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.175141242938
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,2,0.1,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0734463276836
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,3,0.2,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.172316384181
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,4,0.3,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.242937853107
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,2,0.1,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0621468926555
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,3,0.2,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.149717514124
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,4,0.3,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.189265536723
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,2,0.1,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.135593220339
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,3,0.2,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.313559322034
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,4,0.3,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.528248587571
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,2,0.1,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0621468926555
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,3,0.2,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.169491525424
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,4,0.3,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.268361581921
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0564971751413
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.155367231638
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.189265536723
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0621468926555
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.175141242938
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.223163841808
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0762711864408
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.19209039548
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.25988700565
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0621468926555
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.322033898305
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.409604519774
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,2,0.1,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.203389830508
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,3,0.2,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.319209039548
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,4,0.3,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.460451977401
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,2,0.1,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.0621468926555
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,3,0.2,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.71186440678
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,4,0.3,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.830508474576
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,2,0.1,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.389830508475
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,3,0.2,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.621468926554
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,4,0.3,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.74011299435
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,2,0.1,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.0621468926555
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,3,0.2,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.960451977401
+locked_synthetic,SYN-HMORE,mean of seeds,6/120,4,0.3,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.991525423729
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0593220338982
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0621468926552
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0621468926552
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0677966101693
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0536723163842
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0677966101695
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.045197740113
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0508474576271
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0536723163842
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0593220338983
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0141242937853
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.045197740113
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0564971751411
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0480225988701
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0536723163842
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0734463276837
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0932203389831
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0564971751413
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0734463276836
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.0819209039547
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.186440677966
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.319209039548
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0762711864407
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.124293785311
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0197740112994
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0593220338982
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0734463276835
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0819209039547
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.101694915254
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0790960451979
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.118644067797
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.152542372881
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.206214689266
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.118644067796
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.214689265537
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.296610169492
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.601694915254
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.714689265537
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.189265536723
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.423728813559
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.59604519774
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.935028248588
+locked_synthetic,SYN-HOFF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.980225988701
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0988700564972
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.146892655367
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0960451977401
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.14406779661
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.101694915254
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.152542372881
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0903954802261
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.146892655367
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0903954802261
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.129943502825
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0903954802258
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.132768361582
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0395480225989
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.101694915254
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.152542372881
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0847457627118
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.132768361582
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0508474576271
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.118644067797
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.217514124294
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0988700564972
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.16384180791
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.112994350282
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.254237288136
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.488700564972
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.121468926554
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.248587570622
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0988700564973
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.149717514124
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.132768361582
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.197740112995
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0649717514124
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.149717514124
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.237288135593
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.257062146893
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.372881355932
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.177966101695
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.285310734463
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.446327683616
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.652542372881
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.78813559322
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.276836158192
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.536723163842
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.737288135593
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.940677966102
+locked_synthetic,SYN-HOFF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.983050847458
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0536723163842
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0593220338983
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0536723163842
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0706214689266
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0536723163842
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0593220338983
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0197740112995
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0564971751413
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0677966101695
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0508474576271
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,2,0.1,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,3,0.2,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0734463276835
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,4,0.3,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0932203389829
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,2,0.1,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,3,0.2,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0621468926554
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,4,0.3,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0706214689266
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,2,0.1,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.0762711864406
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,3,0.2,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.214689265537
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,4,0.3,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.358757062147
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,2,0.1,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,3,0.2,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0875706214687
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,4,0.3,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.138418079096
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0197740112995
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0677966101694
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0790960451977
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0932203389828
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.115819209039
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0734463276838
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.107344632768
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.177966101695
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.237288135593
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,2,0.1,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.104519774011
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,3,0.2,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.214689265537
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,4,0.3,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.302259887006
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,2,0.1,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,3,0.2,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.621468926553
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,4,0.3,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.734463276836
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,2,0.1,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.234463276836
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,3,0.2,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.497175141243
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,4,0.3,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.612994350282
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,2,0.1,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,3,0.2,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.946327683616
+locked_synthetic,SYN-HSEQ,mean of seeds,1/120,4,0.3,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.985875706215
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.110169491526
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.138418079096
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.118644067797
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.146892655367
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.132768361582
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.16384180791
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.118644067797
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.169491525424
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0310734463277
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.127118644068
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.158192090395
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.118644067797
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.146892655367
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0367231638418
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.141242937853
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.19209039548
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.118644067797
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.149717514124
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,2,0.1,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0423728813559
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,3,0.2,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.158192090395
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,4,0.3,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.225988700565
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,2,0.1,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,3,0.2,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.121468926554
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,4,0.3,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.172316384181
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,2,0.1,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.0988700564971
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,3,0.2,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.310734463277
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,4,0.3,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.5197740113
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,2,0.1,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,3,0.2,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.152542372881
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,4,0.3,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.248587570622
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.135593220339
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.166666666667
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.161016949153
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.203389830509
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.045197740113
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.177966101695
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.254237288136
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.313559322034
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.40395480226
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,2,0.1,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.172316384181
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,3,0.2,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.330508474576
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,4,0.3,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.454802259887
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,2,0.1,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,3,0.2,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.71186440678
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,4,0.3,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.83615819209
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,2,0.1,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.330508474576
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,3,0.2,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.607344632768
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,4,0.3,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.734463276836
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,2,0.1,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,3,0.2,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.960451977401
+locked_synthetic,SYN-HSEQ,mean of seeds,6/120,4,0.3,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.991525423729
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.045197740113
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0480225988701
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.045197740113
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0536723163842
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0480225988701
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0480225988701
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0621468926554
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0197740112995
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.050847457627
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.045197740113
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0508474576271
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0141242937853
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.042372881356
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0536723163842
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.042372881356
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0480225988701
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0254237288136
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0593220338983
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0819209039548
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0480225988701
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.0819209039547
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.183615819209
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.313559322034
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0621468926552
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.104519774011
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0197740112995
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0593220338982
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0677966101693
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0706214689266
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0875706214689
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0677966101696
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.107344632768
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.138418079096
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.186440677966
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.121468926554
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.200564971751
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.274011299435
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.564971751412
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.677966101695
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.206214689266
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.415254237288
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.584745762712
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.901129943503
+locked_synthetic,SYN-HSHUFF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.966101694915
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0875706214691
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.132768361582
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0875706214691
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.129943502825
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0960451977401
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.141242937853
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0875706214689
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.135593220339
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0819209039549
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.121468926554
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0790960451977
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.115819209039
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0367231638418
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0932203389832
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.138418079096
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0790960451977
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.121468926554
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.04802259887
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.11581920904
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.203389830509
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0932203389829
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.149717514124
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.110169491525
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.245762711865
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.47175141243
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.118644067796
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.24011299435
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0932203389832
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.132768361582
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.121468926554
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.175141242938
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0677966101695
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.14406779661
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.220338983051
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.223163841808
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.330508474576
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.177966101695
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.276836158192
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.418079096045
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.629943502825
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.771186440678
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.28813559322
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.519774011299
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.714689265537
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.935028248588
+locked_synthetic,SYN-HSHUFF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.980225988701
+locked_synthetic,SYN-OCE,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0112994350283
+locked_synthetic,SYN-OCE,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0451977401129
+locked_synthetic,SYN-OCE,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.050847457627
+locked_synthetic,SYN-OCE,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0112994350283
+locked_synthetic,SYN-OCE,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0395480225989
+locked_synthetic,SYN-OCE,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.045197740113
+locked_synthetic,SYN-OCE,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0112994350283
+locked_synthetic,SYN-OCE,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0395480225989
+locked_synthetic,SYN-OCE,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.050847457627
+locked_synthetic,SYN-OCE,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0112994350283
+locked_synthetic,SYN-OCE,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0423728813559
+locked_synthetic,SYN-OCE,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0649717514124
+locked_synthetic,SYN-OCE,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0112994350283
+locked_synthetic,SYN-OCE,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0395480225989
+locked_synthetic,SYN-OCE,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0508474576271
+locked_synthetic,SYN-OCE,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0112994350283
+locked_synthetic,SYN-OCE,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0367231638418
+locked_synthetic,SYN-OCE,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.042372881356
+locked_synthetic,SYN-OCE,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-OCE,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.045197740113
+locked_synthetic,SYN-OCE,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0621468926554
+locked_synthetic,SYN-OCE,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0112994350283
+locked_synthetic,SYN-OCE,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-OCE,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.042372881356
+locked_synthetic,SYN-OCE,mean of seeds,1/120,2,0.1,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0197740112994
+locked_synthetic,SYN-OCE,mean of seeds,1/120,3,0.2,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0593220338982
+locked_synthetic,SYN-OCE,mean of seeds,1/120,4,0.3,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0960451977403
+locked_synthetic,SYN-OCE,mean of seeds,1/120,2,0.1,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0112994350283
+locked_synthetic,SYN-OCE,mean of seeds,1/120,3,0.2,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.042372881356
+locked_synthetic,SYN-OCE,mean of seeds,1/120,4,0.3,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0593220338982
+locked_synthetic,SYN-OCE,mean of seeds,1/120,2,0.1,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-OCE,mean of seeds,1/120,3,0.2,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.14406779661
+locked_synthetic,SYN-OCE,mean of seeds,1/120,4,0.3,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.313559322034
+locked_synthetic,SYN-OCE,mean of seeds,1/120,2,0.1,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0112994350283
+locked_synthetic,SYN-OCE,mean of seeds,1/120,3,0.2,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0593220338984
+locked_synthetic,SYN-OCE,mean of seeds,1/120,4,0.3,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.112994350282
+locked_synthetic,SYN-OCE,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0254237288136
+locked_synthetic,SYN-OCE,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0621468926553
+locked_synthetic,SYN-OCE,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0790960451977
+locked_synthetic,SYN-OCE,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0112994350283
+locked_synthetic,SYN-OCE,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0762711864405
+locked_synthetic,SYN-OCE,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0903954802259
+locked_synthetic,SYN-OCE,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0508474576271
+locked_synthetic,SYN-OCE,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.098870056497
+locked_synthetic,SYN-OCE,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.135593220339
+locked_synthetic,SYN-OCE,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0112994350283
+locked_synthetic,SYN-OCE,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.166666666667
+locked_synthetic,SYN-OCE,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.223163841808
+locked_synthetic,SYN-OCE,mean of seeds,1/120,2,0.1,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.112994350282
+locked_synthetic,SYN-OCE,mean of seeds,1/120,3,0.2,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.200564971751
+locked_synthetic,SYN-OCE,mean of seeds,1/120,4,0.3,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.322033898305
+locked_synthetic,SYN-OCE,mean of seeds,1/120,2,0.1,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.0112994350283
+locked_synthetic,SYN-OCE,mean of seeds,1/120,3,0.2,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.615819209039
+locked_synthetic,SYN-OCE,mean of seeds,1/120,4,0.3,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.728813559322
+locked_synthetic,SYN-OCE,mean of seeds,1/120,2,0.1,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.381355932203
+locked_synthetic,SYN-OCE,mean of seeds,1/120,3,0.2,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.545197740113
+locked_synthetic,SYN-OCE,mean of seeds,1/120,4,0.3,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.66384180791
+locked_synthetic,SYN-OCE,mean of seeds,1/120,2,0.1,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.0112994350283
+locked_synthetic,SYN-OCE,mean of seeds,1/120,3,0.2,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.940677966102
+locked_synthetic,SYN-OCE,mean of seeds,1/120,4,0.3,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.988700564972
+locked_synthetic,SYN-OCE,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-OCE,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0649717514125
+locked_synthetic,SYN-OCE,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.118644067797
+locked_synthetic,SYN-OCE,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-OCE,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0706214689267
+locked_synthetic,SYN-OCE,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.118644067797
+locked_synthetic,SYN-OCE,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-OCE,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0706214689267
+locked_synthetic,SYN-OCE,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.118644067797
+locked_synthetic,SYN-OCE,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-OCE,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0621468926553
+locked_synthetic,SYN-OCE,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.121468926554
+locked_synthetic,SYN-OCE,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0254237288135
+locked_synthetic,SYN-OCE,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0649717514125
+locked_synthetic,SYN-OCE,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.118644067797
+locked_synthetic,SYN-OCE,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-OCE,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0621468926553
+locked_synthetic,SYN-OCE,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.110169491525
+locked_synthetic,SYN-OCE,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0254237288135
+locked_synthetic,SYN-OCE,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0621468926555
+locked_synthetic,SYN-OCE,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.124293785311
+locked_synthetic,SYN-OCE,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-OCE,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0621468926553
+locked_synthetic,SYN-OCE,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.112994350283
+locked_synthetic,SYN-OCE,mean of seeds,6/120,2,0.1,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-OCE,mean of seeds,6/120,3,0.2,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0875706214689
+locked_synthetic,SYN-OCE,mean of seeds,6/120,4,0.3,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.200564971751
+locked_synthetic,SYN-OCE,mean of seeds,6/120,2,0.1,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-OCE,mean of seeds,6/120,3,0.2,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0706214689264
+locked_synthetic,SYN-OCE,mean of seeds,6/120,4,0.3,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.146892655367
+locked_synthetic,SYN-OCE,mean of seeds,6/120,2,0.1,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.0593220338982
+locked_synthetic,SYN-OCE,mean of seeds,6/120,3,0.2,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.203389830508
+locked_synthetic,SYN-OCE,mean of seeds,6/120,4,0.3,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.480225988701
+locked_synthetic,SYN-OCE,mean of seeds,6/120,2,0.1,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-OCE,mean of seeds,6/120,3,0.2,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0903954802259
+locked_synthetic,SYN-OCE,mean of seeds,6/120,4,0.3,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.214689265537
+locked_synthetic,SYN-OCE,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0480225988701
+locked_synthetic,SYN-OCE,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.107344632768
+locked_synthetic,SYN-OCE,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.158192090395
+locked_synthetic,SYN-OCE,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-OCE,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.107344632768
+locked_synthetic,SYN-OCE,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.175141242938
+locked_synthetic,SYN-OCE,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0706214689266
+locked_synthetic,SYN-OCE,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.149717514124
+locked_synthetic,SYN-OCE,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.234463276836
+locked_synthetic,SYN-OCE,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-OCE,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.21186440678
+locked_synthetic,SYN-OCE,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.33615819209
+locked_synthetic,SYN-OCE,mean of seeds,6/120,2,0.1,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.14406779661
+locked_synthetic,SYN-OCE,mean of seeds,6/120,3,0.2,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.234463276836
+locked_synthetic,SYN-OCE,mean of seeds,6/120,4,0.3,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.429378531074
+locked_synthetic,SYN-OCE,mean of seeds,6/120,2,0.1,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-OCE,mean of seeds,6/120,3,0.2,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.638418079096
+locked_synthetic,SYN-OCE,mean of seeds,6/120,4,0.3,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.779661016949
+locked_synthetic,SYN-OCE,mean of seeds,6/120,2,0.1,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.432203389831
+locked_synthetic,SYN-OCE,mean of seeds,6/120,3,0.2,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.604519774011
+locked_synthetic,SYN-OCE,mean of seeds,6/120,4,0.3,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.748587570622
+locked_synthetic,SYN-OCE,mean of seeds,6/120,2,0.1,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-OCE,mean of seeds,6/120,3,0.2,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.949152542373
+locked_synthetic,SYN-OCE,mean of seeds,6/120,4,0.3,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.988700564972
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0395480225988
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0395480225988
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0395480225988
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0395480225988
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0395480225988
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0395480225988
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0395480225988
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0395480225988
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0395480225988
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0395480225988
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.053672316384
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.053672316384
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0451977401129
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0480225988699
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0480225988699
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0395480225988
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0423728813559
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0423728813559
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0508474576272
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0564971751413
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0564971751413
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0395480225988
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0395480225988
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0395480225988
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0649717514123
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0762711864408
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0790960451979
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0395480225988
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0423728813559
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0423728813559
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.0932203389828
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.0988700564971
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.101694915254
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,2,0.1,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0395480225988
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,3,0.2,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0451977401129
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,4,0.3,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0536723163841
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0508474576271
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0508474576271
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0508474576271
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0395480225988
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0423728813559
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0451977401129
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0706214689266
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0706214689266
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0762711864407
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0395480225988
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0451977401129
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0536723163841
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.110169491526
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.11581920904
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.11581920904
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.0395480225988
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.084745762712
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.087570621469
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.121468926553
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.129943502825
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.138418079096
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,2,0.1,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.0395480225988
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,3,0.2,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.186440677966
+locked_synthetic,SYN-OLFF,mean of seeds,1/120,4,0.3,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.197740112994
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.087570621469
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0960451977402
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.084745762712
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0988700564971
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0988700564972
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.110169491525
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.084745762712
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0903954802261
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0536723163843
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0847457627117
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0932203389832
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.084745762712
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0960451977402
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0649717514123
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.101694915254
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.118644067797
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0790960451979
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0932203389832
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.084745762712
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.11581920904
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.132768361582
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0847457627118
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.101694915254
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.110169491526
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.166666666667
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.194915254237
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,2,0.1,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,3,0.2,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.093220338983
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,4,0.3,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.121468926554
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0677966101696
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.107344632769
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.124293785311
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.09604519774
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.104519774011
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.110169491525
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.161016949153
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.183615819209
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.101694915254
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.129943502825
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.135593220339
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.189265536723
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.206214689265
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.158192090396
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.183615819209
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.14406779661
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.183615819209
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.194915254237
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,2,0.1,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,3,0.2,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.293785310734
+locked_synthetic,SYN-OLFF,mean of seeds,6/120,4,0.3,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.330508474576
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0564971751414
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0621468926554
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0480225988701
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0536723163841
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.04802259887
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0593220338982
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,2,0.1,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,3,0.2,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0508474576271
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,4,0.3,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0734463276835
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0141242937853
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.045197740113
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.045197740113
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0508474576271
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0112994350283
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.042372881356
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0564971751412
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,2,0.1,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,3,0.2,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.042372881356
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,4,0.3,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0508474576271
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,2,0.1,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0197740112995
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,3,0.2,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0593220338982
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,4,0.3,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.0932203389831
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,2,0.1,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,3,0.2,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.050847457627
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,4,0.3,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0677966101694
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,2,0.1,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.0649717514124
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,3,0.2,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.166666666667
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,4,0.3,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.322033898305
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,2,0.1,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,3,0.2,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0677966101695
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,4,0.3,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.121468926554
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0197740112994
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0593220338983
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0762711864407
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0819209039547
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.09604519774
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0225988700565
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0762711864406
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.112994350282
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,2,0.1,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,3,0.2,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.169491525424
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,4,0.3,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.225988700565
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,2,0.1,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.0960451977402
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,3,0.2,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.200564971751
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,4,0.3,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.30790960452
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,2,0.1,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,3,0.2,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.618644067797
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,4,0.3,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.731638418079
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,2,0.1,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.129943502825
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,3,0.2,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.437853107345
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,4,0.3,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.612994350282
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,2,0.1,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.0169491525424
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,3,0.2,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.940677966102
+locked_synthetic,SYN-OVCE,mean of seeds,1/120,4,0.3,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.988700564972
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.0762711864408
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=0.25 onset=3,parent mean over 59 parents,0.129943502825
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.0819209039549
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=0.5 onset=3,parent mean over 59 parents,0.129943502825
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.0790960451976
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=1 onset=3,parent mean over 59 parents,0.127118644068
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,2,0.1,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,3,0.2,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.0706214689266
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,4,0.3,AI0_localized_sample3_shift s=2 onset=3,parent mean over 59 parents,0.129943502825
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0338983050848
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0762711864406
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.127118644068
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0706214689265
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.118644067797
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.042372881356
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0819209039547
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.138418079096
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,2,0.1,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,3,0.2,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0706214689265
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,4,0.3,AI1_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.121468926554
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,2,0.1,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.045197740113
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,3,0.2,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.107344632768
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,4,0.3,AI1_constant_shift s=1 onset=1,parent mean over 59 parents,0.209039548022
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,2,0.1,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,3,0.2,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.0790960451977
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,4,0.3,AI1_constant_shift s=1 onset=3,parent mean over 59 parents,0.155367231638
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,2,0.1,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.104519774011
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,3,0.2,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.234463276836
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,4,0.3,AI1_constant_shift s=2 onset=1,parent mean over 59 parents,0.485875706215
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,2,0.1,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,3,0.2,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.0988700564973
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,4,0.3,AI1_constant_shift s=2 onset=3,parent mean over 59 parents,0.220338983051
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0310734463277
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.0932203389831
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.25 onset=1,parent mean over 59 parents,0.141242937853
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.11581920904
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.25 onset=3,parent mean over 59 parents,0.183615819209
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.0508474576271
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.132768361582
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.5 onset=1,parent mean over 59 parents,0.21186440678
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,2,0.1,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,3,0.2,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.217514124294
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,4,0.3,AI2_constant_shift s=0.5 onset=3,parent mean over 59 parents,0.338983050847
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,2,0.1,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.161016949152
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,3,0.2,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.271186440678
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,4,0.3,AI2_constant_shift s=1 onset=1,parent mean over 59 parents,0.443502824858
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,2,0.1,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,3,0.2,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.641242937853
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,4,0.3,AI2_constant_shift s=1 onset=3,parent mean over 59 parents,0.779661016949
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,2,0.1,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.248587570622
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,3,0.2,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.528248587571
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,4,0.3,AI2_constant_shift s=2 onset=1,parent mean over 59 parents,0.711864406779
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,2,0.1,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.0282485875706
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,3,0.2,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.949152542373
+locked_synthetic,SYN-OVCE,mean of seeds,6/120,4,0.3,AI2_constant_shift s=2 onset=3,parent mean over 59 parents,0.988700564972

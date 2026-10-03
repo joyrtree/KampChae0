@@ -1,4 +1,6 @@
-"""Compare G4R outputs with the registered G4/G5 reference files (read-only).
+"""Compare G4R outputs with the registered G4 reference files (read-only).
+
+The EXP-016 final-read files are verified by kamp.g5r.verify with the same rules.
 
 Pass rule (team decision 2026-10-02): every discrete decision must be identical
 (alarms, first-alarm prefix, abstentions, counts, achieved threshold caps, labels,
@@ -33,7 +35,7 @@ RTOL, ATOL = 1e-6, 1e-9
 COEF_RTOL, COEF_ATOL = 1e-6, 1e-8
 PASS_LABEL = "허용오차 내 수치 재현 PASS (numerical reproduction within tolerance)"
 G4, G5, GEN = ROOT / "results/g4/sequential_v3", ROOT / "results/g5/final_v3", ROOT / "data/generated/prefix_v1"
-SEQ, FIN = OUT / "sequential", OUT / "final"
+SEQ = OUT / "sequential"
 PROVENANCE = {"config_hash", "config_sha256", "case_signal_sha256", "case_timestamp_sha256", "generated_file",
               "generated_file_sha256", "payload_row", "donor_ids", "source_recording", "card_version",
               "severity_card_id", "seed", "virtual_endpoint", "generation_run_id", "use_mode", "original_label",
@@ -207,20 +209,6 @@ def table_specs():
               (SEQ / "posthoc_normal_alarm_fixes.csv", G4 / "posthoc_normal_alarm_fixes.csv", ["scope", "seed"]),
               (SEQ / "controls_recovery_comparison.csv", G4 / "controls_recovery_comparison.csv",
                ["scope", "mode", "statistic"])]
-    for part in ("locked", "retrospective"):
-        specs += [(FIN / part / "predictions.csv.gz", G5 / part / "predictions.csv.gz", K_PRED),
-                  (FIN / part / "results.csv", G5 / part / "results.csv", K_RES),
-                  (FIN / part / "paired_errors.csv", G5 / part / "paired_errors.csv", K_PAIR)]
-    specs += [(FIN / "thresholds.csv", G5 / "thresholds.csv", ["scope", "detector", "seed", "budget"]),
-              (FIN / "retrospective_metrics.csv", G5 / "retrospective_metrics.csv", ["detector", "seed", "prefix", "budget"]),
-              (FIN / "normal_loss.csv", G5 / "normal_loss.csv", K_LOSS),
-              (FIN / "normal_loss_summary.csv", G5 / "normal_loss_summary.csv", ["scope", "mode", "prefix", "budget"]),
-              (FIN / "retrospective_summary.csv", G5 / "retrospective_summary.csv", ["mode", "prefix", "budget"]),
-              (FIN / "first_alarm_distribution.csv", G5 / "first_alarm_distribution.csv", ["detector", "seed", "budget"]),
-              (FIN / "onset_absent_alarm_diagnostics.csv", G5 / "onset_absent_alarm_diagnostics.csv",
-               ["scope", "detector", "seed", "family", "severity", "prefix", "budget", "onset"]),
-              (FIN / "normal_probability_coverage.csv", G5 / "normal_probability_coverage.csv",
-               ["scope", "detector", "seed", "prefix", "budget"])]
     return specs
 
 
@@ -303,7 +291,7 @@ def run() -> dict:
                    byte_identity_claimed=False,
                    rule=("discrete decisions identical; continuous values within rtol/atol; learned weights/biases "
                          "within coefficient_rtol/coefficient_atol with shape and finite checks; provenance excluded"))
-    (out / "summary.json").write_text(json.dumps(summary, indent=2) + "\n")
+    (out / "summary.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False) + "\n")
     return summary
 
 

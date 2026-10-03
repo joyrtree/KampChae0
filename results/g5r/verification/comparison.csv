@@ -1,0 +1,17 @@
+mine,reference,keys,rows_mine,rows_reference,rows_unmatched,columns_compared,cells_compared,failed_columns,missing_reference_columns,max_abs_numeric_difference,passed
+results/g5r/final/locked/predictions.csv.gz,results/g5/final_v3/locked/predictions.csv.gz,"detector,case_id,prefix,budget,policy",461094,461094,0,15,6916410,,,4.185e-09,True
+results/g5r/final/locked/results.csv,results/g5/final_v3/locked/results.csv,"detector,seed,evidence,family,severity,role,prefix,budget,label,onset",4092,4092,0,8,32736,,,2.98e-10,True
+results/g5r/final/locked/paired_errors.csv,results/g5/final_v3/locked/paired_errors.csv,"evidence,family,severity,role,prefix,budget,policy,label,left,right,onset,seed_group",22770,22770,0,13,296010,,,0,True
+results/g5r/final/locked/normal_loss_common_ids.csv,results/g5/final_v3/locked/normal_loss_common_ids.csv,"case_id,prefix",177,177,0,1,177,,,0,True
+results/g5r/final/retrospective/predictions.csv.gz,results/g5/final_v3/retrospective/predictions.csv.gz,"detector,case_id,prefix,budget,policy",27528,27528,0,15,412920,,,2.689e-09,True
+results/g5r/final/retrospective/results.csv,results/g5/final_v3/retrospective/results.csv,"detector,seed,evidence,family,severity,role,prefix,budget,label,onset",372,372,0,8,2976,,,4.17e-10,True
+results/g5r/final/retrospective/paired_errors.csv,results/g5/final_v3/retrospective/paired_errors.csv,"evidence,family,severity,role,prefix,budget,policy,label,left,right,onset,seed_group",2970,2970,0,13,38610,,,0,True
+results/g5r/final/retrospective/normal_loss_common_ids.csv,results/g5/final_v3/retrospective/normal_loss_common_ids.csv,"case_id,prefix",377,377,0,1,377,,,0,True
+results/g5r/final/thresholds.csv,results/g5/final_v3/thresholds.csv,"scope,detector,seed,budget",124,124,0,12,1488,,,9.38e-10,True
+results/g5r/final/retrospective_metrics.csv,results/g5/final_v3/retrospective_metrics.csv,"detector,seed,prefix,budget",186,186,0,6,1116,,,0,True
+results/g5r/final/normal_loss.csv,results/g5/final_v3/normal_loss.csv,"scope,detector,seed,prefix,budget",360,360,0,7,2520,,,7.9e-10,True
+results/g5r/final/normal_loss_summary.csv,results/g5/final_v3/normal_loss_summary.csv,"scope,mode,prefix,budget",300,300,0,8,2400,,,5.59e-10,True
+results/g5r/final/retrospective_summary.csv,results/g5/final_v3/retrospective_summary.csv,"mode,prefix,budget",66,66,0,9,594,,,0,True
+results/g5r/final/first_alarm_distribution.csv,results/g5/final_v3/first_alarm_distribution.csv,"detector,seed,budget",62,62,0,5,310,,,0,True
+results/g5r/final/onset_absent_alarm_diagnostics.csv,results/g5/final_v3/onset_absent_alarm_diagnostics.csv,"scope,detector,seed,family,severity,prefix,budget,onset",2976,2976,0,4,11904,,,0,True
+results/g5r/final/normal_probability_coverage.csv,results/g5/final_v3/normal_probability_coverage.csv,"scope,detector,seed,prefix,budget",930,930,0,6,5580,,,0,True

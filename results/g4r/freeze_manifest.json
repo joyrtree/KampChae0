@@ -1,7 +1,9 @@
 {
-  "experiment": "EXP-016 (G4R)",
+  "experiment": "G4R freeze consumed by G5R (EXP-016)",
   "hashes": {
     "configs/prefix_sequential_v2.json": "b6baa780bf58a86f571bf19e76bcdb7158cac61b70ca1b3769270312412fa574",
+    "data/generated/g4r_prefix_v1/locked_metadata.csv": "46b5229ac5d36ec9fc99f584f1b6aab328ac831f9021310c6e2813850cdd2345",
+    "data/generated/g4r_prefix_v1/locked_prefixes.npz": "c067539c390acc332c59e7130496ce187b343d8b5d297130f9214e702603def8",
     "results/g4r/sequential/acceptance_checks.csv": "989ec32075072774ee83e1ea1f80161ab1cf93438af83d3b859728ec9dd0eba6",
     "results/g4r/sequential/controls/forward/results.csv": "f1c432288a1082f319f2b3198913a3815637eca1f279af1f79ab8993a4d6eaa0",
     "results/g4r/sequential/controls/reverse/results.csv": "cd8b013ef74e9c35b5964b1142efa90e5cf5a4762766aa1f78fcc7840e2971b2",
@@ -13,10 +15,10 @@
     "src/kamp/g4r/baseline.py": "e4d4cb63d084f93acfd74befda7e6c1aa8c11a29a2f7cdf2f0f21b020609137a",
     "src/kamp/g4r/common.py": "f3c0758bd2aaef741fa1f1e96444c922a3466793914972ad7af21f2305ccacdf",
     "src/kamp/g4r/heads.py": "32ac3ae583e7dfcb6de462efe9544829d4cebf283082d257e0ca56c7cd053e4f",
-    "src/kamp/g4r/pipeline.py": "c7a47d40fa8501bf30b28e8e218989a30a957e2e21f4019a6d8944c9e4eee96c",
+    "src/kamp/g4r/pipeline.py": "f67b120914437c1370d0e1871b6ccb603d6f7ec17e192afd02b765804cd12fdd",
     "src/kamp/g4r/scenarios.py": "46c088cf028853fdf75c54b11a2c8982134d12a7382b6f143908d25040bec9a5",
     "src/kamp/g4r/source_nets.py": "ae2bb45aec1513489ebd96e2aa63d17294fd22bf65b5a723fd44a5dcfdd10456",
-    "src/kamp/g4r/verify.py": "9daa66b3dcd1f87822293cd6768743a588af2800f51bd22c1effc2619cc24e33"
+    "src/kamp/g4r/verify.py": "b597f4ed08e0404079fe574896cd91667d02194487199378d78216415b348ea4"
   },
   "rule": "no fit, tuning or selection after this manifest"
 }

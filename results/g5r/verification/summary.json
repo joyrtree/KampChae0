@@ -1,0 +1,14 @@
+{
+  "status": "허용오차 내 수치 재현 PASS (numerical reproduction within tolerance)",
+  "passed": true,
+  "files_compared": 16,
+  "files_passed": 16,
+  "cells_compared": 7726128,
+  "rows_unmatched": 0,
+  "max_abs_numeric_difference": 4.184999902179243e-09,
+  "rtol": 1e-06,
+  "atol": 1e-09,
+  "failed": [],
+  "byte_identity_claimed": false,
+  "rule": "16 registered EXP-016 outputs; decisions identical; continuous values within rtol/atol"
+}

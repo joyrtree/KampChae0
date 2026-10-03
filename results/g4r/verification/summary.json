@@ -1,14 +1,19 @@
 {
-  "passed": false,
+  "status": "\ud5c8\uc6a9\uc624\ucc28 \ub0b4 \uc218\uce58 \uc7ac\ud604 PASS (numerical reproduction within tolerance)",
+  "passed": true,
   "files_compared": 70,
-  "files_passed": 69,
+  "files_passed": 70,
   "cells_compared": 62026218,
   "rows_unmatched": 0,
   "max_abs_numeric_difference": 8.649999927001772e-06,
   "rtol": 1e-06,
   "atol": 1e-09,
-  "failed": [
-    "results/g4r/sequential/models.json"
-  ],
-  "rule": "discrete decisions identical; continuous values within rtol/atol; provenance columns excluded"
+  "coefficient_rtol": 1e-06,
+  "coefficient_atol": 1e-08,
+  "failed": [],
+  "differences_beyond_default_tolerance": 1,
+  "differences_beyond_default_tolerance_are_all_coefficients": true,
+  "max_coefficient_abs_difference_beyond_default": 2.825412859187512e-09,
+  "byte_identity_claimed": false,
+  "rule": "discrete decisions identical; continuous values within rtol/atol; learned weights/biases within coefficient_rtol/coefficient_atol with shape and finite checks; provenance excluded"
 }

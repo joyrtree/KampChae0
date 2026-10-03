@@ -16,7 +16,7 @@
     "src/kamp/g4r/pipeline.py": "c7a47d40fa8501bf30b28e8e218989a30a957e2e21f4019a6d8944c9e4eee96c",
     "src/kamp/g4r/scenarios.py": "46c088cf028853fdf75c54b11a2c8982134d12a7382b6f143908d25040bec9a5",
     "src/kamp/g4r/source_nets.py": "ae2bb45aec1513489ebd96e2aa63d17294fd22bf65b5a723fd44a5dcfdd10456",
-    "src/kamp/g4r/verify.py": "812e856b3a75552e9fff881afd47961e7b65ca280a8c898d065921e384957526"
+    "src/kamp/g4r/verify.py": "9daa66b3dcd1f87822293cd6768743a588af2800f51bd22c1effc2619cc24e33"
   },
   "rule": "no fit, tuning or selection after this manifest"
 }

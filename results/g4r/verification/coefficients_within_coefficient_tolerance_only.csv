@@ -1,0 +1,2 @@
+file,model,prefix,array,index,reference,g4r,abs_difference,rel_difference
+results/g4r/sequential/models.json,SYN-OLFF.s2,2,b,3,-0.0006483582946630055,-0.00064835546925014632,2.8254128591875122e-09,4.3577955004895327e-06

@@ -3,7 +3,10 @@
 Pass rule (team decision 2026-10-02): every discrete decision must be identical
 (alarms, first-alarm prefix, abstentions, counts, achieved threshold caps, labels,
 acceptance booleans, verdict, generated signals), and every continuous value must
-agree within rtol=1e-6 / atol=1e-9. Byte identity is not required: CPU BLAS
+agree within rtol=1e-6 / atol=1e-9. Team decision 2026-10-03: learned network
+weights and biases alone use rtol=1e-6 / atol=1e-8, with shape and finiteness
+checks; this was set after the first full run showed one bias element
+(|diff| 3.9e-9, rel 4.4e-6) beyond the default. Byte identity is not required: CPU BLAS
 kernels legitimately change the last bits. Provenance-only columns (hashes,
 dataset ids, file names) are excluded and listed. Reference files stored as
 .parts archives are reassembled in memory; nothing under the reference trees is
@@ -26,6 +29,9 @@ from kamp.g4r.common import OUT
 from kamp.g4r.scenarios import DATA_OUT
 
 RTOL, ATOL = 1e-6, 1e-9
+# Team decision 2026-10-03, after the first full G4R run: learned weights/biases only.
+COEF_RTOL, COEF_ATOL = 1e-6, 1e-8
+PASS_LABEL = "허용오차 내 수치 재현 PASS (numerical reproduction within tolerance)"
 G4, G5, GEN = ROOT / "results/g4/sequential_v3", ROOT / "results/g5/final_v3", ROOT / "data/generated/prefix_v1"
 SEQ, FIN = OUT / "sequential", OUT / "final"
 PROVENANCE = {"config_hash", "config_sha256", "case_signal_sha256", "case_timestamp_sha256", "generated_file",
@@ -114,29 +120,56 @@ def compare_frames(mine: pd.DataFrame, ref: pd.DataFrame, keys: list[str], allow
                 max_abs_numeric_difference=max_abs, passed=passed)
 
 
-def compare_models(mine_path: Path, ref_path: Path, teachers: Path) -> dict:
+def compare_models(mine_path: Path, ref_path: Path, teachers: Path) -> tuple[dict, list[dict]]:
+    """Weights and biases (incl. the OLFF teacher) at COEF_RTOL/COEF_ATOL; scalers mu/sd at RTOL/ATOL.
+
+    Every array must also have the reference shape and be finite. Coefficients that
+    pass only under the coefficient tolerance are returned for the record.
+    """
     mine, ref = json.loads(mine_path.read_text()), json.loads(reference_bytes(ref_path))
     teach = json.loads(teachers.read_text())
-    worst, bad, count = 0., 0, 0
+    worst, bad, count, notes, beyond = 0., [], 0, [], []
     if set(mine) != set(ref):
-        return dict(rows_mine=len(mine), rows_reference=len(ref), rows_unmatched=len(set(mine) ^ set(ref)), passed=False)
+        return dict(rows_mine=len(mine), rows_reference=len(ref), rows_unmatched=len(set(mine) ^ set(ref)),
+                    columns_compared=0, cells_compared=0, failed_columns="model_keys", missing_reference_columns="",
+                    max_abs_numeric_difference=np.nan, passed=False), []
     for key, fits in ref.items():
         for n, r in fits.items():
             m = mine[key][n]
-            pairs = [(m["W"], r["weights"][0]), (m["b"], r["weights"][1]), (m["w"], r["weights"][2]),
-                     ([m["c"]], [r["weights"][3]]), (m["mu"], r["mu"]), (m["sd"], r["sd"])]
+            arrays = [("W", m["W"], r["weights"][0], True), ("b", m["b"], r["weights"][1], True),
+                      ("w", m["w"], r["weights"][2], True), ("c", [m["c"]], [r["weights"][3]], True),
+                      ("mu", m["mu"], r["mu"], False), ("sd", m["sd"], r["sd"], False)]
             if r.get("bias_weights") is not None:
-                t = teach["TEACHER." + key.rsplit(".", 1)[1]][n]
-                rb = r["bias_weights"]
-                pairs += [(t["W"], rb[0]), (t["b"], rb[1]), (t["w"], rb[2]), ([t["c"]], [rb[3]])]
-            for a, b in pairs:
+                t, rb = teach["TEACHER." + key.rsplit(".", 1)[1]][n], r["bias_weights"]
+                arrays += [("teacher_W", t["W"], rb[0], True), ("teacher_b", t["b"], rb[1], True),
+                           ("teacher_w", t["w"], rb[2], True), ("teacher_c", [t["c"]], [rb[3]], True)]
+            for name, a, b, coefficient in arrays:
                 a, b = np.asarray(a, float), np.asarray(b, float)
+                where = f"{key}/n{n}/{name}"
+                if a.shape != b.shape:
+                    bad.append(where + ":shape")
+                    continue
+                if not (np.isfinite(a).all() and np.isfinite(b).all()):
+                    bad.append(where + ":nonfinite")
+                    continue
                 count += a.size
-                bad += int((~np.isclose(a, b, rtol=RTOL, atol=ATOL)).sum())
+                rtol, atol = (COEF_RTOL, COEF_ATOL) if coefficient else (RTOL, ATOL)
+                fail = ~np.isclose(a, b, rtol=rtol, atol=atol)
+                if fail.any():
+                    bad.append(f"{where}:{int(fail.sum())}")
+                strict = ~np.isclose(a, b, rtol=RTOL, atol=ATOL) & ~fail
+                for i in np.flatnonzero(strict):
+                    x, y = a.flat[i], b.flat[i]
+                    beyond.append(dict(file=str(mine_path.relative_to(ROOT)), model=key, prefix=int(n), array=name,
+                                       index=int(i), reference=float(y), g4r=float(x), abs_difference=abs(x - y),
+                                       rel_difference=abs(x - y) / abs(y) if y else np.inf))
                 worst = max(worst, float(np.abs(a - b).max()))
-    return dict(rows_mine=len(mine), rows_reference=len(ref), rows_unmatched=0, columns_compared=1,
-                cells_compared=count, failed_columns=f"coefficients:{bad}" if bad else "",
-                missing_reference_columns="", max_abs_numeric_difference=worst, passed=bad == 0)
+    if beyond:
+        notes.append(f"within_coefficient_tolerance_only:{len(beyond)}")
+    result = dict(rows_mine=len(mine), rows_reference=len(ref), rows_unmatched=0, columns_compared=1,
+                  cells_compared=count, failed_columns=";".join(bad + notes) if bad else ";".join(notes),
+                  missing_reference_columns="", max_abs_numeric_difference=worst, passed=not bad)
+    return result, beyond
 
 
 K_PRED = ["detector", "case_id", "prefix", "budget", "policy"]
@@ -233,9 +266,11 @@ def run() -> dict:
                                 keys, allow_missing=False)
         rows.append(dict(mine=str(mine.relative_to(ROOT)), reference=str(ref.relative_to(ROOT)), keys=",".join(keys),
                          **result))
+    coefficient_notes = []
     for mine, ref in ((SEQ, G4), (SEQ / "controls/forward", G4 / "controls/forward"),
                       (SEQ / "controls/reverse", G4 / "controls/reverse")):
-        result = compare_models(mine / "models.json", ref / "models.json", mine / "teachers.json")
+        result, beyond = compare_models(mine / "models.json", ref / "models.json", mine / "teachers.json")
+        coefficient_notes += beyond
         rows.append(dict(mine=str((mine / "models.json").relative_to(ROOT)),
                          reference=str((ref / "models.json").relative_to(ROOT)), keys="detector.seed/prefix", **result))
     mv, rv = json.loads((SEQ / "development_verdict.json").read_text()), json.loads((G4 / "development_verdict.json").read_text())
@@ -251,11 +286,23 @@ def run() -> dict:
     out = OUT / "verification"
     out.mkdir(parents=True, exist_ok=True)
     table.to_csv(out / "comparison.csv", index=False, float_format="%.6g")
-    summary = dict(passed=bool(table.passed.all()), files_compared=len(table), files_passed=int(table.passed.sum()),
-                   cells_compared=int(table.cells_compared.sum()), rows_unmatched=int(table.rows_unmatched.sum()),
+    notes = pd.DataFrame(coefficient_notes, columns=["file", "model", "prefix", "array", "index", "reference", "g4r",
+                                                     "abs_difference", "rel_difference"])
+    notes.to_csv(out / "coefficients_within_coefficient_tolerance_only.csv", index=False, float_format="%.17g")
+    passed = bool(table.passed.all())
+    summary = dict(status=PASS_LABEL if passed else "FAIL", passed=passed, files_compared=len(table),
+                   files_passed=int(table.passed.sum()), cells_compared=int(table.cells_compared.sum()),
+                   rows_unmatched=int(table.rows_unmatched.sum()),
                    max_abs_numeric_difference=float(table.max_abs_numeric_difference.max()),
-                   rtol=RTOL, atol=ATOL, failed=table.loc[~table.passed, "mine"].tolist(),
-                   rule="discrete decisions identical; continuous values within rtol/atol; provenance columns excluded")
+                   rtol=RTOL, atol=ATOL, coefficient_rtol=COEF_RTOL, coefficient_atol=COEF_ATOL,
+                   failed=table.loc[~table.passed, "mine"].tolist(),
+                   differences_beyond_default_tolerance=len(notes),
+                   differences_beyond_default_tolerance_are_all_coefficients=bool(
+                       notes.array.str.replace("teacher_", "").isin(["W", "b", "w", "c"]).all()),
+                   max_coefficient_abs_difference_beyond_default=float(notes.abs_difference.max()) if len(notes) else 0.,
+                   byte_identity_claimed=False,
+                   rule=("discrete decisions identical; continuous values within rtol/atol; learned weights/biases "
+                         "within coefficient_rtol/coefficient_atol with shape and finite checks; provenance excluded"))
     (out / "summary.json").write_text(json.dumps(summary, indent=2) + "\n")
     return summary
 

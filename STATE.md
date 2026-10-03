@@ -2,6 +2,8 @@
 
 ## Latest update — 2026-10-03 (supersedes historical sections below)
 
+[VERIFIED] **G4R separate track — 허용오차 내 수치 재현 PASS.** Team-directed independent re-implementation of the registered G4/G5 Run-All on the G3 base: `src/kamp/g4r/`, entry `notebooks/G4R_RUN_ALL.ipynb` (env `requirements_g4_g5.txt`, no upstream download). Fresh-kernel nbconvert Run-All completed (exit 0, 28 min). Against the original references: 70/70 files, 62,026,218 cells, 0 unmatched rows; every decision identical; recomputed verdict REJECT. Tolerances: rtol 1e-6 / atol 1e-9; learned weights/biases rtol 1e-6 / atol 1e-8 with shape/finite checks (team decision 2026-10-03, set after the first run). Only difference beyond the default: one bias element, SYN-OLFF.s2 n2 (|diff| 2.8e-9). Not byte identity. G4 REJECT and the G3 B fallback are unchanged. Evidence: `results/g4r/verification/`, `results/g4r/REPORT.md`.
+
 [VERIFIED] G4/G5 result delivery and the exact corrected independent G4/G5 arithmetic reviews are complete. All 16 G5 scientific reference outputs and all 114 frozen reference inputs remain unchanged. Registered G4 REJECT and original G3 B fallback remain.
 
 [ACTUAL RUN] The explicitly requested original Run-All notebook completed in workflow 37044246152. Strict result MISMATCH: 87/104 files pass, 17 fail, 748.20 seconds; all 16 G5 scientific outputs are byte-identical in this execution. The original notebook and comparison criteria were unchanged. New actual audit, comparison and stdout are in research/reproduction/run_all_2026_10_03/. The three original replay files were restored exactly.

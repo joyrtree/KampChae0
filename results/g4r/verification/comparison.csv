@@ -65,7 +65,7 @@ results/g4r/final/retrospective_summary.csv,results/g5/final_v3/retrospective_su
 results/g4r/final/first_alarm_distribution.csv,results/g5/final_v3/first_alarm_distribution.csv,"detector,seed,budget",62,62,0,5,310,,,0,True
 results/g4r/final/onset_absent_alarm_diagnostics.csv,results/g5/final_v3/onset_absent_alarm_diagnostics.csv,"scope,detector,seed,family,severity,prefix,budget,onset",2976,2976,0,4,11904,,,0,True
 results/g4r/final/normal_probability_coverage.csv,results/g5/final_v3/normal_probability_coverage.csv,"scope,detector,seed,prefix,budget",930,930,0,6,5580,,,0,True
-results/g4r/sequential/models.json,results/g4/sequential_v3/models.json,detector.seed/prefix,30,30,0,1,29727,coefficients:1,,8.66348e-09,False
+results/g4r/sequential/models.json,results/g4/sequential_v3/models.json,detector.seed/prefix,30,30,0,1,29727,within_coefficient_tolerance_only:1,,8.66348e-09,True
 results/g4r/sequential/controls/forward/models.json,results/g4/sequential_v3/controls/forward/models.json,detector.seed/prefix,30,30,0,1,29727,,,0,True
 results/g4r/sequential/controls/reverse/models.json,results/g4/sequential_v3/controls/reverse/models.json,detector.seed/prefix,30,30,0,1,29727,,,0,True
 results/g4r/sequential/development_verdict.json,results/g4/sequential_v3/development_verdict.json,"verdict,scopes",1,1,0,10,10,,,0,True

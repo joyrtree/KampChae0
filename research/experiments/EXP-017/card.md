@@ -44,10 +44,33 @@
 - Real abnormal results: "regression check on already-seen development data".
 
 ## Run record
-(filled after the run)
+- Command: `PYTHONPATH=src python -m kamp.exp017_p3` (module `src/kamp/exp017_p3.py`); card committed first at `f7314e5`.
+- Reused unchanged: `ModelB`, `fit_policy_amended`, `policy_alarm`, `WITHIN_DAY`, `research/g4/iter/g4_iter_eval.py` (`readout`, `compare`), `kamp.synth.prefix_scenarios.generate_for_parents(include_held=True)`.
+- Environment: Python 3, numpy/pandas/scikit-learn 1.9.1 in the session container (not the pinned conda env).
+- Runtime: about 1 min CPU.
+- Output: `results/exp017/` — `verdict.json`, `real_frozen_protocol_compare.csv`, `within_day_normal_fp.csv`, `synthetic_detection_rates.csv`, `synthetic_case_alarms.csv.gz`, `secondary_partial_auroc_n4.csv`, `diagnostics_alpha_drop2.csv`, `explanatory_score_decomposition.csv`, `diagnostic_training_amount.csv`, `sanity_within_day_crosscheck.csv`, `generator_params_{forward,backward}.json`.
+- Checks `[VERIFIED]`: B within-day FP reproduces the historical 8/22 (forward) and 2/5 (backward) and equals the G4 read-out for all arms (asserted); full rerun gives byte-identical CSV/JSON; all 252 synthetic R cells re-aggregated independently from per-case alarms, 0 mismatches; B-LW precision equals the spectral formula on B's eigenbasis (max |diff| 7e-14); dropped B-DROP2 directions have current loading ≥ 0.997 in every fit block (no deviation).
 
 ## Results
-(filled after the run)
+Unit: burst. Within-day evaluation blocks 176 normal bursts; synthetic M = 167 eligible parents per direction, 2M injections per signed cell; real = one already-consumed abnormal recording, 18 non-target bursts (ids 3, 8, 18 shown apart). Thresholds re-fitted per detector; within-day threshold budgets 0/44 and 2/44 achieved exactly.
+
+| Condition | Measured `[VERIFIED]` (B-LW vs B) | Pass |
+|---|---|---|
+| C1 real regression, both budgets | B-LW loses burst 20; bursts 2 and 4 alarm later (k3 → k4); first-alarm k2/k3/k4 = 12/2/3 vs B 12/4/2; non-target TP 17/18 vs 18/18. In-sample id 8 alarms at k4 under B-LW (not counted) | **No** |
+| C2 within-day FP ≤ B | forward 7 vs 8 (0/44), **33 vs 22** (2/44); backward 1 vs 2 (0/44), **7 vs 5** (2/44) | **No** |
+| C3 P03 rate ≤ B | forward 0.048 = 0.048, **0.228 vs 0.156**; backward 0.006 vs 0.030, **0.078 vs 0.048** | **No** |
+| C4 P01 loss ≤ 0.02 | worst **0.084** (severity 2, forward, 1/120); losses at the primary budget, gains only at 6/120 where B-LW alarms more on normals | **No** |
+| C5a forward FP ≤ 75% of B | 7/8 = 88% and 33/22 = 150% | **No** |
+| C5b single combo +0.10 everywhere | best (P02, s2): +0.006 / +0.147 forward, +0.087 / +0.195 backward (1/120 / 6/120) — fails at the primary budget | **No** |
+| **Verdict** | | **KILL** |
+
+Explanatory (not decision inputs):
+- At the primary budget no detector separates the injected shifts from normals: R for P02/P04 severity 2 is 0.000–0.108 with normal FP rates of 0.6–4.5%; partial AUROC (max_fpr 0.05, n=4) 0.498–0.585 for every arm. The earlier full-AUROC gain (0.644 → 0.687 for AI1 2σ) lives in the high-false-alarm region and does not reach the operating point.
+- B-LW's apparent synthetic gains at 6/120 coincide with more normal and P03 alarms (forward 33 vs 22): movement along the alarm curve, not across it.
+- Score decomposition (forward fit, n=4, medians): for P01 severity 2, B-LW − B = −21.0 from the two smallest (current) directions and −4.0 from the rest; B's two-direction share 0.53. For normals, P02 and P04 the two-direction change is −1.2 to −1.4 and the rest −4.2 to −4.3. B's sensitivity to the injected current shift sits in those two directions; LW removes it.
+- B-DROP2 reproduces B-LW's real-data change exactly (loses 20; 2 and 4 later) at both budgets: in this selection-view check, those three bursts' n=3/4 alarms depend on the two smallest current directions. B-DROP2 within-day FP: forward 7 (0/44), 16 (2/44); backward 0, 12 — mixed, not adoptable by design.
+- Training-amount diagnostic (frozen protocol, selection view): B keeps 18/18 non-target with every other burst of 0–351 (176 bursts, same span) but drops to 17/18 at 1/120 with 0–175 (176 bursts, shorter span). The earlier 0–219 → 17/21 drop is therefore consistent with losing the later part of the day, not with too few samples. B-LW and B-DROP2 are 17/18 in every fit set.
+- LW shrinkage α: 0.025–0.031 (frozen 0–351), 0.060–0.088 (132-burst within-day fits).
 
 ## Recommendation
-(filled after the run; the team decides)
+**KILL (registered rule).** Keep G3 B as the score model; proceed to P4 (threshold-procedure audit and empirical within-day false-alarm reporting) and P5 (per-prefix probability) on B. Do not add candidates. Report use: R5 ablation row (shrinkage OFF/ON) and R3 influence text — "B shows high sensitivity to changes in some current-feature relations; removing or shrinking the two smallest current directions loses one and delays two of B's selection-view detections and lowers injected current-shift detection; at the primary budget neither variant separated injected vibration shifts from normals." Real-data statements are regression checks on already-seen data. The team decides at the next gate.

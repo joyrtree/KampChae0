@@ -1,5 +1,9 @@
 # Project State (read first; historical sections follow)
 
+## Latest update — 2026-10-04 23:57 KST (post-freeze exploratory, supersedes nothing scientific)
+
+[VERIFIED] **EXP-017 (P3, covariance shrinkage of B) — KILL under its pre-registered rule.** Card committed before results (`f7314e5`); module `src/kamp/exp017_p3.py`; outputs `results/exp017/`. B-LW fails all of C1–C5: loses real burst 20 and delays 2 and 4 (selection-view regression check), raises within-day FP at 2/44 (forward 33 vs 22), raises P03 gain-corruption alarms, loses up to 0.084 P01 detection at 1/120, and has no gain at the primary budget. B-DROP2 (ablation) reproduces the real-data change exactly. B stays the score model; next is P4 (threshold-procedure audit, empirical within-day FP) then P5 (per-prefix probability, A005), both on B. Design agreed with an external GPT review; not a gate decision.
+
 ## Latest update — 2026-10-03 (supersedes historical sections below)
 
 [VERIFIED] **G4R + G5R separate track — both 허용오차 내 수치 재현 PASS.** Team-directed re-implementation on the G3 base, run as two fresh-kernel nbconvert Run-Alls in sequence (env `requirements_g4_g5.txt`, no upstream download):

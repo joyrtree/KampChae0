@@ -1,0 +1,109 @@
+{
+  "agreement": true,
+  "checks": {
+    "base_alarm_mismatches_vs_stored": 0,
+    "sequence_mismatches_vs_stored": 0,
+    "single_shot_mismatches_vs_stored": 0
+  },
+  "comparison_with_run": {
+    "crit6a_cells_equal": 80,
+    "crit8_cells_equal": 272,
+    "criteria_equal": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true
+    },
+    "outcome_equal": true
+  },
+  "criteria": {
+    "1": "PASS",
+    "2": "FAIL",
+    "3": "PASS",
+    "4": "FAIL",
+    "5": "FAIL",
+    "6": "FAIL",
+    "7": "FAIL",
+    "8": "FAIL"
+  },
+  "detail": {
+    "1": [
+      {
+        "B_detected": 18,
+        "budget": "1/120",
+        "later": [],
+        "lost": []
+      },
+      {
+        "B_detected": 18,
+        "budget": "6/120",
+        "later": [],
+        "lost": []
+      }
+    ],
+    "2": {
+      "backward|1/120": [
+        2,
+        4
+      ],
+      "backward|6/120": [
+        5,
+        4
+      ],
+      "forward|1/120": [
+        8,
+        8
+      ],
+      "forward|6/120": [
+        22,
+        21
+      ]
+    },
+    "3": {
+      "backward|1/120": [
+        5,
+        5
+      ],
+      "backward|6/120": [
+        8,
+        6
+      ],
+      "forward|1/120": [
+        8,
+        8
+      ],
+      "forward|6/120": [
+        26,
+        24
+      ]
+    },
+    "6": {
+      "6a": "FAIL",
+      "6a_NOT_MET": 16,
+      "6a_NV": 0,
+      "6b": "FAIL"
+    },
+    "7": {
+      "7a": false,
+      "7b": false
+    },
+    "8": {
+      "cells": 272,
+      "fail": 32,
+      "nv": 0,
+      "post_length_counts": {
+        "6": 16,
+        "11": 32,
+        "20": 224
+      }
+    }
+  },
+  "outcome": "KILL",
+  "problems": [],
+  "run": "results/exp020/run2",
+  "scope": "aggregation/decision recomputation from stored scores and thresholds; not a detector reproduction"
+}

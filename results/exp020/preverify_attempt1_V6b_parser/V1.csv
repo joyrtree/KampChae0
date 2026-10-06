@@ -1,0 +1,16 @@
+context,max_abs_score_diff,nan_pattern_equal,alarms_equal_1,first_equal_1,alarms_equal_6,first_equal_6,thresholds_equal,n_replays
+frozen/validation,0,True,True,True,True,True,,
+frozen/abnormal,0,True,True,True,True,True,,
+forward/threshold,0,True,True,True,True,True,,
+forward/evaluation,0,True,True,True,True,True,,
+backward/threshold,0,True,True,True,True,True,,
+backward/evaluation,0,True,True,True,True,True,,
+thresholds/frozen/1,,,,,,,True,
+thresholds/frozen/6,,,,,,,True,
+thresholds/forward/1,,,,,,,True,
+thresholds/forward/6,,,,,,,True,
+thresholds/backward/1,,,,,,,True,
+thresholds/backward/6,,,,,,,True,
+single_shot/forward,0,True,True,True,True,True,,
+single_shot/backward,0,True,True,True,True,True,,
+sequences(all replays),0,True,True,True,True,True,,272

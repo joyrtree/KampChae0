@@ -1,0 +1,132 @@
+{
+  "card_sha256": "678aa56e673872db5699d3eec81a2a830af846b19706953b793108307e33634d",
+  "checks_per_item": {
+    "A1": 128,
+    "A2": 18,
+    "A3": 36,
+    "A4": 18,
+    "A5": 24,
+    "A6": 768,
+    "A7": 79,
+    "A8": 24,
+    "A9": 28
+  },
+  "counts_A1_A9": {
+    "MISMATCH": 0,
+    "NOT VERIFIABLE": 0,
+    "PASS": 9
+  },
+  "detail": {
+    "A10_implementation_check": {
+      "1/120": {
+        "detected": 18,
+        "first_alarm_counts": {
+          "2": 12,
+          "3": 4,
+          "4": 2
+        },
+        "first_alarm_equals_readout": true,
+        "missed_ids": [
+          3,
+          8,
+          18
+        ],
+        "of": 21,
+        "val_alarms_readout": 1
+      },
+      "6/120": {
+        "detected": 18,
+        "first_alarm_counts": {
+          "2": 12,
+          "3": 4,
+          "4": 2
+        },
+        "first_alarm_equals_readout": true,
+        "missed_ids": [
+          3,
+          8,
+          18
+        ],
+        "of": 21,
+        "val_alarms_readout": 6
+      }
+    },
+    "A1_desc_vs_asc_max_1": {
+      "existing": 1,
+      "match": true,
+      "recomputed_max": 1
+    },
+    "A1_desc_vs_asc_max_6": {
+      "existing": 6,
+      "match": true,
+      "recomputed_max": 6
+    },
+    "A6_quoted_abnormal_identity_across_orders": {
+      "rows_desc": [
+        {
+          "TP_of_21__desc_N_to_2": 18.0,
+          "budget": "1/120 = 0.83%",
+          "first_alarm_n2__desc_N_to_2": 12.0,
+          "first_alarm_n3__desc_N_to_2": 4.0,
+          "first_alarm_n4__desc_N_to_2": 2.0,
+          "first_alarm_none__desc_N_to_2": 3.0
+        },
+        {
+          "TP_of_21__desc_N_to_2": 18.0,
+          "budget": "6/120 = 5.00%",
+          "first_alarm_n2__desc_N_to_2": 12.0,
+          "first_alarm_n3__desc_N_to_2": 4.0,
+          "first_alarm_n4__desc_N_to_2": 2.0,
+          "first_alarm_none__desc_N_to_2": 3.0
+        }
+      ],
+      "source": "results/g3/threshold_order_desc_vs_asc.csv (B rows) + research/reviews/threshold_order_audit.md",
+      "status": "quoted, not recomputed"
+    },
+    "A9_readout_crosscheck": {
+      "backward_1": {
+        "match": true,
+        "readout": 2,
+        "this_audit": 2
+      },
+      "backward_6": {
+        "match": true,
+        "readout": 5,
+        "this_audit": 5
+      },
+      "forward_1": {
+        "match": true,
+        "readout": 8,
+        "this_audit": 8
+      },
+      "forward_6": {
+        "match": true,
+        "readout": 22,
+        "this_audit": 22
+      }
+    }
+  },
+  "failed_checks_per_item": {
+    "A1": 0,
+    "A2": 0,
+    "A3": 0,
+    "A4": 0,
+    "A5": 0,
+    "A6": 0,
+    "A7": 0,
+    "A8": 0,
+    "A9": 0
+  },
+  "status": {
+    "A1": "PASS",
+    "A10": "REPORT ONLY",
+    "A2": "PASS",
+    "A3": "PASS",
+    "A4": "PASS",
+    "A5": "PASS",
+    "A6": "PASS",
+    "A7": "PASS",
+    "A8": "PASS",
+    "A9": "PASS"
+  }
+}

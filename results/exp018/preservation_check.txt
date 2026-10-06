@@ -1,0 +1,169 @@
+# EXP-018 preservation check — 2026-10-05T16:43:58+09:00
+branch: kampye-b-improve  HEAD: 6386fdabc8b2bbb47903030469a36437bcc6d5fd  origin/kampye-b-improve: 6386fdabc8b2bbb47903030469a36437bcc6d5fd
+## git status --porcelain --untracked-files=all
+?? research/b_improve/PROGRESS.md
+?? research/experiments/EXP-018/card.md
+?? research/experiments/EXP-018/card.sha256
+?? research/experiments/EXP-018/report.md
+?? research/experiments/EXP-018/run_record.md
+?? results/exp018/determinism_run1_vs_run2.json
+?? results/exp018/determinism_run1_vs_run3.json
+?? results/exp018/independent_recomputation.json
+?? results/exp018/preservation_check.txt
+?? results/exp018/run1/A10_abnormal_detected.csv
+?? results/exp018/run1/A10_abnormal_missed.csv
+?? results/exp018/run1/A10_validation_margin.csv
+?? results/exp018/run1/A1_threshold_reproduction.csv
+?? results/exp018/run1/A2_budget_union.csv
+?? results/exp018/run1/A3_ties.csv
+?? results/exp018/run1/A4_one_step_lower.csv
+?? results/exp018/run1/A5_dominance.csv
+?? results/exp018/run1/A6_distinct_vectors.csv
+?? results/exp018/run1/A6_six_orders.csv
+?? results/exp018/run1/A7_undefined_abstention.csv
+?? results/exp018/run1/A8_integer_budget.csv
+?? results/exp018/run1/A9_within_day_report.csv
+?? results/exp018/run1/audit_status.json
+?? results/exp018/run1/input_manifest_restricted.csv
+?? results/exp018/run1/input_range_evidence.json
+?? results/exp018/run1/quoted_test_fp.csv
+?? results/exp018/run1/run_meta.json
+?? results/exp018/run1/scores_frozen_protocol.csv
+?? results/exp018/run1/scores_within_day_backward.csv
+?? results/exp018/run1/scores_within_day_forward.csv
+?? results/exp018/run2/A10_abnormal_detected.csv
+?? results/exp018/run2/A10_abnormal_missed.csv
+?? results/exp018/run2/A10_validation_margin.csv
+?? results/exp018/run2/A1_threshold_reproduction.csv
+?? results/exp018/run2/A2_budget_union.csv
+?? results/exp018/run2/A3_ties.csv
+?? results/exp018/run2/A4_one_step_lower.csv
+?? results/exp018/run2/A5_dominance.csv
+?? results/exp018/run2/A6_distinct_vectors.csv
+?? results/exp018/run2/A6_six_orders.csv
+?? results/exp018/run2/A7_undefined_abstention.csv
+?? results/exp018/run2/A8_integer_budget.csv
+?? results/exp018/run2/A9_within_day_report.csv
+?? results/exp018/run2/audit_status.json
+?? results/exp018/run2/input_manifest_restricted.csv
+?? results/exp018/run2/input_range_evidence.json
+?? results/exp018/run2/quoted_test_fp.csv
+?? results/exp018/run2/run_meta.json
+?? results/exp018/run2/scores_frozen_protocol.csv
+?? results/exp018/run2/scores_within_day_backward.csv
+?? results/exp018/run2/scores_within_day_forward.csv
+?? results/exp018/run3/A10_abnormal_detected.csv
+?? results/exp018/run3/A10_abnormal_missed.csv
+?? results/exp018/run3/A10_validation_margin.csv
+?? results/exp018/run3/A1_threshold_reproduction.csv
+?? results/exp018/run3/A2_budget_union.csv
+?? results/exp018/run3/A3_ties.csv
+?? results/exp018/run3/A4_one_step_lower.csv
+?? results/exp018/run3/A5_dominance.csv
+?? results/exp018/run3/A6_distinct_vectors.csv
+?? results/exp018/run3/A6_six_orders.csv
+?? results/exp018/run3/A7_undefined_abstention.csv
+?? results/exp018/run3/A8_integer_budget.csv
+?? results/exp018/run3/A9_within_day_report.csv
+?? results/exp018/run3/audit_status.json
+?? results/exp018/run3/input_manifest_restricted.csv
+?? results/exp018/run3/input_range_evidence.json
+?? results/exp018/run3/quoted_test_fp.csv
+?? results/exp018/run3/run_meta.json
+?? results/exp018/run3/scores_frozen_protocol.csv
+?? results/exp018/run3/scores_within_day_backward.csv
+?? results/exp018/run3/scores_within_day_forward.csv
+?? src/kamp/exp018_p4_audit.py
+## git diff --stat (unstaged)
+(end)
+## git diff --cached --stat (staged)
+(end)
+## index vs start snapshot (git ls-files -s)
+identical (783 entries)
+## size+mtime of all 783 tracked files vs start
+identical
+## sha256 of 780 non-raw tracked files vs start
+all 780 OK
+## card hash
+card.md: OK
+## files added since start (outside .git)
+./research/b_improve/PROGRESS.md
+./research/experiments/EXP-018/card.md
+./research/experiments/EXP-018/card.sha256
+./research/experiments/EXP-018/report.md
+./research/experiments/EXP-018/run_record.md
+./results/exp018/determinism_run1_vs_run2.json
+./results/exp018/determinism_run1_vs_run3.json
+./results/exp018/independent_recomputation.json
+./results/exp018/preservation_check.txt
+./results/exp018/run1/A10_abnormal_detected.csv
+./results/exp018/run1/A10_abnormal_missed.csv
+./results/exp018/run1/A10_validation_margin.csv
+./results/exp018/run1/A1_threshold_reproduction.csv
+./results/exp018/run1/A2_budget_union.csv
+./results/exp018/run1/A3_ties.csv
+./results/exp018/run1/A4_one_step_lower.csv
+./results/exp018/run1/A5_dominance.csv
+./results/exp018/run1/A6_distinct_vectors.csv
+./results/exp018/run1/A6_six_orders.csv
+./results/exp018/run1/A7_undefined_abstention.csv
+./results/exp018/run1/A8_integer_budget.csv
+./results/exp018/run1/A9_within_day_report.csv
+./results/exp018/run1/audit_status.json
+./results/exp018/run1/input_manifest_restricted.csv
+./results/exp018/run1/input_range_evidence.json
+./results/exp018/run1/quoted_test_fp.csv
+./results/exp018/run1/run_meta.json
+./results/exp018/run1/scores_frozen_protocol.csv
+./results/exp018/run1/scores_within_day_backward.csv
+./results/exp018/run1/scores_within_day_forward.csv
+./results/exp018/run2/A10_abnormal_detected.csv
+./results/exp018/run2/A10_abnormal_missed.csv
+./results/exp018/run2/A10_validation_margin.csv
+./results/exp018/run2/A1_threshold_reproduction.csv
+./results/exp018/run2/A2_budget_union.csv
+./results/exp018/run2/A3_ties.csv
+./results/exp018/run2/A4_one_step_lower.csv
+./results/exp018/run2/A5_dominance.csv
+./results/exp018/run2/A6_distinct_vectors.csv
+./results/exp018/run2/A6_six_orders.csv
+./results/exp018/run2/A7_undefined_abstention.csv
+./results/exp018/run2/A8_integer_budget.csv
+./results/exp018/run2/A9_within_day_report.csv
+./results/exp018/run2/audit_status.json
+./results/exp018/run2/input_manifest_restricted.csv
+./results/exp018/run2/input_range_evidence.json
+./results/exp018/run2/quoted_test_fp.csv
+./results/exp018/run2/run_meta.json
+./results/exp018/run2/scores_frozen_protocol.csv
+./results/exp018/run2/scores_within_day_backward.csv
+./results/exp018/run2/scores_within_day_forward.csv
+./results/exp018/run3/A10_abnormal_detected.csv
+./results/exp018/run3/A10_abnormal_missed.csv
+./results/exp018/run3/A10_validation_margin.csv
+./results/exp018/run3/A1_threshold_reproduction.csv
+./results/exp018/run3/A2_budget_union.csv
+./results/exp018/run3/A3_ties.csv
+./results/exp018/run3/A4_one_step_lower.csv
+./results/exp018/run3/A5_dominance.csv
+./results/exp018/run3/A6_distinct_vectors.csv
+./results/exp018/run3/A6_six_orders.csv
+./results/exp018/run3/A7_undefined_abstention.csv
+./results/exp018/run3/A8_integer_budget.csv
+./results/exp018/run3/A9_within_day_report.csv
+./results/exp018/run3/audit_status.json
+./results/exp018/run3/input_manifest_restricted.csv
+./results/exp018/run3/input_range_evidence.json
+./results/exp018/run3/quoted_test_fp.csv
+./results/exp018/run3/run_meta.json
+./results/exp018/run3/scores_frozen_protocol.csv
+./results/exp018/run3/scores_within_day_backward.csv
+./results/exp018/run3/scores_within_day_forward.csv
+./src/kamp/exp018_p4_audit.py
+## files removed since start
+(end)
+## __pycache__ directories
+(end)
+## local branches
+  kampye           0ca7556 [origin/kampye] G5R: fixed EXP-016 read of frozen G4R candidates, with missing reporting
+* kampye-b-improve 6386fda [origin/kampye-b-improve] EXP-017: P3 shrinkage read — KILL under registered rule; B kept

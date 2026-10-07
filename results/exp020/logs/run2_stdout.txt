@@ -1,0 +1,14 @@
+{
+ "verification": {
+  "V1": "PASS",
+  "V2": "PASS",
+  "V2-F": "PASS",
+  "V3": "PASS",
+  "V5": "PASS",
+  "V6a": "PASS",
+  "V6b": "PASS",
+  "V7": "PASS"
+ },
+ "verdict": "KILL",
+ "rc": 0
+}

@@ -1,0 +1,17 @@
+context,budget,bursts,alarms_equal,first_equal
+forward/threshold,1/120,44,True,True
+forward/threshold,6/120,44,True,True
+forward/evaluation,1/120,176,True,True
+forward/evaluation,6/120,176,True,True
+backward/threshold,1/120,44,True,True
+backward/threshold,6/120,44,True,True
+backward/evaluation,1/120,176,True,True
+backward/evaluation,6/120,176,True,True
+frozen/threshold,1/120,120,True,True
+frozen/threshold,6/120,120,True,True
+frozen/abnormal,1/120,21,True,True
+frozen/abnormal,6/120,21,True,True
+single_shot/forward,1/120,6847,True,True
+single_shot/forward,6/120,6847,True,True
+single_shot/backward,1/120,6847,True,True
+single_shot/backward,6/120,6847,True,True

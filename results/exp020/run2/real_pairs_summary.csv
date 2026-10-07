@@ -1,0 +1,5 @@
+budget,arm,B_detected,arm_detected,of,both_none,added,lost,earlier,same,later,B_first_n2,B_first_n3,B_first_n4,arm_first_n2,arm_first_n3,arm_first_n4
+1/120,B-TRACK,18,18,21,3,0,0,0,18,0,12,4,2,12,4,2
+1/120,B-TRACK-NOGUARD,18,18,21,3,0,0,0,18,0,12,4,2,12,4,2
+6/120,B-TRACK,18,18,21,3,0,0,0,18,0,12,4,2,12,4,2
+6/120,B-TRACK-NOGUARD,18,18,21,3,0,0,1,17,0,12,4,2,13,3,2

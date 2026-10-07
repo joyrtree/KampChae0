@@ -1,0 +1,34 @@
+{
+  "argv": [
+    "/home/user/KampChae0/src/kamp/exp020_btrack.py",
+    "--out",
+    "results/exp020/run2"
+  ],
+  "card_ok_before_after": [
+    true,
+    true
+  ],
+  "card_sha256_after": "6d8c1871d244ab2ebbda694abc216406446fc47e62eb065615b08bb6ab4b519e",
+  "card_sha256_before": "6d8c1871d244ab2ebbda694abc216406446fc47e62eb065615b08bb6ab4b519e",
+  "finished_kst": "2026-10-05T22:41:18+09:00",
+  "mode": "full",
+  "module_sha256": "e4361b83c332b398a0a69164803dcede677856bc1dac547057dfe0809badb5ac",
+  "numpy": "2.4.4",
+  "out": "results/exp020/run2",
+  "pandas": "3.0.2",
+  "platform": "Linux-6.18.44-fc-v70-x86_64-with-glibc2.39",
+  "python": "3.11.15",
+  "started_kst": "2026-10-05T22:40:51+09:00",
+  "verdict": "KILL",
+  "verification": {
+    "V1": "PASS",
+    "V2": "PASS",
+    "V2-F": "PASS",
+    "V3": "PASS",
+    "V5": "PASS",
+    "V6a": "PASS",
+    "V6b": "PASS",
+    "V7": "PASS"
+  },
+  "wall_seconds": 27.01
+}

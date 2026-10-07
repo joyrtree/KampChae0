@@ -1,0 +1,13 @@
+{
+ "verification": {
+  "b_n_finite_positive": "PASS",
+  "B_reference": "PASS",
+  "generator_inputs": "PASS",
+  "B_synthetic_cases": "PASS",
+  "B_MONO_equals_B": "PASS",
+  "prefix_causality": "PASS",
+  "boundary": "PASS"
+ },
+ "verdict": "KILL",
+ "rc": 0
+}

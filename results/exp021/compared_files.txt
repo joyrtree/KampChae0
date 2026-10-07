@@ -1,0 +1,25 @@
+# EXP-021 compared science files (recorded before the first full run), 2026-10-07T00:29:27+09:00
+# code sha256 c23a58c77b3c8c188afe041eebd2ab113435a9bed6a89a71be9e838c8edf2434; no figures produced; run metadata in results/exp021/logs/ is not compared
+constants.csv
+V_B_reference.csv
+V_generator.json
+V_synth_cases.csv
+V_synth_rates.csv
+V_mono.csv
+V_causality.csv
+V_boundary.csv
+verification_status.json
+input_evidence.json
+thresholds.csv
+block_bursts.csv
+single_shot_cases.csv
+single_shot_rates.csv
+synth_pairs.csv
+real_pairs.csv
+real_pairs_summary.csv
+normal_false_alarms.csv
+budget_curve_thresholds.csv
+budget_curve.csv
+overlap_diag.csv
+criteria.csv
+verdict.json

@@ -1,0 +1,81 @@
+direction,budget,card_id,start,sign,C_size,f_B,f_T,B_detects_within_C,result
+forward,1/120,SC-P01,20,-1,141,"(45, 2)","(45, 2)",True,MET
+forward,6/120,SC-P01,20,-1,129,"(16, 4)","(32, 3)",True,NOT MET
+forward,1/120,SC-P01,20,1,141,"(32, 4)","(32, 4)",True,MET
+forward,6/120,SC-P01,20,1,129,"(6, 4)","(6, 4)",True,MET
+forward,1/120,SC-P01,45,-1,143,"(20, 2)","(20, 2)",True,MET
+forward,6/120,SC-P01,45,-1,140,"(27, 3)","(27, 3)",True,MET
+forward,1/120,SC-P01,45,1,143,"(40, 4)",,True,NOT MET
+forward,6/120,SC-P01,45,1,140,"(27, 3)","(27, 3)",True,MET
+forward,1/120,SC-P01,70,-1,146,"(25, 4)","(25, 4)",True,MET
+forward,6/120,SC-P01,70,-1,140,"(2, 4)","(2, 4)",True,MET
+forward,1/120,SC-P01,70,1,146,,,False,MET
+forward,6/120,SC-P01,70,1,140,"(40, 2)",,True,NOT MET
+forward,1/120,SC-P01,95,-1,141,"(32, 4)","(32, 4)",True,MET
+forward,6/120,SC-P01,95,-1,125,"(12, 2)","(12, 2)",True,MET
+forward,1/120,SC-P01,95,1,141,"(46, 4)",,True,NOT MET
+forward,6/120,SC-P01,95,1,125,"(37, 2)","(37, 2)",True,MET
+forward,1/120,SC-P01,120,-1,137,"(24, 2)","(24, 2)",True,MET
+forward,6/120,SC-P01,120,-1,117,"(32, 4)","(32, 4)",True,MET
+forward,1/120,SC-P01,120,1,137,"(26, 3)","(26, 3)",True,MET
+forward,6/120,SC-P01,120,1,117,"(12, 2)","(12, 2)",True,MET
+forward,1/120,SC-P02,20,-1,141,"(32, 4)",,True,NOT MET
+forward,6/120,SC-P02,20,-1,129,"(32, 3)","(32, 3)",True,MET
+forward,1/120,SC-P02,20,1,141,,,False,MET
+forward,6/120,SC-P02,20,1,129,"(23, 2)",,True,NOT MET
+forward,1/120,SC-P02,45,-1,143,,,False,MET
+forward,6/120,SC-P02,45,-1,140,"(33, 3)",,True,NOT MET
+forward,1/120,SC-P02,45,1,143,,,False,MET
+forward,6/120,SC-P02,45,1,140,"(27, 3)","(27, 3)",True,MET
+forward,1/120,SC-P02,70,-1,146,,,False,MET
+forward,6/120,SC-P02,70,-1,140,,,False,MET
+forward,1/120,SC-P02,70,1,146,,,False,MET
+forward,6/120,SC-P02,70,1,140,"(37, 2)","(37, 2)",True,MET
+forward,1/120,SC-P02,95,-1,141,"(49, 2)",,True,NOT MET
+forward,6/120,SC-P02,95,-1,125,"(37, 2)","(37, 2)",True,MET
+forward,1/120,SC-P02,95,1,141,,,False,MET
+forward,6/120,SC-P02,95,1,125,"(12, 2)","(12, 2)",True,MET
+forward,1/120,SC-P02,120,-1,137,"(24, 2)",,True,NOT MET
+forward,6/120,SC-P02,120,-1,117,"(12, 2)","(12, 2)",True,MET
+forward,1/120,SC-P02,120,1,137,"(26, 3)","(26, 3)",True,MET
+forward,6/120,SC-P02,120,1,117,"(45, 3)",,True,NOT MET
+backward,1/120,SC-P01,20,-1,145,,,False,MET
+backward,6/120,SC-P01,20,-1,145,"(46, 4)",,True,NOT MET
+backward,1/120,SC-P01,20,1,145,"(35, 4)","(35, 4)",True,MET
+backward,6/120,SC-P01,20,1,145,"(35, 4)","(35, 4)",True,MET
+backward,1/120,SC-P01,45,-1,150,,,False,MET
+backward,6/120,SC-P01,45,-1,150,"(37, 4)",,True,NOT MET
+backward,1/120,SC-P01,45,1,150,,,False,MET
+backward,6/120,SC-P01,45,1,150,"(10, 4)","(10, 4)",True,MET
+backward,1/120,SC-P01,70,-1,147,,,False,MET
+backward,6/120,SC-P01,70,-1,144,,,False,MET
+backward,1/120,SC-P01,70,1,147,"(25, 4)",,True,NOT MET
+backward,6/120,SC-P01,70,1,144,"(25, 4)","(25, 4)",True,MET
+backward,1/120,SC-P01,95,-1,141,,,False,MET
+backward,6/120,SC-P01,95,-1,138,"(33, 4)",,True,NOT MET
+backward,1/120,SC-P01,95,1,141,,,False,MET
+backward,6/120,SC-P01,95,1,138,"(42, 4)",,True,NOT MET
+backward,1/120,SC-P01,120,-1,136,,,False,MET
+backward,6/120,SC-P01,120,-1,136,"(45, 4)","(45, 4)",True,MET
+backward,1/120,SC-P01,120,1,136,,,False,MET
+backward,6/120,SC-P01,120,1,136,"(45, 4)","(45, 4)",True,MET
+backward,1/120,SC-P02,20,-1,145,,,False,MET
+backward,6/120,SC-P02,20,-1,145,,,False,MET
+backward,1/120,SC-P02,20,1,145,,,False,MET
+backward,6/120,SC-P02,20,1,145,"(26, 2)","(26, 2)",True,MET
+backward,1/120,SC-P02,45,-1,150,,,False,MET
+backward,6/120,SC-P02,45,-1,150,,,False,MET
+backward,1/120,SC-P02,45,1,150,,,False,MET
+backward,6/120,SC-P02,45,1,150,"(42, 2)",,True,NOT MET
+backward,1/120,SC-P02,70,-1,147,,,False,MET
+backward,6/120,SC-P02,70,-1,144,,,False,MET
+backward,1/120,SC-P02,70,1,147,,,False,MET
+backward,6/120,SC-P02,70,1,144,"(25, 4)","(25, 4)",True,MET
+backward,1/120,SC-P02,95,-1,141,,,False,MET
+backward,6/120,SC-P02,95,-1,138,,,False,MET
+backward,1/120,SC-P02,95,1,141,,,False,MET
+backward,6/120,SC-P02,95,1,138,,,False,MET
+backward,1/120,SC-P02,120,-1,136,,,False,MET
+backward,6/120,SC-P02,120,-1,136,,,False,MET
+backward,1/120,SC-P02,120,1,136,,,False,MET
+backward,6/120,SC-P02,120,1,136,"(45, 4)","(45, 4)",True,MET

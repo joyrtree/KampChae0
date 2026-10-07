@@ -1,0 +1,5 @@
+# B-improvement track — progress (post-freeze exploratory; not gate decisions)
+
+Branch `kampye-b-improve`. Root `STATE.md` and `research/DECISIONS.md` are not updated on this track; this file is the progress record.
+
+- **2026-10-05 — P4 / EXP-018 (audit of B's §E3 threshold procedure and observed within-day normal false alarms): run, uncommitted.** Card frozen before any execution (`research/experiments/EXP-018/card.md`, SHA-256 `678aa56e…` in `card.sha256`); module `src/kamp/exp018_p4_audit.py`; outputs `results/exp018/` (run1/run2/run3 byte-identical, independent recomputation 22/22). A1–A9: PASS 9, MISMATCH 0, NOT VERIFIABLE 0; A10 report-only. Within-day report false alarms of B reproduced: forward 8/176 and 22/176, backward 2/176 and 5/176 (1/120- and 6/120-equivalent). Inputs restricted to normal 0–471 and the abnormal recording; normal test 472–598 not read (test 0/381 quoted). Run record `research/experiments/EXP-018/run_record.md`, report `research/experiments/EXP-018/report.md`. Open: P5 (per-prefix probability, A005) not started — card only on request; nothing committed or pushed.

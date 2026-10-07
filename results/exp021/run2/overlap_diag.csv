@@ -1,0 +1,17 @@
+direction,arm,cap,block,bursts,single_n2,single_n3,single_n4,union,sum_minus_union
+forward,B,0,threshold,44,0,0,0,0,0
+forward,B,0,evaluation,176,0,4,6,8,2
+forward,B,2,threshold,44,1,2,1,2,2
+forward,B,2,evaluation,176,10,16,7,22,11
+forward,B-SEQ,0,threshold,44,0,0,0,0,0
+forward,B-SEQ,0,evaluation,176,0,2,2,2,2
+forward,B-SEQ,2,threshold,44,2,2,2,2,4
+forward,B-SEQ,2,evaluation,176,17,15,9,25,16
+backward,B,0,threshold,44,0,0,0,0,0
+backward,B,0,evaluation,176,0,0,2,2,0
+backward,B,2,threshold,44,1,0,2,2,1
+backward,B,2,evaluation,176,2,0,3,5,0
+backward,B-SEQ,0,threshold,44,0,0,0,0,0
+backward,B-SEQ,0,evaluation,176,0,0,0,0,0
+backward,B-SEQ,2,threshold,44,2,2,2,2,4
+backward,B-SEQ,2,evaluation,176,3,4,7,8,6

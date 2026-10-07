@@ -1,0 +1,22 @@
+{
+  "argv": [
+    "/home/user/KampChae0/src/kamp/exp018_p4_audit.py",
+    "--out",
+    "results/exp018/run1"
+  ],
+  "card_hash_ok_before_after": [
+    true,
+    true
+  ],
+  "card_sha256_after": "678aa56e673872db5699d3eec81a2a830af846b19706953b793108307e33634d",
+  "card_sha256_before": "678aa56e673872db5699d3eec81a2a830af846b19706953b793108307e33634d",
+  "card_sha256_expected": "678aa56e673872db5699d3eec81a2a830af846b19706953b793108307e33634d",
+  "finished_kst": "2026-10-05T16:40:09+09:00",
+  "module_sha256": "012ae4b735a9860fe953e7dd9a752d7233b4e185a076db8ed7ffd8367f077d5d",
+  "numpy": "2.4.4",
+  "pandas": "3.0.2",
+  "platform": "Linux-6.18.44-fc-v70-x86_64-with-glibc2.39",
+  "python": "3.11.15",
+  "started_kst": "2026-10-05T16:40:03+09:00",
+  "wall_seconds": 5.37
+}

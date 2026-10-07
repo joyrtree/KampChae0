@@ -1,0 +1,31 @@
+# EXP-020 V4 compared science files (recorded before the first full run), 2026-10-05T22:40:20+09:00
+# code sha256 e4361b83c332b398a0a69164803dcede677856bc1dac547057dfe0809badb5ac; figures: none produced; run metadata lives in results/exp020/logs/ and is not compared
+V1.csv
+V2.csv
+V2F.csv
+V3.csv
+V5.csv
+V6a.json
+V6b_cases.csv
+V6b_rates.csv
+V7.csv
+verification_status.json
+input_evidence.json
+thresholds.csv
+base_bursts.csv
+single_shot_cases.csv
+single_shot_rates.csv
+seq_bursts.csv
+seq_readouts_k.csv
+seq_readouts_scenario.csv
+real_pairs.csv
+real_pairs_summary.csv
+normal_false_alarms.csv
+crit6a_cells.csv
+crit8_cells.csv
+post_window_all.csv
+gate_diag_base.csv
+gate_diag_replay.csv
+mean_shift_EOF.csv
+criteria.csv
+verdict.json

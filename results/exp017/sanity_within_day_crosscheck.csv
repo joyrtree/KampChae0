@@ -1,0 +1,13 @@
+arm,direction,budget,this_code,g4_readout
+B,forward,1,8,8
+B,forward,6,22,22
+B,backward,1,2,2
+B,backward,6,5,5
+B-LW,forward,1,7,7
+B-LW,forward,6,33,33
+B-LW,backward,1,1,1
+B-LW,backward,6,7,7
+B-DROP2,forward,1,7,7
+B-DROP2,forward,6,16,16
+B-DROP2,backward,1,0,0
+B-DROP2,backward,6,12,12

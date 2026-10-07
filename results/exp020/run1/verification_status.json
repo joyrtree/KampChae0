@@ -1,0 +1,14 @@
+{
+  "V4": "checked separately by --compare (run1 vs run2)",
+  "all_pass": true,
+  "status": {
+    "V1": "PASS",
+    "V2": "PASS",
+    "V2-F": "PASS",
+    "V3": "PASS",
+    "V5": "PASS",
+    "V6a": "PASS",
+    "V6b": "PASS",
+    "V7": "PASS"
+  }
+}

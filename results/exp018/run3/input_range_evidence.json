@@ -1,0 +1,45 @@
+{
+  "burst_472_start_ts_from_manifest_metadata_only": "not read from the signal file",
+  "burst_structure_checks": {
+    "burst_ids_0_to_471": true,
+    "bytes_consumed_lt_file_size": true,
+    "duplicate_is_documented_row_11565": true,
+    "end_ts_equal_manifest": true,
+    "kept_samples_equal_manifest_sum": true,
+    "last_raw_ts_is_burst_471_end": true,
+    "lengths_equal_manifest": true,
+    "start_ts_equal_manifest": true
+  },
+  "bytes_consumed": 944721,
+  "data_rows_read": 15630,
+  "duplicate_rows_dropped": [
+    11565
+  ],
+  "file": "data/raw/press_data_normal.csv",
+  "file_size_bytes": 1211960,
+  "first_row_index": 0,
+  "first_ts": "2022-07-12 00:00:00.019",
+  "kept_samples": 15629,
+  "last_row_index": 15629,
+  "last_ts": "2022-07-12 00:59:45.319",
+  "manifest_rows_kept": 493,
+  "manifest_rows_skipped": 127,
+  "manifest_rows_total": 620,
+  "pass1_columns": "burst_id,recording,burst,start_ts,end_ts,n_samples,split",
+  "reader": "open(buffering=0), 1-byte reads, stop after header + n_rows newlines",
+  "skipped_ids": "normal 472-598",
+  "v_n_rows_per_k": {
+    "2": {
+      "abnormal": 21,
+      "normal": 472
+    },
+    "3": {
+      "abnormal": 21,
+      "normal": 472
+    },
+    "4": {
+      "abnormal": 21,
+      "normal": 472
+    }
+  }
+}

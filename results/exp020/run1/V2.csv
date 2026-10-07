@@ -1,0 +1,15 @@
+item,expected,actual,ok
+within_day_FP_forward_1/120,8/176,8/176,True
+within_day_FP_forward_6/120,22/176,22/176,True
+within_day_FP_backward_1/120,2/176,2/176,True
+within_day_FP_backward_6/120,5/176,5/176,True
+real_detected_1/120,18/21,18/21,True
+real_misses_1/120,"[3, 8, 18]","[3, 8, 18]",True
+real_first_n2_n3_n4_1/120,12/4/2,12/4/2,True
+validation_alarms_1/120,1/120,1/120,True
+frozen_thresholds_round6_1/120,"(22.176443, 85.121091, 82.968981)","(22.176443, 85.121091, 82.968981)",True
+real_detected_6/120,18/21,18/21,True
+real_misses_6/120,"[3, 8, 18]","[3, 8, 18]",True
+real_first_n2_n3_n4_6/120,12/4/2,12/4/2,True
+validation_alarms_6/120,6/120,6/120,True
+frozen_thresholds_round6_6/120,"(20.838233, 74.357844, 71.130379)","(20.838233, 74.357844, 71.130379)",True

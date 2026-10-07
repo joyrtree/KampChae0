@@ -1,0 +1,3 @@
+policy_budget,policy_val_alarms_achieved,TP_of_21,FP_of_381,TN_of_381,distinct_FP_bursts_of_127,distinct_FP_burst_ids,fp_sets_identical_across_folds,fp_counting_note
+1/120 = 0.83%,1/120,18,0,381,0,[],True,"the 3 folds share one fit and one threshold for this arm, so FP_of_381 counts the SAME test bursts three times: FP_of_381 = 3 x distinct_FP_bursts_of_127"
+6/120 = 5.00%,6/120,18,0,381,0,[],True,"the 3 folds share one fit and one threshold for this arm, so FP_of_381 counts the SAME test bursts three times: FP_of_381 = 3 x distinct_FP_bursts_of_127"

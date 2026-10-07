@@ -1,0 +1,5 @@
+direction,nominal_budget,threshold_block_bursts,cap_floor_44b_over_120,cap_formula,achieved_threshold_block_alarms,achieved_le_cap,resolution_1_of_120_pct,resolution_1_of_44_pct,resolution_1_of_176_pct,existing_budget_applied,existing_thr_slice_alarms,match_budget_applied,match_thr_slice_alarms,match_thr_slice_bursts
+forward,1/120,44,0,floor(44*1/120),0,True,0.83330000000000004,2.2726999999999999,0.56820000000000004,0/44 = 0.00%,0/44,True,True,True
+forward,6/120,44,2,floor(44*6/120),2,True,0.83330000000000004,2.2726999999999999,0.56820000000000004,2/44 = 4.55%,2/44,True,True,True
+backward,1/120,44,0,floor(44*1/120),0,True,0.83330000000000004,2.2726999999999999,0.56820000000000004,0/44 = 0.00%,0/44,True,True,True
+backward,6/120,44,2,floor(44*6/120),2,True,0.83330000000000004,2.2726999999999999,0.56820000000000004,2/44 = 4.55%,2/44,True,True,True

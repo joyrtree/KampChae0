@@ -1,0 +1,35 @@
+{
+  "argv": [
+    "/tmp/claude-0/-home-claude/7e4a75f8-b545-571b-bb29-4621f549ed6a/scratchpad/venv_main/lib/python3.11/site-packages/ipykernel_launcher.py",
+    "-f",
+    "/tmp/tmpq3de9429.json",
+    "--HistoryManager.hist_file=:memory:"
+  ],
+  "card_ok_before_after": [
+    true,
+    true
+  ],
+  "card_sha256_after": "6d8c1871d244ab2ebbda694abc216406446fc47e62eb065615b08bb6ab4b519e",
+  "card_sha256_before": "6d8c1871d244ab2ebbda694abc216406446fc47e62eb065615b08bb6ab4b519e",
+  "finished_kst": "2026-10-08T04:53:05+09:00",
+  "mode": "full",
+  "module_sha256": "72fc738188da5e86c5726b2feaadd09999e977dc9f8784d9b1e297366fb59db6",
+  "numpy": "2.4.4",
+  "out": "outputs/sec2_adaptive_center_tracking/run1",
+  "pandas": "3.0.2",
+  "platform": "Linux-6.18.44-fc-v77-x86_64-with-glibc2.39",
+  "python": "3.11.17",
+  "started_kst": "2026-10-08T04:52:33+09:00",
+  "verdict": "KILL",
+  "verification": {
+    "V1": "PASS",
+    "V2": "PASS",
+    "V2-F": "PASS",
+    "V3": "PASS",
+    "V5": "PASS",
+    "V6a": "PASS",
+    "V6b": "PASS",
+    "V7": "PASS"
+  },
+  "wall_seconds": 32.8
+}

@@ -1,0 +1,7 @@
+budget,fold,current_ranks_k2_k3_k4,grid_sizes,cube_alarm_at_current,policy_alarm_at_current,dominated_vectors_searched,dominated_admissible_found,argument_premise_A4_all_coordinates,cube_one_step_trials_agree_with_A4,full_grid_vectors,supp_full_grid_admissible,supp_coordinatewise_maximal_admissible_vectors,supp_current_is_coordinatewise_maximal,supp_note
+1/120,1,"(1, 1, 2)","(116, 116, 116)",1,1,1547439,0,True,True,1560896,4,3,True,normal validation only; no abnormal/synthetic/test performance computed
+1/120,2,"(1, 1, 2)","(116, 116, 116)",1,1,1547439,0,True,True,1560896,4,3,True,normal validation only; no abnormal/synthetic/test performance computed
+1/120,3,"(1, 1, 2)","(116, 116, 116)",1,1,1547439,0,True,True,1560896,4,3,True,normal validation only; no abnormal/synthetic/test performance computed
+6/120,1,"(3, 3, 4)","(116, 116, 116)",6,6,1468547,0,True,True,1560896,106,20,True,normal validation only; no abnormal/synthetic/test performance computed
+6/120,2,"(3, 3, 4)","(116, 116, 116)",6,6,1468547,0,True,True,1560896,106,20,True,normal validation only; no abnormal/synthetic/test performance computed
+6/120,3,"(3, 3, 4)","(116, 116, 116)",6,6,1468547,0,True,True,1560896,106,20,True,normal validation only; no abnormal/synthetic/test performance computed

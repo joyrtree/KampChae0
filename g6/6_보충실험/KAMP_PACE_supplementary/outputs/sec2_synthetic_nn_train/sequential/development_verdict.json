@@ -1,0 +1,22 @@
+{
+  "deployment_recommendation": "retain original G3 B",
+  "scopes": {
+    "forward": {
+      "constraints_pass": false,
+      "provisional_accept": false,
+      "strict_normal_benefit": false
+    },
+    "primary": {
+      "constraints_pass": false,
+      "provisional_accept": false,
+      "strict_normal_benefit": false
+    },
+    "reverse": {
+      "constraints_pass": false,
+      "provisional_accept": false,
+      "strict_normal_benefit": false
+    }
+  },
+  "selection_uses_locked_or_report": false,
+  "verdict": "REJECT"
+}

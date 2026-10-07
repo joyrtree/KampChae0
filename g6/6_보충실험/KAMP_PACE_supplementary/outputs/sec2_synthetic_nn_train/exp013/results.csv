@@ -1,0 +1,7 @@
+run_id,budget,tp,fn,fp,tn,f1,abnormal_exposure,normal_exposure,threshold_alarms,threshold_exposure,first_n2,first_n3,first_n4,no_alarm
+primary_budget1,1,18,3,0,127,0.923076923077,21,127,1,120,12,4,2,3
+primary_budget6,6,18,3,0,127,0.923076923077,21,127,6,120,12,4,2,3
+forward_fit_early_report_late_budget1,1,,,8,168,,,176,0,44,,,,
+forward_fit_early_report_late_budget6,6,,,22,154,,,176,2,44,,,,
+backward_fit_late_report_early_budget1,1,,,2,174,,,176,0,44,,,,
+backward_fit_late_report_early_budget6,6,,,5,171,,,176,2,44,,,,

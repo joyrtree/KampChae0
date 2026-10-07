@@ -1,0 +1,7 @@
+budget,fold,denominator,single_check_k2_count,single_check_k3_count,single_check_k4_count,single_check_k2_ids,single_check_k3_ids,single_check_k4_ids,union_unique_bursts,union_ids,policy_alarm_count,first_alarm_at_k2,first_alarm_at_k3,first_alarm_at_k4,budget_cap,union_le_cap,union_equals_policy,attribution_sums_to_union
+1/120,1,120,0,0,1,[],[],[422],1,[422],1,0,0,1,1,True,True,True
+1/120,2,120,0,0,1,[],[],[422],1,[422],1,0,0,1,1,True,True,True
+1/120,3,120,0,0,1,[],[],[422],1,[422],1,0,0,1,1,True,True,True
+6/120,1,120,2,2,3,"[359, 403]","[367, 453]","[420, 422, 453]",6,"[359, 367, 403, 420, 422, 453]",6,2,2,2,6,True,True,True
+6/120,2,120,2,2,3,"[359, 403]","[367, 453]","[420, 422, 453]",6,"[359, 367, 403, 420, 422, 453]",6,2,2,2,6,True,True,True
+6/120,3,120,2,2,3,"[359, 403]","[367, 453]","[420, 422, 453]",6,"[359, 367, 403, 420, 422, 453]",6,2,2,2,6,True,True,True

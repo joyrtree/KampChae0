@@ -1,0 +1,84 @@
+{
+  "backward": {
+    "M": 167,
+    "excluded_fit_parent_ids": {
+      "equal": true,
+      "n_mine": 9,
+      "n_ref": 9
+    },
+    "excluded_source_parent_ids": {
+      "equal": true,
+      "n_mine": 9,
+      "n_ref": 9
+    },
+    "injection_scales": {
+      "AI0_Vibration": {
+        "bit_exact": true,
+        "mine": 0.03108560345406148,
+        "ref": 0.03108560345406148
+      },
+      "AI1_Vibration": {
+        "bit_exact": true,
+        "mine": 0.04681772848099267,
+        "ref": 0.04681772848099267
+      },
+      "AI2_Current": {
+        "bit_exact": true,
+        "mine": 113.42544949959431,
+        "ref": 113.42544949959431
+      }
+    },
+    "ok": true,
+    "parameter_fit_parent_ids": {
+      "equal": true,
+      "n_mine": 123,
+      "n_ref": 123
+    },
+    "source_parent_ids": {
+      "equal": true,
+      "n_mine": 167,
+      "n_ref": 167
+    }
+  },
+  "forward": {
+    "M": 167,
+    "excluded_fit_parent_ids": {
+      "equal": true,
+      "n_mine": 3,
+      "n_ref": 3
+    },
+    "excluded_source_parent_ids": {
+      "equal": true,
+      "n_mine": 9,
+      "n_ref": 9
+    },
+    "injection_scales": {
+      "AI0_Vibration": {
+        "bit_exact": true,
+        "mine": 0.038467907021625114,
+        "ref": 0.038467907021625114
+      },
+      "AI1_Vibration": {
+        "bit_exact": true,
+        "mine": 0.04202558254058454,
+        "ref": 0.04202558254058454
+      },
+      "AI2_Current": {
+        "bit_exact": true,
+        "mine": 114.07840939179462,
+        "ref": 114.07840939179462
+      }
+    },
+    "ok": true,
+    "parameter_fit_parent_ids": {
+      "equal": true,
+      "n_mine": 129,
+      "n_ref": 129
+    },
+    "source_parent_ids": {
+      "equal": true,
+      "n_mine": 167,
+      "n_ref": 167
+    }
+  }
+}

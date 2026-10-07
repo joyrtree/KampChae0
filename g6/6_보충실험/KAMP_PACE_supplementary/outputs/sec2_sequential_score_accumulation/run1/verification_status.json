@@ -1,0 +1,14 @@
+{
+  "all_pass": true,
+  "determinism": "checked separately by --compare (run1 vs run2)",
+  "independent_recomputation": "outputs/sec2_sequential_score_accumulation/recompute_verdict.py",
+  "status": {
+    "B_MONO_equals_B": "PASS",
+    "B_reference": "PASS",
+    "B_synthetic_cases": "PASS",
+    "b_n_finite_positive": "PASS",
+    "boundary": "PASS",
+    "generator_inputs": "PASS",
+    "prefix_causality": "PASS"
+  }
+}

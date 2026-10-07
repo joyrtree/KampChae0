@@ -1,0 +1,9 @@
+item,per_hour
+cycles per hour (599 normal cycles over the normal record),467.2
+strict nominal budget 1/120,3.9
+caution nominal budget 6/120,23.4
+"strict, same-day forward measured",21.2
+"caution, same-day forward measured",58.4
+ISA-18.2: acceptable average per operator,6.0
+ISA-18.2: manageable maximum per operator,12.0
+EEMUA 191: 144 per day (1 per 10 min),6.0

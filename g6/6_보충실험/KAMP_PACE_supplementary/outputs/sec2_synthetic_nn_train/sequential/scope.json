@@ -1,0 +1,21 @@
+{
+  "evaluation": [
+    286,
+    351
+  ],
+  "fit": [
+    0,
+    219
+  ],
+  "phase": "development",
+  "protocol_hash": "b6baa780bf58a86f571bf19e76bcdb7158cac61b70ca1b3769270312412fa574",
+  "reference": [
+    220,
+    285
+  ],
+  "seconds": 621.305860042572,
+  "threshold": [
+    352,
+    411
+  ]
+}

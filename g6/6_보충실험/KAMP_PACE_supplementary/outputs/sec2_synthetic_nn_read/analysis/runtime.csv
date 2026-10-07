@@ -1,0 +1,12 @@
+mode,cpu_seconds_per_burst_decision,bursts,repeats,note
+SYN-HCAP,3.4441538189e-05,127,20,"scores n=2,3,4 for one burst incl. frame assembly; single process, this machine"
+SYN-HFAIL,3.08020086614e-05,127,20,"scores n=2,3,4 for one burst incl. frame assembly; single process, this machine"
+SYN-HINF,3.13139019685e-05,127,20,"scores n=2,3,4 for one burst incl. frame assembly; single process, this machine"
+SYN-HMORE,3.44287523622e-05,127,20,"scores n=2,3,4 for one burst incl. frame assembly; single process, this machine"
+SYN-HOFF,3.50927051181e-05,127,20,"scores n=2,3,4 for one burst incl. frame assembly; single process, this machine"
+SYN-HSEQ,3.88970283465e-05,127,20,"scores n=2,3,4 for one burst incl. frame assembly; single process, this machine"
+SYN-HSHUFF,4.6029592126e-05,127,20,"scores n=2,3,4 for one burst incl. frame assembly; single process, this machine"
+SYN-OCE,3.26501673228e-05,127,20,"scores n=2,3,4 for one burst incl. frame assembly; single process, this machine"
+SYN-OLFF,3.18255791339e-05,127,20,"scores n=2,3,4 for one burst incl. frame assembly; single process, this machine"
+SYN-OVCE,3.18250787402e-05,127,20,"scores n=2,3,4 for one burst incl. frame assembly; single process, this machine"
+B-MATCHED,2.81787531496e-05,127,20,"scores n=2,3,4 for one burst incl. frame assembly; single process, this machine"

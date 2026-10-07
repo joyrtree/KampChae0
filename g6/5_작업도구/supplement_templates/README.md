@@ -90,7 +90,14 @@ KAMP_PACE_supplementary/
 
 ## 5. 재현성
 
-{{VERIFICATION}}
+| 확인 | 결과 |
+|---|---|
+| ① 비교 실험 재실행 (이 패키지를 새로 만들어 `RUN_PART1_comparisons.ipynb` 실행) | 개발 저장소 결과 108개 파일과 대조: 104개 바이트 동일, 3개(공분산 축소 실험 표)는 부동소수점 마지막 자리만 다름(최대 4×10⁻¹² 수준, 판정·경보 수 동일 — 이름을 바꾸지 않은 원래 코드도 같은 환경에서 같은 값), 1개는 실행 시각 기록 |
+| ② 합성 이상 학습 신경망 | `outputs/sec2_synthetic_nn_train/`·`sec2_synthetic_nn_read/`는 개발 저장소 실행 결과를 이름만 바꿔 담은 것(이 패키지에서 다시 학습하지 않음, 약 30분). 그 실행은 원래 등록 실행과 허용오차(rtol 1e-6) 안에서 일치: 학습 56/56, 판독 16/16 파일(`records/synthetic_nn_*reference_check.json`) |
+| 보고서 수치 대조 | 58/58 일치 (`outputs/report_numbers_supplementary.csv`) |
+| 독립 재계산 | 프로젝트 코드 없이 다시 구현한 운영점 재계산 22/22, 적응형 기준·시점 결합 판정 재계산 일치 |
+
+이름 바꾸기와 대조는 개발 저장소의 `g6/5_작업도구/build_supplement.py`(고정 치환표, 분석 로직 수정 없음)와 `verify_supplement.py`로 합니다.
 
 ## 6. 해석 범위
 

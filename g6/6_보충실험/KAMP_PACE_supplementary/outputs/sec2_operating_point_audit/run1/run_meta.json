@@ -1,0 +1,23 @@
+{
+  "argv": [
+    "/tmp/claude-0/-home-claude/7e4a75f8-b545-571b-bb29-4621f549ed6a/scratchpad/venv_main/lib/python3.11/site-packages/ipykernel_launcher.py",
+    "-f",
+    "/tmp/tmpq3de9429.json",
+    "--HistoryManager.hist_file=:memory:"
+  ],
+  "card_hash_ok_before_after": [
+    true,
+    true
+  ],
+  "card_sha256_after": "678aa56e673872db5699d3eec81a2a830af846b19706953b793108307e33634d",
+  "card_sha256_before": "678aa56e673872db5699d3eec81a2a830af846b19706953b793108307e33634d",
+  "card_sha256_expected": "678aa56e673872db5699d3eec81a2a830af846b19706953b793108307e33634d",
+  "finished_kst": "2026-10-08T04:52:31+09:00",
+  "module_sha256": "5decc6f806e04df7b4b19ba2f44beb9b1077d6245f7b86ad586300ae1406ab4a",
+  "numpy": "2.4.4",
+  "pandas": "3.0.2",
+  "platform": "Linux-6.18.44-fc-v77-x86_64-with-glibc2.39",
+  "python": "3.11.17",
+  "started_kst": "2026-10-08T04:52:28+09:00",
+  "wall_seconds": 2.81
+}

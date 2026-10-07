@@ -1,0 +1,34 @@
+{
+  "argv": [
+    "/tmp/claude-0/-home-claude/7e4a75f8-b545-571b-bb29-4621f549ed6a/scratchpad/venv_main/lib/python3.11/site-packages/ipykernel_launcher.py",
+    "-f",
+    "/tmp/tmpq3de9429.json",
+    "--HistoryManager.hist_file=:memory:"
+  ],
+  "card_ok_before_after": [
+    true,
+    true
+  ],
+  "card_sha256_after": "9d16fa0228cde768a9f52fa15107f5096125ebc88dd854b9379c56d5944b70ba",
+  "card_sha256_before": "9d16fa0228cde768a9f52fa15107f5096125ebc88dd854b9379c56d5944b70ba",
+  "finished_kst": "2026-10-08T04:53:30+09:00",
+  "mode": "full",
+  "module_sha256": "d43535ca4861aac6bc9254bd3a72b4af8e2a54b94f982602e39c93ea599a6572",
+  "numpy": "2.4.4",
+  "out": "outputs/sec2_sequential_score_accumulation/run1",
+  "pandas": "3.0.2",
+  "platform": "Linux-6.18.44-fc-v77-x86_64-with-glibc2.39",
+  "python": "3.11.17",
+  "started_kst": "2026-10-08T04:53:14+09:00",
+  "verdict": "KILL",
+  "verification": {
+    "B_MONO_equals_B": "PASS",
+    "B_reference": "PASS",
+    "B_synthetic_cases": "PASS",
+    "b_n_finite_positive": "PASS",
+    "boundary": "PASS",
+    "generator_inputs": "PASS",
+    "prefix_causality": "PASS"
+  },
+  "wall_seconds": 15.9
+}

@@ -1,0 +1,9 @@
+view,group,bursts,value,unit
+"train 0-351, PACE score at 0.3 s (n=4), in-sample fit",split_back,20,11.97,median Mahalanobis score
+"train 0-351, PACE score at 0.3 s (n=4), in-sample fit",regular,303,12.52,median Mahalanobis score
+"same-day forward control (report 176-351), budget 1/120",split_back,11,1,alarmed bursts
+"same-day forward control (report 176-351), budget 1/120",regular,154,7,alarmed bursts
+"same-day forward control (report 176-351), budget 6/120",split_back,11,1,alarmed bursts
+"same-day forward control (report 176-351), budget 6/120",regular,154,21,alarmed bursts
+"validation 352-471, budget 1/120",irregular (split or after missing cycle),9,0,alarmed bursts
+"validation 352-471, budget 6/120",irregular (split or after missing cycle),9,0,alarmed bursts

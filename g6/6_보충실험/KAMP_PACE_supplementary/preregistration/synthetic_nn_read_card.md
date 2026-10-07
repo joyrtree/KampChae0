@@ -1,0 +1,11 @@
+# EXP-016 — fixed-candidate G5 read
+
+Prospective card: configurations/source/weights and development interpretations are frozen before any new candidate locked/real-report score read. Execution authorization: research/g4/EXECUTION_SCOPE_2026-10-01.md. Original EXP015 alarm-first failure and later user loss-first priority remain separate; neither can be rescued by selecting a G5 winner.
+
+All10 stochastic source/head modes, seeds0/1/2, and matched B are evaluated without training. The H* final detectors have no teacher at inference. Locked synthetic parents412–471 use thresholds fit ONLY on actual normals352–411 (all60, caps0/3 corresponding to nominal1/6 per120); these parents cannot also fit locked thresholds. Retrospective supplied-real evaluation uses original normal352–471 calibration (all120, caps1/6), normal472–598 (all127) and abnormal0–20 (all21 bursts from ONE recording). Prefixes2/3/4, n4 primary, strict inequalities and existing sequential policy remain fixed.
+
+Record each seed, achieved calibration cap, per-cell parent-weighted sensitivity, onset-absent alarms, P03 assumed-normal stress alarms, held-family P04, paired fixes/regressions, normal BCE/Brier with common finite-score denominators, and retrospective TP/FP/FN/TN/F1/first-alarm distribution. No synthetic sibling is an independent observed failure. Sigmoids are weighted synthetic-objective outputs, not validated manufacturing-health probabilities. Original G3 B/Platt target remains separate and untouched.
+
+The supplied-real blocks were already consumed in earlier research: this is retrospective characterization, not independent confirmation. Actual fault onset is unavailable; n2/.1s, n3/.2s, n4/.3s are burst observation times, not proven physical lead time. No generator's realism is certified by its label. Frozen manifest includes actual source/data/config/card dependencies and exact model/verdict hashes. Check these hashes before read.
+
+No model/threshold/generator/severity/hyperparameter selection after this read. If original acceptance fails, retain that failure. The later loss-first preference is reported explicitly as post-observation; favorable retrospective outcomes do not supply novelty or override failed development prerequisites. Reproduction may regenerate frozen outputs, with no new tuning/selection.

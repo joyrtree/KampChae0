@@ -1,0 +1,5 @@
+arm,verdict
+I3_ON_annihilator,"KILL (K1 True, K2 False, K3a False, K3b False)"
+I3_rival_raw4_current,"KILL (K1 True, K2 False, K3a False, K3b False)"
+I5_ON_jackknife_min,"KILL (K1 False, K2 False, K3a False, K3b False)"
+I5_rival_drop_sample1,"KILL (K1 False, K2 False, K3a False, K3b False)"

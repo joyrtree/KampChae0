@@ -1,0 +1,94 @@
+{
+  "retrieved_date": "2026-10-01",
+  "sources": [
+    {
+      "name": "LfF",
+      "repository": "alinlab/LfF",
+      "commit": "e66796ec117ea52d2e44176055b7ef7959680a1b",
+      "license": "no_license_file_in_pinned_tree",
+      "files": [
+        {
+          "path": "module/mlp.py",
+          "git_blob_sha": "143ad8319cd36a4a62414d0edf719eeb4e66da6e",
+          "bytes": 649
+        },
+        {
+          "path": "module/loss.py",
+          "git_blob_sha": "b15df24c1cbb2a1f104301f65d4680fba0cd0ca0",
+          "bytes": 744
+        },
+        {
+          "path": "util.py",
+          "git_blob_sha": "5f334c75d50f9513b1b41ad1c1305bbdb4867ac1",
+          "bytes": 1414
+        },
+        {
+          "path": "train.py",
+          "git_blob_sha": "be1821576cf9e82da4e40c938bdf6025859b69f2",
+          "bytes": 10775
+        },
+        {
+          "path": "README.md",
+          "git_blob_sha": "155d9240b4ba7446fe62b691acbf3f3239a25efa",
+          "bytes": 819
+        }
+      ]
+    },
+    {
+      "name": "CAPMix",
+      "repository": "alsike22/CAPMix",
+      "commit": "5bac9060042ca35bdef5427267deeaea127ded38",
+      "license": "no_license_file_in_pinned_tree",
+      "files": [
+        {
+          "path": "models/CAPMix/network/model_hidden_mix.py",
+          "git_blob_sha": "c3dacf847414359596289c4da0466562e40f9e49",
+          "bytes": 3707
+        },
+        {
+          "path": "dataloader/dataset.py",
+          "git_blob_sha": "11b2b92e0f4cd071dd5e9fb2d42ec3807eecfc39",
+          "bytes": 7403
+        },
+        {
+          "path": "models/CAPMix/trainer/trainer_hidden_mix.py",
+          "git_blob_sha": "4de27cb850062ad38533033ad864aeada6a7f66b",
+          "bytes": 9886
+        },
+        {
+          "path": "README.md",
+          "git_blob_sha": "9d1a99c497e6303ec4c39e5ac5df257e95b59570",
+          "bytes": 3054
+        }
+      ]
+    },
+    {
+      "name": "IMPACT",
+      "repository": "mala-lab/IMPACT",
+      "commit": "6379f43e9719a79ac982b7b31363e75bfbcae340",
+      "license": "Apache-2.0",
+      "files": [
+        {
+          "path": "model/impact.py",
+          "git_blob_sha": "8f672833896df501a2fff73862f488fda0c1715c",
+          "bytes": 15328
+        },
+        {
+          "path": "model/network.py",
+          "git_blob_sha": "f2473c914a42fd20bc1c587509959ac4802ab72c",
+          "bytes": 6693
+        },
+        {
+          "path": "LICENSE",
+          "git_blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "bytes": 11357
+        },
+        {
+          "path": "README.md",
+          "git_blob_sha": "e507124794f270ba1905ad49a34ae71d8d7afbab",
+          "bytes": 1970
+        }
+      ]
+    }
+  ]
+}

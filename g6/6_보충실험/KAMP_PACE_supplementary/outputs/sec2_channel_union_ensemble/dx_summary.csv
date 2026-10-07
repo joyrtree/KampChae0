@@ -1,0 +1,14 @@
+check,set,budget,value
+DX-1,validation (frozen fit),1/120,union val alarms 1/120: [453] via ['AI0_Vibration+AI1_Vibration']
+DX-1,validation (frozen fit),6/120,"union val alarms 6/120: [383, 386, 403, 437, 449, 453] via ['AI0_Vibration', 'AI0_Vibration', 'AI0_Vibration', 'AI0_Vibration', 'AI0_Vibration', 'AI0_Vibration']"
+DX-1,abnormal selection reads,1/120,"TP B 18/21, union 18/21; non-target late earlier 3/5 [2, 4, 19]; later-or-lost 0 []; lost []; in-sample 3/8/18 union first_k [nan, nan, nan]"
+DX-1,within-day forward report 176-351,1/120,"B 8/176, union 26/176 (threshold slice 0/44)"
+DX-1,abnormal selection reads,6/120,"TP B 18/21, union 18/21; non-target late earlier 3/5 [2, 4, 19]; later-or-lost 0 []; lost []; in-sample 3/8/18 union first_k [nan, nan, nan]"
+DX-1,within-day forward report 176-351,6/120,"B 22/176, union 34/176 (threshold slice 2/44)"
+DX-2,validation B 6/120,,"HIGH-current terciles {'T1_low': (1, 11), 'T2_mid': (4, 19), 'T3_high': (1, 16)}; top/bottom ratio 0.6875"
+DX-2,within-day forward B 2/44,,"HIGH-current terciles {'T1_low': (3, 22), 'T2_mid': (7, 15), 'T3_high': (7, 17)}; top/bottom ratio 3.019607843137255"
+DX-2,tercile edges (train HIGH-current),,"[0.9528, 1.1526] from 111 bursts"
+DX-3,HIGH-current train bursts,,"n early 40, late 38; ratios {'mean': 1.051, 'sd': 1.135, 'min': 1.016, 'max': 1.093, 'mad1': 1.125}; >=1.25: 0/5"
+DX-0 (in-sample),A003,,1/21 statistics beyond all validation: ['r1_AI2_Current_n4']
+DX-0 (in-sample),A008,,"3/21 statistics beyond all validation: ['AI1_Vibration__mean', 'AI1_Vibration__max', 'AI1_Vibration__mad1']"
+DX-0 (in-sample),A018,,1/21 statistics beyond all validation: ['AI1_Vibration__min']

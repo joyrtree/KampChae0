@@ -1,0 +1,77 @@
+{
+  "1/120": {
+    "abnormal_detected": 18,
+    "first_alarm_by_burst_match": true,
+    "first_alarm_counts": {
+      "2": 12,
+      "3": 4,
+      "4": 2
+    },
+    "missed": [
+      3,
+      8,
+      18
+    ],
+    "thresholds": {
+      "2": 22.176442582166732,
+      "3": 85.12109098661794,
+      "4": 82.96898140939594
+    },
+    "thresholds_match_rtol1e-9": true,
+    "val_alarms": 1
+  },
+  "6/120": {
+    "abnormal_detected": 18,
+    "first_alarm_by_burst_match": true,
+    "first_alarm_counts": {
+      "2": 12,
+      "3": 4,
+      "4": 2
+    },
+    "missed": [
+      3,
+      8,
+      18
+    ],
+    "thresholds": {
+      "2": 20.838233403690626,
+      "3": 74.35784447004059,
+      "4": 71.13037928912556
+    },
+    "thresholds_match_rtol1e-9": true,
+    "val_alarms": 6
+  },
+  "all_checks_pass": true,
+  "method": "own canonicalization/dedup/burst split/features/Mahalanobis(pinv)/shared-q+N->2 descent/policy; no kamp pipeline function used except the restricted byte reader",
+  "n_checks": 22,
+  "scores_abnormal_n2_rtol1e-9": true,
+  "scores_abnormal_n3_rtol1e-9": true,
+  "scores_abnormal_n4_rtol1e-9": true,
+  "scores_normal_n2_rtol1e-9": true,
+  "scores_normal_n3_rtol1e-9": true,
+  "scores_normal_n4_rtol1e-9": true,
+  "within_day_backward_1/120": {
+    "cap": 0,
+    "match_audit": true,
+    "report_alarms": "2/176",
+    "threshold_block_alarms": "0/44"
+  },
+  "within_day_backward_6/120": {
+    "cap": 2,
+    "match_audit": true,
+    "report_alarms": "5/176",
+    "threshold_block_alarms": "2/44"
+  },
+  "within_day_forward_1/120": {
+    "cap": 0,
+    "match_audit": true,
+    "report_alarms": "8/176",
+    "threshold_block_alarms": "0/44"
+  },
+  "within_day_forward_6/120": {
+    "cap": 2,
+    "match_audit": true,
+    "report_alarms": "22/176",
+    "threshold_block_alarms": "2/44"
+  }
+}

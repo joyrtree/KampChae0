@@ -1,0 +1,309 @@
+mode,budget,cell,severity,alarm_rate_seed_mean,alarm_rate_seed_min,alarm_rate_seed_max,alarms_per_seed,meaning
+B-MATCHED,1/120,P01 current shift onset1,0.25,0.0508474576271,0.0508474576271,0.0508474576271,6/118,parent-mean detection rate at n=4
+B-MATCHED,1/120,P01 current shift onset1,0.5,0.0508474576271,0.0508474576271,0.0508474576271,6/118,parent-mean detection rate at n=4
+B-MATCHED,1/120,P01 current shift onset1,1,0.0508474576271,0.0508474576271,0.0508474576271,6/118,parent-mean detection rate at n=4
+B-MATCHED,1/120,P01 current shift onset1,2,0.0677966101695,0.0677966101695,0.0677966101695,8/118,parent-mean detection rate at n=4
+B-MATCHED,6/120,P01 current shift onset1,0.25,0.0932203389831,0.0932203389831,0.0932203389831,11/118,parent-mean detection rate at n=4
+B-MATCHED,6/120,P01 current shift onset1,0.5,0.0932203389831,0.0932203389831,0.0932203389831,11/118,parent-mean detection rate at n=4
+B-MATCHED,6/120,P01 current shift onset1,1,0.110169491525,0.110169491525,0.110169491525,13/118,parent-mean detection rate at n=4
+B-MATCHED,6/120,P01 current shift onset1,2,0.322033898305,0.322033898305,0.322033898305,38/118,parent-mean detection rate at n=4
+SYN-HCAP,1/120,P01 current shift onset1,0.25,0.0706214689264,0.0423728813559,0.110169491525,13/118/7/118/5/118,parent-mean detection rate at n=4
+SYN-HCAP,1/120,P01 current shift onset1,0.5,0.107344632768,0.0847457627119,0.135593220339,16/118/10/118/12/118,parent-mean detection rate at n=4
+SYN-HCAP,1/120,P01 current shift onset1,1,0.274011299435,0.254237288136,0.305084745763,31/118/36/118/30/118,parent-mean detection rate at n=4
+SYN-HCAP,1/120,P01 current shift onset1,2,0.584745762712,0.550847457627,0.635593220339,65/118/67/118/75/118,parent-mean detection rate at n=4
+SYN-HCAP,6/120,P01 current shift onset1,0.25,0.135593220339,0.110169491525,0.186440677966,22/118/13/118/13/118,parent-mean detection rate at n=4
+SYN-HCAP,6/120,P01 current shift onset1,0.5,0.220338983051,0.169491525424,0.296610169492,35/118/20/118/23/118,parent-mean detection rate at n=4
+SYN-HCAP,6/120,P01 current shift onset1,1,0.420903954802,0.35593220339,0.466101694915,55/118/52/118/42/118,parent-mean detection rate at n=4
+SYN-HCAP,6/120,P01 current shift onset1,2,0.714689265537,0.686440677966,0.762711864407,90/118/82/118/81/118,parent-mean detection rate at n=4
+SYN-HFAIL,1/120,P01 current shift onset1,0.25,0.0649717514124,0.0423728813559,0.0932203389831,11/118/7/118/5/118,parent-mean detection rate at n=4
+SYN-HFAIL,1/120,P01 current shift onset1,0.5,0.107344632768,0.0847457627119,0.14406779661,17/118/10/118/11/118,parent-mean detection rate at n=4
+SYN-HFAIL,1/120,P01 current shift onset1,1,0.251412429379,0.194915254237,0.305084745763,30/118/36/118/23/118,parent-mean detection rate at n=4
+SYN-HFAIL,1/120,P01 current shift onset1,2,0.564971751412,0.559322033898,0.567796610169,67/118/66/118/67/118,parent-mean detection rate at n=4
+SYN-HFAIL,6/120,P01 current shift onset1,0.25,0.138418079096,0.0932203389831,0.203389830508,24/118/11/118/14/118,parent-mean detection rate at n=4
+SYN-HFAIL,6/120,P01 current shift onset1,0.5,0.217514124294,0.161016949153,0.305084745763,36/118/19/118/22/118,parent-mean detection rate at n=4
+SYN-HFAIL,6/120,P01 current shift onset1,1,0.409604519774,0.35593220339,0.466101694915,55/118/48/118/42/118,parent-mean detection rate at n=4
+SYN-HFAIL,6/120,P01 current shift onset1,2,0.706214689266,0.669491525424,0.762711864407,90/118/79/118/81/118,parent-mean detection rate at n=4
+SYN-HINF,1/120,P01 current shift onset1,0.25,0.0706214689266,0.0423728813559,0.0847457627119,10/118/5/118/10/118,parent-mean detection rate at n=4
+SYN-HINF,1/120,P01 current shift onset1,0.5,0.104519774011,0.0932203389831,0.127118644068,11/118/11/118/15/118,parent-mean detection rate at n=4
+SYN-HINF,1/120,P01 current shift onset1,1,0.290960451977,0.262711864407,0.338983050847,32/118/40/118/31/118,parent-mean detection rate at n=4
+SYN-HINF,1/120,P01 current shift onset1,2,0.612994350283,0.542372881356,0.669491525424,64/118/74/118/79/118,parent-mean detection rate at n=4
+SYN-HINF,6/120,P01 current shift onset1,0.25,0.155367231639,0.0762711864407,0.271186440678,32/118/9/118/14/118,parent-mean detection rate at n=4
+SYN-HINF,6/120,P01 current shift onset1,0.5,0.245762711864,0.152542372881,0.381355932203,45/118/18/118/24/118,parent-mean detection rate at n=4
+SYN-HINF,6/120,P01 current shift onset1,1,0.446327683616,0.398305084746,0.508474576271,60/118/51/118/47/118,parent-mean detection rate at n=4
+SYN-HINF,6/120,P01 current shift onset1,2,0.723163841808,0.669491525424,0.78813559322,93/118/79/118/84/118,parent-mean detection rate at n=4
+SYN-HMORE,1/120,P01 current shift onset1,0.25,0.0706214689266,0.0423728813559,0.0847457627119,10/118/5/118/10/118,parent-mean detection rate at n=4
+SYN-HMORE,1/120,P01 current shift onset1,0.5,0.112994350282,0.0932203389831,0.135593220339,11/118/13/118/16/118,parent-mean detection rate at n=4
+SYN-HMORE,1/120,P01 current shift onset1,1,0.290960451978,0.254237288136,0.347457627119,32/118/41/118/30/118,parent-mean detection rate at n=4
+SYN-HMORE,1/120,P01 current shift onset1,2,0.59604519774,0.525423728814,0.635593220339,62/118/75/118/74/118,parent-mean detection rate at n=4
+SYN-HMORE,6/120,P01 current shift onset1,0.25,0.189265536723,0.0847457627119,0.330508474576,39/118/10/118/18/118,parent-mean detection rate at n=4
+SYN-HMORE,6/120,P01 current shift onset1,0.5,0.25988700565,0.169491525424,0.398305084746,47/118/20/118/25/118,parent-mean detection rate at n=4
+SYN-HMORE,6/120,P01 current shift onset1,1,0.460451977401,0.415254237288,0.525423728814,62/118/52/118/49/118,parent-mean detection rate at n=4
+SYN-HMORE,6/120,P01 current shift onset1,2,0.74011299435,0.686440677966,0.805084745763,95/118/81/118/86/118,parent-mean detection rate at n=4
+SYN-HOFF,1/120,P01 current shift onset1,0.25,0.0734463276835,0.0423728813559,0.101694915254,12/118/9/118/5/118,parent-mean detection rate at n=4
+SYN-HOFF,1/120,P01 current shift onset1,0.5,0.118644067797,0.0847457627119,0.169491525424,20/118/10/118/12/118,parent-mean detection rate at n=4
+SYN-HOFF,1/120,P01 current shift onset1,1,0.296610169492,0.254237288136,0.338983050847,35/118/40/118/30/118,parent-mean detection rate at n=4
+SYN-HOFF,1/120,P01 current shift onset1,2,0.59604519774,0.567796610169,0.635593220339,67/118/69/118/75/118,parent-mean detection rate at n=4
+SYN-HOFF,6/120,P01 current shift onset1,0.25,0.149717514124,0.101694915254,0.220338983051,26/118/15/118/12/118,parent-mean detection rate at n=4
+SYN-HOFF,6/120,P01 current shift onset1,0.5,0.237288135593,0.186440677966,0.322033898305,38/118/24/118/22/118,parent-mean detection rate at n=4
+SYN-HOFF,6/120,P01 current shift onset1,1,0.446327683616,0.35593220339,0.5,59/118/57/118/42/118,parent-mean detection rate at n=4
+SYN-HOFF,6/120,P01 current shift onset1,2,0.737288135593,0.703389830508,0.796610169492,94/118/84/118/83/118,parent-mean detection rate at n=4
+SYN-HSEQ,1/120,P01 current shift onset1,0.25,0.0790960451977,0.0423728813559,0.101694915254,12/118/5/118/11/118,parent-mean detection rate at n=4
+SYN-HSEQ,1/120,P01 current shift onset1,0.5,0.107344632768,0.0932203389831,0.127118644068,11/118/12/118/15/118,parent-mean detection rate at n=4
+SYN-HSEQ,1/120,P01 current shift onset1,1,0.302259887006,0.262711864407,0.364406779661,33/118/43/118/31/118,parent-mean detection rate at n=4
+SYN-HSEQ,1/120,P01 current shift onset1,2,0.612994350282,0.550847457627,0.652542372881,65/118/75/118/77/118,parent-mean detection rate at n=4
+SYN-HSEQ,6/120,P01 current shift onset1,0.25,0.166666666667,0.0762711864407,0.296610169492,35/118/9/118/15/118,parent-mean detection rate at n=4
+SYN-HSEQ,6/120,P01 current shift onset1,0.5,0.254237288136,0.161016949153,0.406779661017,48/118/19/118/23/118,parent-mean detection rate at n=4
+SYN-HSEQ,6/120,P01 current shift onset1,1,0.454802259887,0.398305084746,0.533898305085,63/118/51/118/47/118,parent-mean detection rate at n=4
+SYN-HSEQ,6/120,P01 current shift onset1,2,0.734463276836,0.677966101695,0.805084745763,95/118/80/118/85/118,parent-mean detection rate at n=4
+SYN-HSHUFF,1/120,P01 current shift onset1,0.25,0.0677966101693,0.0423728813559,0.110169491525,13/118/6/118/5/118,parent-mean detection rate at n=4
+SYN-HSHUFF,1/120,P01 current shift onset1,0.5,0.107344632768,0.0847457627119,0.135593220339,16/118/10/118/12/118,parent-mean detection rate at n=4
+SYN-HSHUFF,1/120,P01 current shift onset1,1,0.274011299435,0.254237288136,0.305084745763,30/118/36/118/31/118,parent-mean detection rate at n=4
+SYN-HSHUFF,1/120,P01 current shift onset1,2,0.584745762712,0.550847457627,0.635593220339,65/118/67/118/75/118,parent-mean detection rate at n=4
+SYN-HSHUFF,6/120,P01 current shift onset1,0.25,0.132768361582,0.101694915254,0.186440677966,22/118/13/118/12/118,parent-mean detection rate at n=4
+SYN-HSHUFF,6/120,P01 current shift onset1,0.5,0.220338983051,0.169491525424,0.296610169492,35/118/20/118/23/118,parent-mean detection rate at n=4
+SYN-HSHUFF,6/120,P01 current shift onset1,1,0.418079096045,0.338983050847,0.474576271186,56/118/52/118/40/118,parent-mean detection rate at n=4
+SYN-HSHUFF,6/120,P01 current shift onset1,2,0.714689265537,0.686440677966,0.762711864407,90/118/82/118/81/118,parent-mean detection rate at n=4
+SYN-OCE,1/120,P01 current shift onset1,0.25,0.0790960451977,0.0677966101695,0.101694915254,12/118/8/118/8/118,parent-mean detection rate at n=4
+SYN-OCE,1/120,P01 current shift onset1,0.5,0.135593220339,0.127118644068,0.14406779661,17/118/15/118/16/118,parent-mean detection rate at n=4
+SYN-OCE,1/120,P01 current shift onset1,1,0.322033898305,0.279661016949,0.389830508475,33/118/46/118/35/118,parent-mean detection rate at n=4
+SYN-OCE,1/120,P01 current shift onset1,2,0.66384180791,0.627118644068,0.686440677966,74/118/81/118/80/118,parent-mean detection rate at n=4
+SYN-OCE,6/120,P01 current shift onset1,0.25,0.158192090395,0.0932203389831,0.245762711864,29/118/11/118/16/118,parent-mean detection rate at n=4
+SYN-OCE,6/120,P01 current shift onset1,0.5,0.234463276836,0.14406779661,0.35593220339,42/118/17/118/24/118,parent-mean detection rate at n=4
+SYN-OCE,6/120,P01 current shift onset1,1,0.429378531074,0.35593220339,0.525423728814,62/118/48/118/42/118,parent-mean detection rate at n=4
+SYN-OCE,6/120,P01 current shift onset1,2,0.748587570622,0.71186440678,0.805084745763,95/118/86/118/84/118,parent-mean detection rate at n=4
+SYN-OLFF,1/120,P01 current shift onset1,0.25,0.0508474576271,0.00847457627119,0.0932203389831,6/118/11/118/1/118,parent-mean detection rate at n=4
+SYN-OLFF,1/120,P01 current shift onset1,0.5,0.0762711864407,0.0593220338983,0.0932203389831,11/118/7/118/9/118,parent-mean detection rate at n=4
+SYN-OLFF,1/120,P01 current shift onset1,1,0.11581920904,0.0932203389831,0.135593220339,14/118/16/118/11/118,parent-mean detection rate at n=4
+SYN-OLFF,1/120,P01 current shift onset1,2,0.138418079096,0.0423728813559,0.254237288136,14/118/30/118/5/118,parent-mean detection rate at n=4
+SYN-OLFF,6/120,P01 current shift onset1,0.25,0.124293785311,0.0762711864407,0.177966101695,14/118/21/118/9/118,parent-mean detection rate at n=4
+SYN-OLFF,6/120,P01 current shift onset1,0.5,0.183615819209,0.161016949153,0.21186440678,19/118/25/118/21/118,parent-mean detection rate at n=4
+SYN-OLFF,6/120,P01 current shift onset1,1,0.206214689265,0.194915254237,0.220338983051,26/118/24/118/23/118,parent-mean detection rate at n=4
+SYN-OLFF,6/120,P01 current shift onset1,2,0.194915254237,0.127118644068,0.28813559322,20/118/34/118/15/118,parent-mean detection rate at n=4
+SYN-OVCE,1/120,P01 current shift onset1,0.25,0.0762711864407,0.0593220338983,0.0932203389831,11/118/9/118/7/118,parent-mean detection rate at n=4
+SYN-OVCE,1/120,P01 current shift onset1,0.5,0.112994350282,0.0762711864407,0.152542372881,18/118/13/118/9/118,parent-mean detection rate at n=4
+SYN-OVCE,1/120,P01 current shift onset1,1,0.30790960452,0.237288135593,0.415254237288,32/118/49/118/28/118,parent-mean detection rate at n=4
+SYN-OVCE,1/120,P01 current shift onset1,2,0.612994350282,0.584745762712,0.652542372881,69/118/77/118/71/118,parent-mean detection rate at n=4
+SYN-OVCE,6/120,P01 current shift onset1,0.25,0.141242937853,0.0847457627119,0.228813559322,27/118/13/118/10/118,parent-mean detection rate at n=4
+SYN-OVCE,6/120,P01 current shift onset1,0.5,0.21186440678,0.14406779661,0.322033898305,38/118/20/118/17/118,parent-mean detection rate at n=4
+SYN-OVCE,6/120,P01 current shift onset1,1,0.443502824858,0.338983050847,0.516949152542,61/118/56/118/40/118,parent-mean detection rate at n=4
+SYN-OVCE,6/120,P01 current shift onset1,2,0.711864406779,0.652542372881,0.779661016949,92/118/83/118/77/118,parent-mean detection rate at n=4
+B-MATCHED,1/120,P02 vibration-1 shift onset1,0.25,0.0508474576271,0.0508474576271,0.0508474576271,6/118,parent-mean detection rate at n=4
+B-MATCHED,1/120,P02 vibration-1 shift onset1,0.5,0.0508474576271,0.0508474576271,0.0508474576271,6/118,parent-mean detection rate at n=4
+B-MATCHED,1/120,P02 vibration-1 shift onset1,1,0.0508474576271,0.0508474576271,0.0508474576271,6/118,parent-mean detection rate at n=4
+B-MATCHED,1/120,P02 vibration-1 shift onset1,2,0.0508474576271,0.0508474576271,0.0508474576271,6/118,parent-mean detection rate at n=4
+B-MATCHED,6/120,P02 vibration-1 shift onset1,0.25,0.101694915254,0.101694915254,0.101694915254,12/118,parent-mean detection rate at n=4
+B-MATCHED,6/120,P02 vibration-1 shift onset1,0.5,0.101694915254,0.101694915254,0.101694915254,12/118,parent-mean detection rate at n=4
+B-MATCHED,6/120,P02 vibration-1 shift onset1,1,0.110169491525,0.110169491525,0.110169491525,13/118,parent-mean detection rate at n=4
+B-MATCHED,6/120,P02 vibration-1 shift onset1,2,0.118644067797,0.118644067797,0.118644067797,14/118,parent-mean detection rate at n=4
+SYN-HCAP,1/120,P02 vibration-1 shift onset1,0.25,0.0564971751412,0.0254237288136,0.101694915254,12/118/5/118/3/118,parent-mean detection rate at n=4
+SYN-HCAP,1/120,P02 vibration-1 shift onset1,0.5,0.0508474576271,0.0338983050847,0.0847457627119,10/118/4/118/4/118,parent-mean detection rate at n=4
+SYN-HCAP,1/120,P02 vibration-1 shift onset1,1,0.0762711864407,0.0593220338983,0.0932203389831,11/118/9/118/7/118,parent-mean detection rate at n=4
+SYN-HCAP,1/120,P02 vibration-1 shift onset1,2,0.316384180791,0.279661016949,0.381355932203,33/118/34/118/45/118,parent-mean detection rate at n=4
+SYN-HCAP,6/120,P02 vibration-1 shift onset1,0.25,0.121468926554,0.0593220338983,0.220338983051,26/118/10/118/7/118,parent-mean detection rate at n=4
+SYN-HCAP,6/120,P02 vibration-1 shift onset1,0.5,0.141242937853,0.101694915254,0.21186440678,25/118/13/118/12/118,parent-mean detection rate at n=4
+SYN-HCAP,6/120,P02 vibration-1 shift onset1,1,0.200564971752,0.135593220339,0.296610169492,35/118/16/118/20/118,parent-mean detection rate at n=4
+SYN-HCAP,6/120,P02 vibration-1 shift onset1,2,0.474576271186,0.406779661017,0.567796610169,67/118/48/118/53/118,parent-mean detection rate at n=4
+SYN-HFAIL,1/120,P02 vibration-1 shift onset1,0.25,0.0508474576271,0.0254237288136,0.0677966101695,8/118/7/118/3/118,parent-mean detection rate at n=4
+SYN-HFAIL,1/120,P02 vibration-1 shift onset1,0.5,0.0508474576271,0.0254237288136,0.0847457627119,10/118/5/118/3/118,parent-mean detection rate at n=4
+SYN-HFAIL,1/120,P02 vibration-1 shift onset1,1,0.0875706214691,0.0593220338983,0.118644067797,14/118/10/118/7/118,parent-mean detection rate at n=4
+SYN-HFAIL,1/120,P02 vibration-1 shift onset1,2,0.313559322034,0.271186440678,0.372881355932,32/118/35/118/44/118,parent-mean detection rate at n=4
+SYN-HFAIL,6/120,P02 vibration-1 shift onset1,0.25,0.121468926554,0.0593220338983,0.21186440678,25/118/11/118/7/118,parent-mean detection rate at n=4
+SYN-HFAIL,6/120,P02 vibration-1 shift onset1,0.5,0.149717514124,0.0847457627119,0.245762711864,29/118/14/118/10/118,parent-mean detection rate at n=4
+SYN-HFAIL,6/120,P02 vibration-1 shift onset1,1,0.203389830508,0.152542372881,0.279661016949,33/118/18/118/21/118,parent-mean detection rate at n=4
+SYN-HFAIL,6/120,P02 vibration-1 shift onset1,2,0.474576271187,0.389830508475,0.584745762712,69/118/46/118/53/118,parent-mean detection rate at n=4
+SYN-HINF,1/120,P02 vibration-1 shift onset1,0.25,0.0536723163842,0.0338983050847,0.0762711864407,9/118/4/118/6/118,parent-mean detection rate at n=4
+SYN-HINF,1/120,P02 vibration-1 shift onset1,0.5,0.0677966101695,0.0423728813559,0.0847457627119,10/118/5/118/9/118,parent-mean detection rate at n=4
+SYN-HINF,1/120,P02 vibration-1 shift onset1,1,0.0875706214689,0.0677966101695,0.101694915254,11/118/8/118/12/118,parent-mean detection rate at n=4
+SYN-HINF,1/120,P02 vibration-1 shift onset1,2,0.350282485876,0.279661016949,0.440677966102,33/118/39/118/52/118,parent-mean detection rate at n=4
+SYN-HINF,6/120,P02 vibration-1 shift onset1,0.25,0.152542372881,0.0847457627119,0.279661016949,33/118/10/118/11/118,parent-mean detection rate at n=4
+SYN-HINF,6/120,P02 vibration-1 shift onset1,0.5,0.166666666667,0.101694915254,0.279661016949,33/118/14/118/12/118,parent-mean detection rate at n=4
+SYN-HINF,6/120,P02 vibration-1 shift onset1,1,0.223163841808,0.152542372881,0.347457627119,41/118/18/118/20/118,parent-mean detection rate at n=4
+SYN-HINF,6/120,P02 vibration-1 shift onset1,2,0.485875706214,0.372881355932,0.610169491525,72/118/44/118/56/118,parent-mean detection rate at n=4
+SYN-HMORE,1/120,P02 vibration-1 shift onset1,0.25,0.0508474576271,0.0338983050847,0.0677966101695,8/118/4/118/6/118,parent-mean detection rate at n=4
+SYN-HMORE,1/120,P02 vibration-1 shift onset1,0.5,0.0649717514124,0.0508474576271,0.0847457627119,10/118/6/118/7/118,parent-mean detection rate at n=4
+SYN-HMORE,1/120,P02 vibration-1 shift onset1,1,0.0932203389831,0.0932203389831,0.0932203389831,11/118/11/118/11/118,parent-mean detection rate at n=4
+SYN-HMORE,1/120,P02 vibration-1 shift onset1,2,0.33615819209,0.254237288136,0.423728813559,30/118/39/118/50/118,parent-mean detection rate at n=4
+SYN-HMORE,6/120,P02 vibration-1 shift onset1,0.25,0.169491525424,0.0847457627119,0.330508474576,39/118/10/118/11/118,parent-mean detection rate at n=4
+SYN-HMORE,6/120,P02 vibration-1 shift onset1,0.5,0.194915254237,0.101694915254,0.347457627119,41/118/12/118/16/118,parent-mean detection rate at n=4
+SYN-HMORE,6/120,P02 vibration-1 shift onset1,1,0.242937853107,0.169491525424,0.364406779661,43/118/20/118/23/118,parent-mean detection rate at n=4
+SYN-HMORE,6/120,P02 vibration-1 shift onset1,2,0.528248587571,0.398305084746,0.669491525424,79/118/47/118/61/118,parent-mean detection rate at n=4
+SYN-HOFF,1/120,P02 vibration-1 shift onset1,0.25,0.0508474576271,0.0254237288136,0.0932203389831,11/118/4/118/3/118,parent-mean detection rate at n=4
+SYN-HOFF,1/120,P02 vibration-1 shift onset1,0.5,0.0564971751411,0.0338983050847,0.101694915254,12/118/4/118/4/118,parent-mean detection rate at n=4
+SYN-HOFF,1/120,P02 vibration-1 shift onset1,1,0.0932203389831,0.0677966101695,0.127118644068,15/118/10/118/8/118,parent-mean detection rate at n=4
+SYN-HOFF,1/120,P02 vibration-1 shift onset1,2,0.319209039548,0.28813559322,0.372881355932,34/118/35/118/44/118,parent-mean detection rate at n=4
+SYN-HOFF,6/120,P02 vibration-1 shift onset1,0.25,0.129943502825,0.0677966101695,0.220338983051,26/118/12/118/8/118,parent-mean detection rate at n=4
+SYN-HOFF,6/120,P02 vibration-1 shift onset1,0.5,0.152542372881,0.101694915254,0.21186440678,25/118/17/118/12/118,parent-mean detection rate at n=4
+SYN-HOFF,6/120,P02 vibration-1 shift onset1,1,0.217514124294,0.152542372881,0.330508474576,39/118/18/118/20/118,parent-mean detection rate at n=4
+SYN-HOFF,6/120,P02 vibration-1 shift onset1,2,0.488700564972,0.432203389831,0.584745762712,69/118/53/118/51/118,parent-mean detection rate at n=4
+SYN-HSEQ,1/120,P02 vibration-1 shift onset1,0.25,0.0593220338983,0.0338983050847,0.0762711864407,8/118/4/118/9/118,parent-mean detection rate at n=4
+SYN-HSEQ,1/120,P02 vibration-1 shift onset1,0.5,0.0677966101695,0.0508474576271,0.0762711864407,9/118/6/118/9/118,parent-mean detection rate at n=4
+SYN-HSEQ,1/120,P02 vibration-1 shift onset1,1,0.0932203389829,0.0762711864407,0.110169491525,11/118/9/118/13/118,parent-mean detection rate at n=4
+SYN-HSEQ,1/120,P02 vibration-1 shift onset1,2,0.358757062147,0.271186440678,0.457627118644,32/118/41/118/54/118,parent-mean detection rate at n=4
+SYN-HSEQ,6/120,P02 vibration-1 shift onset1,0.25,0.158192090395,0.0593220338983,0.313559322034,37/118/7/118/12/118,parent-mean detection rate at n=4
+SYN-HSEQ,6/120,P02 vibration-1 shift onset1,0.5,0.19209039548,0.110169491525,0.330508474576,39/118/13/118/16/118,parent-mean detection rate at n=4
+SYN-HSEQ,6/120,P02 vibration-1 shift onset1,1,0.225988700565,0.152542372881,0.35593220339,42/118/18/118/20/118,parent-mean detection rate at n=4
+SYN-HSEQ,6/120,P02 vibration-1 shift onset1,2,0.5197740113,0.389830508475,0.64406779661,76/118/46/118/62/118,parent-mean detection rate at n=4
+SYN-HSHUFF,1/120,P02 vibration-1 shift onset1,0.25,0.0564971751412,0.0254237288136,0.101694915254,12/118/5/118/3/118,parent-mean detection rate at n=4
+SYN-HSHUFF,1/120,P02 vibration-1 shift onset1,0.5,0.0536723163842,0.0338983050847,0.0932203389831,11/118/4/118/4/118,parent-mean detection rate at n=4
+SYN-HSHUFF,1/120,P02 vibration-1 shift onset1,1,0.0819209039548,0.0677966101695,0.0932203389831,11/118/10/118/8/118,parent-mean detection rate at n=4
+SYN-HSHUFF,1/120,P02 vibration-1 shift onset1,2,0.313559322034,0.279661016949,0.381355932203,33/118/33/118/45/118,parent-mean detection rate at n=4
+SYN-HSHUFF,6/120,P02 vibration-1 shift onset1,0.25,0.121468926554,0.0593220338983,0.220338983051,26/118/10/118/7/118,parent-mean detection rate at n=4
+SYN-HSHUFF,6/120,P02 vibration-1 shift onset1,0.5,0.138418079096,0.0932203389831,0.21186440678,25/118/13/118/11/118,parent-mean detection rate at n=4
+SYN-HSHUFF,6/120,P02 vibration-1 shift onset1,1,0.203389830509,0.135593220339,0.305084745763,36/118/16/118/20/118,parent-mean detection rate at n=4
+SYN-HSHUFF,6/120,P02 vibration-1 shift onset1,2,0.47175141243,0.406779661017,0.576271186441,68/118/48/118/51/118,parent-mean detection rate at n=4
+SYN-OCE,1/120,P02 vibration-1 shift onset1,0.25,0.0508474576271,0.0254237288136,0.101694915254,12/118/3/118/3/118,parent-mean detection rate at n=4
+SYN-OCE,1/120,P02 vibration-1 shift onset1,0.5,0.0621468926554,0.0338983050847,0.0932203389831,11/118/4/118/7/118,parent-mean detection rate at n=4
+SYN-OCE,1/120,P02 vibration-1 shift onset1,1,0.0960451977403,0.0847457627119,0.118644067797,14/118/10/118/10/118,parent-mean detection rate at n=4
+SYN-OCE,1/120,P02 vibration-1 shift onset1,2,0.313559322034,0.21186440678,0.381355932203,25/118/41/118/45/118,parent-mean detection rate at n=4
+SYN-OCE,6/120,P02 vibration-1 shift onset1,0.25,0.118644067797,0.0423728813559,0.262711864407,31/118/5/118/6/118,parent-mean detection rate at n=4
+SYN-OCE,6/120,P02 vibration-1 shift onset1,0.5,0.124293785311,0.0508474576271,0.237288135593,28/118/6/118/10/118,parent-mean detection rate at n=4
+SYN-OCE,6/120,P02 vibration-1 shift onset1,1,0.200564971751,0.110169491525,0.338983050847,40/118/13/118/18/118,parent-mean detection rate at n=4
+SYN-OCE,6/120,P02 vibration-1 shift onset1,2,0.480225988701,0.406779661017,0.584745762712,69/118/48/118/53/118,parent-mean detection rate at n=4
+SYN-OLFF,1/120,P02 vibration-1 shift onset1,0.25,0.0480225988699,0.00847457627119,0.110169491525,3/118/13/118/1/118,parent-mean detection rate at n=4
+SYN-OLFF,1/120,P02 vibration-1 shift onset1,0.5,0.0564971751413,0.00847457627119,0.127118644068,4/118/15/118/1/118,parent-mean detection rate at n=4
+SYN-OLFF,1/120,P02 vibration-1 shift onset1,1,0.0790960451979,0.00847457627119,0.161016949153,8/118/19/118/1/118,parent-mean detection rate at n=4
+SYN-OLFF,1/120,P02 vibration-1 shift onset1,2,0.101694915254,0.0169491525424,0.152542372881,16/118/18/118/2/118,parent-mean detection rate at n=4
+SYN-OLFF,6/120,P02 vibration-1 shift onset1,0.25,0.0932203389832,0.0508474576271,0.161016949153,8/118/19/118/6/118,parent-mean detection rate at n=4
+SYN-OLFF,6/120,P02 vibration-1 shift onset1,0.5,0.118644067797,0.0677966101695,0.194915254237,11/118/23/118/8/118,parent-mean detection rate at n=4
+SYN-OLFF,6/120,P02 vibration-1 shift onset1,1,0.132768361582,0.101694915254,0.186440677966,12/118/22/118/13/118,parent-mean detection rate at n=4
+SYN-OLFF,6/120,P02 vibration-1 shift onset1,2,0.194915254237,0.152542372881,0.220338983051,25/118/26/118/18/118,parent-mean detection rate at n=4
+SYN-OVCE,1/120,P02 vibration-1 shift onset1,0.25,0.0564971751412,0.0254237288136,0.101694915254,12/118/5/118/3/118,parent-mean detection rate at n=4
+SYN-OVCE,1/120,P02 vibration-1 shift onset1,0.5,0.0564971751412,0.0338983050847,0.0847457627119,10/118/6/118/4/118,parent-mean detection rate at n=4
+SYN-OVCE,1/120,P02 vibration-1 shift onset1,1,0.0932203389831,0.0593220338983,0.118644067797,14/118/12/118/7/118,parent-mean detection rate at n=4
+SYN-OVCE,1/120,P02 vibration-1 shift onset1,2,0.322033898305,0.228813559322,0.381355932203,27/118/42/118/45/118,parent-mean detection rate at n=4
+SYN-OVCE,6/120,P02 vibration-1 shift onset1,0.25,0.127118644068,0.0338983050847,0.245762711864,29/118/12/118/4/118,parent-mean detection rate at n=4
+SYN-OVCE,6/120,P02 vibration-1 shift onset1,0.5,0.138418079096,0.0593220338983,0.228813559322,27/118/15/118/7/118,parent-mean detection rate at n=4
+SYN-OVCE,6/120,P02 vibration-1 shift onset1,1,0.209039548022,0.14406779661,0.338983050847,40/118/17/118/17/118,parent-mean detection rate at n=4
+SYN-OVCE,6/120,P02 vibration-1 shift onset1,2,0.485875706215,0.423728813559,0.593220338983,70/118/52/118/50/118,parent-mean detection rate at n=4
+B-MATCHED,1/120,P04 held-family AI0 sample3,0.25,0.0508474576271,0.0508474576271,0.0508474576271,6/118,parent-mean detection rate at n=4
+B-MATCHED,1/120,P04 held-family AI0 sample3,0.5,0.0508474576271,0.0508474576271,0.0508474576271,6/118,parent-mean detection rate at n=4
+B-MATCHED,1/120,P04 held-family AI0 sample3,1,0.0508474576271,0.0508474576271,0.0508474576271,6/118,parent-mean detection rate at n=4
+B-MATCHED,1/120,P04 held-family AI0 sample3,2,0.0423728813559,0.0423728813559,0.0423728813559,5/118,parent-mean detection rate at n=4
+B-MATCHED,6/120,P04 held-family AI0 sample3,0.25,0.101694915254,0.101694915254,0.101694915254,12/118,parent-mean detection rate at n=4
+B-MATCHED,6/120,P04 held-family AI0 sample3,0.5,0.0932203389831,0.0932203389831,0.0932203389831,11/118,parent-mean detection rate at n=4
+B-MATCHED,6/120,P04 held-family AI0 sample3,1,0.0932203389831,0.0932203389831,0.0932203389831,11/118,parent-mean detection rate at n=4
+B-MATCHED,6/120,P04 held-family AI0 sample3,2,0.110169491525,0.110169491525,0.110169491525,13/118,parent-mean detection rate at n=4
+SYN-HCAP,1/120,P04 held-family AI0 sample3,0.25,0.0480225988701,0.0169491525424,0.0847457627119,10/118/5/118/2/118,parent-mean detection rate at n=4
+SYN-HCAP,1/120,P04 held-family AI0 sample3,0.5,0.0536723163841,0.0169491525424,0.101694915254,12/118/5/118/2/118,parent-mean detection rate at n=4
+SYN-HCAP,1/120,P04 held-family AI0 sample3,1,0.0593220338983,0.0338983050847,0.0932203389831,11/118/6/118/4/118,parent-mean detection rate at n=4
+SYN-HCAP,1/120,P04 held-family AI0 sample3,2,0.0621468926554,0.0423728813559,0.0932203389831,11/118/6/118/5/118,parent-mean detection rate at n=4
+SYN-HCAP,6/120,P04 held-family AI0 sample3,0.25,0.135593220339,0.0762711864407,0.220338983051,26/118/13/118/9/118,parent-mean detection rate at n=4
+SYN-HCAP,6/120,P04 held-family AI0 sample3,0.5,0.132768361582,0.0762711864407,0.220338983051,26/118/12/118/9/118,parent-mean detection rate at n=4
+SYN-HCAP,6/120,P04 held-family AI0 sample3,1,0.138418079096,0.0677966101695,0.228813559322,27/118/14/118/8/118,parent-mean detection rate at n=4
+SYN-HCAP,6/120,P04 held-family AI0 sample3,2,0.135593220339,0.0847457627119,0.186440677966,22/118/16/118/10/118,parent-mean detection rate at n=4
+SYN-HFAIL,1/120,P04 held-family AI0 sample3,0.25,0.0564971751413,0.0169491525424,0.0932203389831,11/118/7/118/2/118,parent-mean detection rate at n=4
+SYN-HFAIL,1/120,P04 held-family AI0 sample3,0.5,0.0593220338982,0.0169491525424,0.101694915254,12/118/7/118/2/118,parent-mean detection rate at n=4
+SYN-HFAIL,1/120,P04 held-family AI0 sample3,1,0.0593220338983,0.0254237288136,0.0847457627119,10/118/8/118/3/118,parent-mean detection rate at n=4
+SYN-HFAIL,1/120,P04 held-family AI0 sample3,2,0.0677966101695,0.0423728813559,0.0932203389831,11/118/8/118/5/118,parent-mean detection rate at n=4
+SYN-HFAIL,6/120,P04 held-family AI0 sample3,0.25,0.132768361582,0.0677966101695,0.220338983051,26/118/13/118/8/118,parent-mean detection rate at n=4
+SYN-HFAIL,6/120,P04 held-family AI0 sample3,0.5,0.132768361582,0.0593220338983,0.237288135593,28/118/12/118/7/118,parent-mean detection rate at n=4
+SYN-HFAIL,6/120,P04 held-family AI0 sample3,1,0.138418079096,0.0593220338983,0.245762711864,29/118/13/118/7/118,parent-mean detection rate at n=4
+SYN-HFAIL,6/120,P04 held-family AI0 sample3,2,0.138418079096,0.0762711864407,0.21186440678,25/118/15/118/9/118,parent-mean detection rate at n=4
+SYN-HINF,1/120,P04 held-family AI0 sample3,0.25,0.0564971751412,0.0338983050847,0.0847457627119,10/118/4/118/6/118,parent-mean detection rate at n=4
+SYN-HINF,1/120,P04 held-family AI0 sample3,0.5,0.0564971751412,0.0338983050847,0.0847457627119,10/118/4/118/6/118,parent-mean detection rate at n=4
+SYN-HINF,1/120,P04 held-family AI0 sample3,1,0.0621468926554,0.0423728813559,0.0932203389831,11/118/5/118/6/118,parent-mean detection rate at n=4
+SYN-HINF,1/120,P04 held-family AI0 sample3,2,0.0649717514124,0.0593220338983,0.0762711864407,9/118/7/118/7/118,parent-mean detection rate at n=4
+SYN-HINF,6/120,P04 held-family AI0 sample3,0.25,0.14406779661,0.0677966101695,0.271186440678,32/118/8/118/11/118,parent-mean detection rate at n=4
+SYN-HINF,6/120,P04 held-family AI0 sample3,0.5,0.141242937853,0.0593220338983,0.271186440678,32/118/7/118/11/118,parent-mean detection rate at n=4
+SYN-HINF,6/120,P04 held-family AI0 sample3,1,0.14406779661,0.0677966101695,0.271186440678,32/118/8/118/11/118,parent-mean detection rate at n=4
+SYN-HINF,6/120,P04 held-family AI0 sample3,2,0.155367231639,0.0847457627119,0.262711864407,31/118/10/118/14/118,parent-mean detection rate at n=4
+SYN-HMORE,1/120,P04 held-family AI0 sample3,0.25,0.0564971751412,0.0338983050847,0.0847457627119,10/118/4/118/6/118,parent-mean detection rate at n=4
+SYN-HMORE,1/120,P04 held-family AI0 sample3,0.5,0.0564971751412,0.0338983050847,0.0847457627119,10/118/4/118/6/118,parent-mean detection rate at n=4
+SYN-HMORE,1/120,P04 held-family AI0 sample3,1,0.0564971751412,0.0423728813559,0.0847457627119,10/118/5/118/5/118,parent-mean detection rate at n=4
+SYN-HMORE,1/120,P04 held-family AI0 sample3,2,0.0734463276836,0.0593220338983,0.0932203389831,11/118/8/118/7/118,parent-mean detection rate at n=4
+SYN-HMORE,6/120,P04 held-family AI0 sample3,0.25,0.169491525424,0.0847457627119,0.330508474576,39/118/11/118/10/118,parent-mean detection rate at n=4
+SYN-HMORE,6/120,P04 held-family AI0 sample3,0.5,0.169491525424,0.0762711864407,0.347457627119,41/118/9/118/10/118,parent-mean detection rate at n=4
+SYN-HMORE,6/120,P04 held-family AI0 sample3,1,0.180790960452,0.101694915254,0.338983050847,40/118/12/118/12/118,parent-mean detection rate at n=4
+SYN-HMORE,6/120,P04 held-family AI0 sample3,2,0.186440677966,0.110169491525,0.322033898305,38/118/13/118/15/118,parent-mean detection rate at n=4
+SYN-HOFF,1/120,P04 held-family AI0 sample3,0.25,0.0621468926552,0.0169491525424,0.110169491525,13/118/7/118/2/118,parent-mean detection rate at n=4
+SYN-HOFF,1/120,P04 held-family AI0 sample3,0.5,0.0621468926552,0.0169491525424,0.110169491525,13/118/7/118/2/118,parent-mean detection rate at n=4
+SYN-HOFF,1/120,P04 held-family AI0 sample3,1,0.0677966101693,0.0338983050847,0.110169491525,13/118/7/118/4/118,parent-mean detection rate at n=4
+SYN-HOFF,1/120,P04 held-family AI0 sample3,2,0.0677966101695,0.0423728813559,0.0932203389831,11/118/8/118/5/118,parent-mean detection rate at n=4
+SYN-HOFF,6/120,P04 held-family AI0 sample3,0.25,0.146892655367,0.0847457627119,0.237288135593,28/118/14/118/10/118,parent-mean detection rate at n=4
+SYN-HOFF,6/120,P04 held-family AI0 sample3,0.5,0.14406779661,0.0677966101695,0.245762711864,29/118/14/118/8/118,parent-mean detection rate at n=4
+SYN-HOFF,6/120,P04 held-family AI0 sample3,1,0.152542372881,0.0932203389831,0.237288135593,28/118/15/118/11/118,parent-mean detection rate at n=4
+SYN-HOFF,6/120,P04 held-family AI0 sample3,2,0.146892655367,0.0762711864407,0.220338983051,26/118/17/118/9/118,parent-mean detection rate at n=4
+SYN-HSEQ,1/120,P04 held-family AI0 sample3,0.25,0.0564971751412,0.0338983050847,0.0847457627119,10/118/4/118/6/118,parent-mean detection rate at n=4
+SYN-HSEQ,1/120,P04 held-family AI0 sample3,0.5,0.0564971751412,0.0338983050847,0.0847457627119,10/118/4/118/6/118,parent-mean detection rate at n=4
+SYN-HSEQ,1/120,P04 held-family AI0 sample3,1,0.0593220338983,0.0338983050847,0.0847457627119,10/118/4/118/7/118,parent-mean detection rate at n=4
+SYN-HSEQ,1/120,P04 held-family AI0 sample3,2,0.0706214689266,0.0593220338983,0.0847457627119,10/118/7/118/8/118,parent-mean detection rate at n=4
+SYN-HSEQ,6/120,P04 held-family AI0 sample3,0.25,0.138418079096,0.0423728813559,0.279661016949,33/118/5/118/11/118,parent-mean detection rate at n=4
+SYN-HSEQ,6/120,P04 held-family AI0 sample3,0.5,0.146892655367,0.0423728813559,0.296610169492,35/118/5/118/12/118,parent-mean detection rate at n=4
+SYN-HSEQ,6/120,P04 held-family AI0 sample3,1,0.16384180791,0.0677966101695,0.305084745763,36/118/8/118/14/118,parent-mean detection rate at n=4
+SYN-HSEQ,6/120,P04 held-family AI0 sample3,2,0.169491525424,0.0847457627119,0.296610169492,35/118/10/118/15/118,parent-mean detection rate at n=4
+SYN-HSHUFF,1/120,P04 held-family AI0 sample3,0.25,0.0480225988701,0.0169491525424,0.0847457627119,10/118/5/118/2/118,parent-mean detection rate at n=4
+SYN-HSHUFF,1/120,P04 held-family AI0 sample3,0.5,0.0536723163842,0.0254237288136,0.0932203389831,11/118/5/118/3/118,parent-mean detection rate at n=4
+SYN-HSHUFF,1/120,P04 held-family AI0 sample3,1,0.0564971751412,0.0338983050847,0.0932203389831,11/118/5/118/4/118,parent-mean detection rate at n=4
+SYN-HSHUFF,1/120,P04 held-family AI0 sample3,2,0.0621468926554,0.0423728813559,0.0932203389831,11/118/6/118/5/118,parent-mean detection rate at n=4
+SYN-HSHUFF,6/120,P04 held-family AI0 sample3,0.25,0.132768361582,0.0677966101695,0.220338983051,26/118/13/118/8/118,parent-mean detection rate at n=4
+SYN-HSHUFF,6/120,P04 held-family AI0 sample3,0.5,0.129943502825,0.0677966101695,0.220338983051,26/118/12/118/8/118,parent-mean detection rate at n=4
+SYN-HSHUFF,6/120,P04 held-family AI0 sample3,1,0.141242937853,0.0677966101695,0.237288135593,28/118/14/118/8/118,parent-mean detection rate at n=4
+SYN-HSHUFF,6/120,P04 held-family AI0 sample3,2,0.135593220339,0.0847457627119,0.186440677966,22/118/16/118/10/118,parent-mean detection rate at n=4
+SYN-OCE,1/120,P04 held-family AI0 sample3,0.25,0.050847457627,0.0169491525424,0.110169491525,13/118/3/118/2/118,parent-mean detection rate at n=4
+SYN-OCE,1/120,P04 held-family AI0 sample3,0.5,0.045197740113,0.0169491525424,0.0932203389831,11/118/3/118/2/118,parent-mean detection rate at n=4
+SYN-OCE,1/120,P04 held-family AI0 sample3,1,0.050847457627,0.0169491525424,0.101694915254,12/118/4/118/2/118,parent-mean detection rate at n=4
+SYN-OCE,1/120,P04 held-family AI0 sample3,2,0.0649717514124,0.0423728813559,0.0932203389831,11/118/7/118/5/118,parent-mean detection rate at n=4
+SYN-OCE,6/120,P04 held-family AI0 sample3,0.25,0.118644067797,0.0508474576271,0.254237288136,30/118/6/118/6/118,parent-mean detection rate at n=4
+SYN-OCE,6/120,P04 held-family AI0 sample3,0.5,0.118644067797,0.0593220338983,0.237288135593,28/118/7/118/7/118,parent-mean detection rate at n=4
+SYN-OCE,6/120,P04 held-family AI0 sample3,1,0.118644067797,0.0593220338983,0.228813559322,27/118/7/118/8/118,parent-mean detection rate at n=4
+SYN-OCE,6/120,P04 held-family AI0 sample3,2,0.121468926554,0.0762711864407,0.21186440678,25/118/9/118/9/118,parent-mean detection rate at n=4
+SYN-OLFF,1/120,P04 held-family AI0 sample3,0.25,0.0395480225988,0,0.101694915254,2/118/12/118/0/118,parent-mean detection rate at n=4
+SYN-OLFF,1/120,P04 held-family AI0 sample3,0.5,0.0395480225988,0,0.101694915254,2/118/12/118/0/118,parent-mean detection rate at n=4
+SYN-OLFF,1/120,P04 held-family AI0 sample3,1,0.0395480225988,0,0.101694915254,2/118/12/118/0/118,parent-mean detection rate at n=4
+SYN-OLFF,1/120,P04 held-family AI0 sample3,2,0.053672316384,0.00847457627119,0.110169491525,5/118/13/118/1/118,parent-mean detection rate at n=4
+SYN-OLFF,6/120,P04 held-family AI0 sample3,0.25,0.0960451977402,0.0254237288136,0.177966101695,10/118/21/118/3/118,parent-mean detection rate at n=4
+SYN-OLFF,6/120,P04 held-family AI0 sample3,0.5,0.0988700564971,0.0338983050847,0.186440677966,9/118/22/118/4/118,parent-mean detection rate at n=4
+SYN-OLFF,6/120,P04 held-family AI0 sample3,1,0.110169491525,0.0508474576271,0.194915254237,10/118/23/118/6/118,parent-mean detection rate at n=4
+SYN-OLFF,6/120,P04 held-family AI0 sample3,2,0.0903954802261,0.0338983050847,0.161016949153,9/118/19/118/4/118,parent-mean detection rate at n=4
+SYN-OVCE,1/120,P04 held-family AI0 sample3,0.25,0.0621468926554,0.0169491525424,0.127118644068,15/118/5/118/2/118,parent-mean detection rate at n=4
+SYN-OVCE,1/120,P04 held-family AI0 sample3,0.5,0.0536723163841,0.0169491525424,0.101694915254,12/118/5/118/2/118,parent-mean detection rate at n=4
+SYN-OVCE,1/120,P04 held-family AI0 sample3,1,0.0593220338982,0.0169491525424,0.110169491525,13/118/6/118/2/118,parent-mean detection rate at n=4
+SYN-OVCE,1/120,P04 held-family AI0 sample3,2,0.0734463276835,0.0423728813559,0.101694915254,12/118/9/118/5/118,parent-mean detection rate at n=4
+SYN-OVCE,6/120,P04 held-family AI0 sample3,0.25,0.129943502825,0.0338983050847,0.254237288136,30/118/12/118/4/118,parent-mean detection rate at n=4
+SYN-OVCE,6/120,P04 held-family AI0 sample3,0.5,0.129943502825,0.0423728813559,0.237288135593,28/118/13/118/5/118,parent-mean detection rate at n=4
+SYN-OVCE,6/120,P04 held-family AI0 sample3,1,0.127118644068,0.0508474576271,0.220338983051,26/118/13/118/6/118,parent-mean detection rate at n=4
+SYN-OVCE,6/120,P04 held-family AI0 sample3,2,0.129943502825,0.0593220338983,0.203389830508,24/118/15/118/7/118,parent-mean detection rate at n=4
+B-MATCHED,1/120,P03 gain corruption (assumed normal),0.02,0.0508474576271,0.0508474576271,0.0508474576271,3/59,false alarm rate
+B-MATCHED,6/120,P03 gain corruption (assumed normal),0.02,0.101694915254,0.101694915254,0.101694915254,6/59,false alarm rate
+SYN-HCAP,1/120,P03 gain corruption (assumed normal),0.02,0.0564971751413,0.0169491525424,0.0847457627119,5/59/4/59/1/59,false alarm rate
+SYN-HCAP,6/120,P03 gain corruption (assumed normal),0.02,0.135593220339,0.0677966101695,0.237288135593,14/59/6/59/4/59,false alarm rate
+SYN-HFAIL,1/120,P03 gain corruption (assumed normal),0.02,0.0621468926553,0.0169491525424,0.101694915254,6/59/4/59/1/59,false alarm rate
+SYN-HFAIL,6/120,P03 gain corruption (assumed normal),0.02,0.141242937853,0.0847457627119,0.237288135593,14/59/6/59/5/59,false alarm rate
+SYN-HINF,1/120,P03 gain corruption (assumed normal),0.02,0.0564971751412,0.0338983050847,0.0847457627119,5/59/2/59/3/59,false alarm rate
+SYN-HINF,6/120,P03 gain corruption (assumed normal),0.02,0.16384180791,0.0847457627119,0.305084745763,18/59/5/59/6/59,false alarm rate
+SYN-HMORE,1/120,P03 gain corruption (assumed normal),0.02,0.0564971751412,0.0338983050847,0.0847457627119,5/59/2/59/3/59,false alarm rate
+SYN-HMORE,6/120,P03 gain corruption (assumed normal),0.02,0.180790960452,0.0847457627119,0.338983050847,20/59/7/59/5/59,false alarm rate
+SYN-HOFF,1/120,P03 gain corruption (assumed normal),0.02,0.0677966101696,0.0169491525424,0.118644067797,7/59/4/59/1/59,false alarm rate
+SYN-HOFF,6/120,P03 gain corruption (assumed normal),0.02,0.158192090396,0.0847457627119,0.254237288136,15/59/8/59/5/59,false alarm rate
+SYN-HSEQ,1/120,P03 gain corruption (assumed normal),0.02,0.0564971751412,0.0338983050847,0.0847457627119,5/59/2/59/3/59,false alarm rate
+SYN-HSEQ,6/120,P03 gain corruption (assumed normal),0.02,0.158192090396,0.0508474576271,0.305084745763,18/59/3/59/7/59,false alarm rate
+SYN-HSHUFF,1/120,P03 gain corruption (assumed normal),0.02,0.0508474576271,0.0169491525424,0.0847457627119,5/59/3/59/1/59,false alarm rate
+SYN-HSHUFF,6/120,P03 gain corruption (assumed normal),0.02,0.135593220339,0.0677966101695,0.237288135593,14/59/6/59/4/59,false alarm rate
+SYN-OCE,1/120,P03 gain corruption (assumed normal),0.02,0.0564971751414,0.0169491525424,0.118644067797,7/59/2/59/1/59,false alarm rate
+SYN-OCE,6/120,P03 gain corruption (assumed normal),0.02,0.124293785311,0.0508474576271,0.254237288136,15/59/4/59/3/59,false alarm rate
+SYN-OLFF,1/120,P03 gain corruption (assumed normal),0.02,0.0508474576272,0,0.118644067797,2/59/7/59/0/59,false alarm rate
+SYN-OLFF,6/120,P03 gain corruption (assumed normal),0.02,0.0960451977401,0.0169491525424,0.169491525424,6/59/10/59/1/59,false alarm rate
+SYN-OVCE,1/120,P03 gain corruption (assumed normal),0.02,0.0677966101695,0.0169491525424,0.135593220339,8/59/3/59/1/59,false alarm rate
+SYN-OVCE,6/120,P03 gain corruption (assumed normal),0.02,0.129943502825,0.0338983050847,0.237288135593,14/59/7/59/2/59,false alarm rate
+B-MATCHED,1/120,locked actual normals,0,0.05,0.05,0.05,3/60,false alarm rate
+B-MATCHED,6/120,locked actual normals,0,0.1,0.1,0.1,6/60,false alarm rate
+SYN-HCAP,1/120,locked actual normals,0,0.0444444444444,0.0166666666667,0.0833333333333,5/60/2/60/1/60,false alarm rate
+SYN-HCAP,6/120,locked actual normals,0,0.127777777778,0.0833333333333,0.2,12/60/6/60/5/60,false alarm rate
+SYN-HFAIL,1/120,locked actual normals,0,0.0555555555556,0.0166666666667,0.1,6/60/3/60/1/60,false alarm rate
+SYN-HFAIL,6/120,locked actual normals,0,0.127777777778,0.0666666666667,0.216666666667,13/60/6/60/4/60,false alarm rate
+SYN-HINF,1/120,locked actual normals,0,0.0555555555555,0.0333333333333,0.0833333333333,5/60/2/60/3/60,false alarm rate
+SYN-HINF,6/120,locked actual normals,0,0.138888888889,0.0666666666667,0.25,15/60/4/60/6/60,false alarm rate
+SYN-HMORE,1/120,locked actual normals,0,0.0555555555555,0.0333333333333,0.0833333333333,5/60/2/60/3/60,false alarm rate
+SYN-HMORE,6/120,locked actual normals,0,0.166666666667,0.0833333333333,0.333333333333,20/60/5/60/5/60,false alarm rate
+SYN-HOFF,1/120,locked actual normals,0,0.0666666666668,0.0166666666667,0.116666666667,7/60/4/60/1/60,false alarm rate
+SYN-HOFF,6/120,locked actual normals,0,0.138888888889,0.0833333333333,0.233333333333,14/60/6/60/5/60,false alarm rate
+SYN-HSEQ,1/120,locked actual normals,0,0.0555555555555,0.0333333333333,0.0833333333333,5/60/2/60/3/60,false alarm rate
+SYN-HSEQ,6/120,locked actual normals,0,0.144444444444,0.05,0.283333333333,17/60/3/60/6/60,false alarm rate
+SYN-HSHUFF,1/120,locked actual normals,0,0.0444444444444,0.0166666666667,0.0833333333333,5/60/2/60/1/60,false alarm rate
+SYN-HSHUFF,6/120,locked actual normals,0,0.122222222222,0.0666666666667,0.2,12/60/6/60/4/60,false alarm rate
+SYN-OCE,1/120,locked actual normals,0,0.05,0.0166666666667,0.1,6/60/2/60/1/60,false alarm rate
+SYN-OCE,6/120,locked actual normals,0,0.116666666667,0.05,0.25,15/60/3/60/3/60,false alarm rate
+SYN-OLFF,1/120,locked actual normals,0,0.0388888888889,0,0.1,1/60/6/60/0/60,false alarm rate
+SYN-OLFF,6/120,locked actual normals,0,0.0944444444443,0.0166666666667,0.183333333333,5/60/11/60/1/60,false alarm rate
+SYN-OVCE,1/120,locked actual normals,0,0.0611111111112,0.0166666666667,0.116666666667,7/60/3/60/1/60,false alarm rate
+SYN-OVCE,6/120,locked actual normals,0,0.127777777778,0.0333333333333,0.25,15/60/6/60/2/60,false alarm rate

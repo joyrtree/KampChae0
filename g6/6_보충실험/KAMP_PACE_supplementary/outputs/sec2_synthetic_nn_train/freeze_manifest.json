@@ -1,0 +1,24 @@
+{
+  "experiment": "G4R freeze consumed by G5R (EXP-016)",
+  "hashes": {
+    "configs/synthetic_nn_protocol.json": "b6baa780bf58a86f571bf19e76bcdb7158cac61b70ca1b3769270312412fa574",
+    "data/generated/synthetic_prefixes/locked_metadata.csv": "46b5229ac5d36ec9fc99f584f1b6aab328ac831f9021310c6e2813850cdd2345",
+    "data/generated/synthetic_prefixes/locked_prefixes.npz": "c067539c390acc332c59e7130496ce187b343d8b5d297130f9214e702603def8",
+    "outputs/sec2_synthetic_nn_train/sequential/acceptance_checks.csv": "989ec32075072774ee83e1ea1f80161ab1cf93438af83d3b859728ec9dd0eba6",
+    "outputs/sec2_synthetic_nn_train/sequential/controls/forward/results.csv": "f1c432288a1082f319f2b3198913a3815637eca1f279af1f79ab8993a4d6eaa0",
+    "outputs/sec2_synthetic_nn_train/sequential/controls/reverse/results.csv": "cd8b013ef74e9c35b5964b1142efa90e5cf5a4762766aa1f78fcc7840e2971b2",
+    "outputs/sec2_synthetic_nn_train/sequential/development_verdict.json": "7135d866a7a6e3cd718739607e03b80293f33f336400e21ef29f6690a552eaaa",
+    "outputs/sec2_synthetic_nn_train/sequential/models.json": "d65496c212cb28c8af62fcec2ff87ffcb222af04307165831e445b04ebb358f9",
+    "outputs/sec2_synthetic_nn_train/sequential/results.csv": "70c85e57dfad53d7a589b4912d4372680670ecf4624543fd00862535fcf50974",
+    "outputs/sec2_synthetic_nn_train/sequential/thresholds.csv": "bfe34202e53b0675df1b7dc5a95c97f053efa1d66c1bae505ece49010837d671",
+    "src/kamp/synthetic_nn_train/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/kamp/synthetic_nn_train/baseline.py": "e4d4cb63d084f93acfd74befda7e6c1aa8c11a29a2f7cdf2f0f21b020609137a",
+    "src/kamp/synthetic_nn_train/common.py": "f3c0758bd2aaef741fa1f1e96444c922a3466793914972ad7af21f2305ccacdf",
+    "src/kamp/synthetic_nn_train/heads.py": "32ac3ae583e7dfcb6de462efe9544829d4cebf283082d257e0ca56c7cd053e4f",
+    "src/kamp/synthetic_nn_train/pipeline.py": "f67b120914437c1370d0e1871b6ccb603d6f7ec17e192afd02b765804cd12fdd",
+    "src/kamp/synthetic_nn_train/scenarios.py": "46c088cf028853fdf75c54b11a2c8982134d12a7382b6f143908d25040bec9a5",
+    "src/kamp/synthetic_nn_train/source_nets.py": "ae2bb45aec1513489ebd96e2aa63d17294fd22bf65b5a723fd44a5dcfdd10456",
+    "src/kamp/synthetic_nn_train/verify.py": "b597f4ed08e0404079fe574896cd91667d02194487199378d78216415b348ea4"
+  },
+  "rule": "no fit, tuning or selection after this manifest"
+}

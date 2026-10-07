@@ -1,0 +1,30 @@
+{
+  "atol": 1e-12,
+  "boundary": "independent recomputation from raw data and serialized models; shares only the G3 canonicalizer; no fit, tuning or selection",
+  "checks": {
+    "abstain": 372,
+    "alarm": 372,
+    "frozen_input_hash": 18,
+    "frozen_input_hash_after": 18,
+    "locked_children_parents": 1,
+    "locked_detectors": 1,
+    "locked_parent_range": 1,
+    "locked_prediction_rows": 461094,
+    "recording_bursts": 1,
+    "retrospective_detectors": 1,
+    "retrospective_metrics": 1,
+    "retrospective_prediction_rows": 27528,
+    "threshold_achieved": 124,
+    "threshold_ranks": 124,
+    "threshold_traces": 124
+  },
+  "max_absolute_errors": {
+    "first_alarm_prefix": 0.0,
+    "score": 5.117499313200824e-09,
+    "threshold": 3.163052042509662e-10,
+    "threshold_full_precision": 1.60326862896909e-10,
+    "threshold_shared_q": 4.827249711070181e-13
+  },
+  "rtol": 1e-10,
+  "status": "PASS"
+}

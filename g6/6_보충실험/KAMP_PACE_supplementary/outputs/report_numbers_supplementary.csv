@@ -1,0 +1,59 @@
+report_location,item,reported,computed,agrees,source
+1.1절 표 1-2,전류 0.6 Hz 주기 성분의 대역 전력 비중,65%,65.2%,True,outputs/sec1_channel_relations/channel_relations.csv
+1.5절,사이클 RMS 로그-로그 기울기 정상 / 이상,0.687 / -0.303,0.687 / -0.303,True,outputs/sec1_channel_relations/channel_relations.csv
+1.5절,두 진동 채널 상관 정상 → 이상,+0.368 → -0.381,0.368 → -0.381,True,outputs/sec1_channel_relations/channel_relations.csv
+1.2절,버스트 안 0.1초 간격 수 정상 / 이상 (전부 0.1초),"19,400 / 579","19,400 / 579",True,outputs/sec1_time_axis_check/sample_spacing_and_gap_rule.csv
+1.2절,0.1초와 1.5초 사이 간격,0,0,True,outputs/sec1_time_axis_check/sample_spacing_and_gap_rule.csv
+1.2절,분할 기준 0.11-1.54초에서 사이클 수,정상 599 · 이상 21 (기준값에 무관),599 · 21; 0.11-1.54 s (144/144),True,outputs/sec1_time_axis_check/sample_spacing_and_gap_rule.csv
+1.2절,시작 간격 중앙값 정상 (이상),7.96초 (8.13초),7.96초 (8.13초),True,outputs/sec1_time_axis_check/cycle_structure_summary.csv
+"1.2절, 표 1-3",50샘플 상한에서 잘린 버스트,정상 202/599 · 이상 5/21,202/599 · 5/21,True,outputs/sec1_time_axis_check/cycle_structure_summary.csv
+"1.2절, 표 1-3",정상 기록 시간 중 데이터가 없는 비율,약 57%,56.7%,True,outputs/sec1_time_axis_check/cycle_structure_summary.csv
+"1.2절, 표 1-3",사이클 누락 추정 (시작 간격 약 두 주기),7곳 (13.3-17.6초),7곳 (13.3-17.6초),True,outputs/sec1_time_axis_check/cycle_structure_summary.csv
+"1.2절, 표 1-3",기록이 멈췄다가 다시 시작된 곳,"27곳 (1-22샘플에서 멈춤, 1.5-3.8초 뒤 재시작)","27곳 (1-22샘플, 1.5-3.8초)",True,outputs/sec1_time_axis_check/cycle_structure_summary.csv
+"1.2절, 표 1-3",그중 1-3샘플 조각,14개,14개,True,outputs/sec1_time_axis_check/cycle_structure_summary.csv
+1.2절,1버스트 = 1사이클이 성립하는 정상 버스트,545/599 (약 91%),545/599 (91%),True,outputs/sec1_time_axis_check/cycle_structure_summary.csv
+1.2절,이상 기록 시작 간격 범위 (불규칙 없음),6.68-9.86초,"6.68-9.86초, 누락 0·끊김 0",True,outputs/sec1_time_axis_check/cycle_structure_summary.csv
+표 1-3,짧은 사이클 1·2·3샘플 (정상 중 나뉜 사이클 앞 조각),9·7·9개 (14개),9·7·9개 (14개),True,outputs/sec1_time_axis_check/short_bursts.csv
+1.2절,학습 구간 0.3초 점수 중앙값: 나뉜 뒤 버스트 vs 일반,11.97 vs 12.52,11.97 vs 12.52,True,outputs/sec1_time_axis_check/irregular_bursts_scores_and_alarms.csv
+1.2절,같은 날 정방향 엄격 경보: 나뉜 뒤 버스트 vs 일반,1/11 vs 7/154,1/11 vs 7/154,True,outputs/sec1_time_axis_check/irregular_bursts_scores_and_alarms.csv
+1.2절,같은 날 정방향 주의 경보: 나뉜 뒤 버스트 vs 일반,1/11 vs 21/154,1/11 vs 21/154,True,outputs/sec1_time_axis_check/irregular_bursts_scores_and_alarms.csv
+1.2절,검증 구간 불규칙 버스트의 경보 (두 예산),9개 모두 경보 없음,0/9; 0/9,True,outputs/sec1_time_axis_check/irregular_bursts_scores_and_alarms.csv
+2.8절 표 2-7a 앙상블,"채널별 합집합: 더 이른 경보, 운전변화 경보","3개 0.1초 앞당김, 8 → 26/176","3개 앞당김 [2, 4, 19]; 정방향 엄격 8 → 26/176",True,outputs/sec2_channel_union_ensemble/dx1_within_day_forward.csv
+"2.8절 표 2-7a, 3.3절","같은 날 정방향 주의 경보 중 고전류, 부하 축 기여 중앙값","22건 중 17건, 0.23","고전류 17/22건, 부하 축 기여 중앙값 0.232",True,outputs/sec2_load_mode_feature_variants/premise_I1_chain_rule_forward_alarms.csv
+2.8절 표 2-7a 특징 보강,"특징 보강 후보 판독 (비대상 18개 중 탐지, 같은 날 역방향 경보)","탐지 동일 또는 감소(최대 5개), 역방향 운전변화 경보 증가","탐지 감소 0-5개 (최대: I5_ON_jackknife_min); 역방향 경보 증가: I3_ON_annihilator 6/120, I3_rival_raw4_current 6/120, I5_ON_jackknife_min 6/120",True,outputs/sec2_load_mode_feature_variants/full_reads.csv
+2.8절 표 2-7a 공분산,"축소 추정(Ledoit-Wolf): 실제 이상, 운전변화 경보","20번 사이클 상실, 22 → 33/176",상실 [20]; 정방향 주의 22 → 33/176; 판정 KILL,True,outputs/sec2_covariance_shrinkage/verdict.json
+4.7절,"학습 정상 176개: 0-351 하나 걸러 vs 앞쪽 0-175 (엄격, 비대상 18개 중)","하나 걸러 탐지 유지, 앞쪽만 1개 놓침","0-351 전체 18/18, 하나 걸러 18/18, 앞쪽 0-175 17/18",True,outputs/sec2_covariance_shrinkage/diagnostic_training_amount.csv
+2.2·2.8절,임계값 조합 전수 확인 (예산별),"약 150만 개, 더 낮출 조합 없음; 엄격 3개 · 주의 20개","엄격 1,547,439 · 주의 1,468,547개 확인, 더 낮출 수 있는 조합 0; 낮출 수 없는 조합 엄격 3 · 주의 20",True,outputs/sec2_operating_point_audit/run1/A5_dominance.csv
+3.3절,같은 날 대조 임계값 구간에서 맞춘 경보,엄격 0/44 · 주의 2/44,forward 1/120 → 0/44; forward 6/120 → 2/44; backward 1/120 → 0/44; backward 6/120 → 2/44,True,outputs/sec2_operating_point_audit/run1/A8_integer_budget.csv
+2.8절 표 2-7a 적응형 기준,"정상 중심 실시간 추적: 운전변화 경보, 주입 지속 이상","8 → 8, 지속 이상까지 따라가 탐지 손실",정방향 엄격 8 → 8/176; 기준 5(지속 이상 탐지 손실 ≤ 2pp) FAIL; 판정 KILL,True,"outputs/sec2_adaptive_center_tracking/run1/normal_false_alarms.csv, criteria.csv, verdict.json"
+3.3절,정방향 운전변화에서 평균 수준 이동이 설명하는 몫,7-17%,7%-17%,True,outputs/sec2_adaptive_center_tracking/run1/mean_shift_EOF.csv
+2.8절 표 2-7a 시점 결합,시점별 점수 누적: 주입 이상 탐지(정방향 엄격),"248 → 63/4,008","주입 탐지 248 → 63/4,008; 판정 KILL",True,outputs/sec2_sequential_score_accumulation/run1/single_shot_rates.csv
+2.8절 표 2-7a 시점 결합,"시점별 점수 누적: 운전변화 경보, 실제 이상","8 → 2, 20번 사이클 상실",정방향 엄격 운전변화 8 → 2/176; 실제 상실 1개,True,"outputs/sec2_sequential_score_accumulation/run1/real_pairs_summary.csv, normal_false_alarms.csv; 상실 사이클 번호는 real_pairs.csv"
+4.2절 표 4-2,주의 전용 경보 (같은 날 운전변화),14/176 (7.95%) · 3/176 (1.70%),"정방향 14/176 (7.95%), 역방향 3/176 (1.70%)",True,outputs/sec4_alarm_recheck_replay/within_day_consecutive_alarms.csv
+4.2절,재검사 규칙 재생 계산 (같은 날 운전변화),"엄격 8 → 0, 역방향 2 → 0, 주의 22건 중 3쌍","엄격 정방향 8건 → 확정 0, 역방향 2건 → 확정 0; 주의 22건 중 이어진 쌍 3",True,outputs/sec4_alarm_recheck_replay/within_day_consecutive_alarms.csv
+4.2절,이상 기록의 확정 지연,"한 사이클(약 8.8초) 늦어짐, 미탐 3·8·18번은 떨어져 있음","첫 경보 사이클 0, 확정 사이클 1, 지연 8.78초; 미탐 [3, 8, 18]",True,outputs/sec4_alarm_recheck_replay/abnormal_confirmation_delay.csv
+4.2절,시간당: 사이클 · 엄격 명목 · 주의 명목 · 엄격 정방향 실측 · (주의 정방향 실측),약 470 · 약 4 · 약 23 · 약 21 · —,467.2 · 3.9 · 23.4 · 21.2 · 58.4,True,outputs/sec4_alarm_recheck_replay/alarm_load_per_hour.csv
+"4.2절 표 4-2, 4.3절 그림 4-1",오경보 예산 c별 정상 경보와 주입 전류 변화 탐지 (정방향),"c=0 8/176·53/334, c=2 22/176·112/334 (그림: c=3 약 15%·39%, c=4 약 27%·51%)","c=0: 정상 8/176, 주입 전류 강도 2 53/334; c=2: 정상 22/176, 주입 전류 강도 2 112/334; c=3: 정상 27/176, 주입 전류 강도 2 131/334; c=4: 정상 47/176, 주입 전류 강도 2 170/334",True,outputs/sec2_sequential_score_accumulation/run1/budget_curve.csv
+3.6절 표 3-4,"첫 경보 시점 점수 ÷ 임계값, 미탐 3개의 0.3초 안 최대비",중앙 7.0배; 0.28 · 0.62 · 0.40,첫 경보 점수/임계값 중앙 6.97배; 미탐 최대비 0.28 · 0.62 · 0.40,True,outputs/sec2_operating_point_audit/run1/A10_abnormal_detected.csv
+6.3절 표 6-2,프로젝트 코드 없이 다시 구현한 재계산,22/22 일치,"22개 항목, 전부 통과 = True",True,outputs/sec2_operating_point_audit/independent_recomputation.json
+2.7절 표 2-6,PACE (정상 0-351),AUROC 0.993; 엄격 18 (0); 주의 18 (0),AUROC 0.993; 엄격 18 (0); 주의 18 (0),True,"outputs/sec2_synthetic_nn_read/analysis/threshold_free.csv, retrospective_headline.csv"
+2.7절 표 2-6,PACE (정상 0-219),AUROC 0.992; 엄격 17 (0); 주의 18 (0),AUROC 0.992; 엄격 17 (0); 주의 18 (0),True,"outputs/sec2_synthetic_nn_read/analysis/threshold_free.csv, retrospective_headline.csv"
+2.7절 표 2-6,합성 기본 신경망,AUROC 0.936 (0.902-0.978); 엄격 16.0 (0.33); 주의 17.0 (0.67),AUROC 0.936 (0.902-0.978); 엄격 16.0 (0.33); 주의 17.0 (0.67),True,"outputs/sec2_synthetic_nn_read/analysis/threshold_free.csv, retrospective_headline.csv"
+2.7절 표 2-6,+ 관측 가시성,AUROC 0.936 (0.902-0.978); 엄격 15.0 (0.67); 주의 16.7 (1.00),AUROC 0.936 (0.902-0.978); 엄격 15.0 (0.67); 주의 16.7 (1.00),True,"outputs/sec2_synthetic_nn_read/analysis/threshold_free.csv, retrospective_headline.csv"
+2.7절 표 2-6,난이도 재가중 신경망 (LfF),AUROC 0.519 (0.362-0.672); 엄격 4.3 (1.67); 주의 6.0 (9.33),AUROC 0.519 (0.362-0.672); 엄격 4.3 (1.67); 주의 6.0 (9.33),True,"outputs/sec2_synthetic_nn_read/analysis/threshold_free.csv, retrospective_headline.csv"
+2.7절 표 2-6,출력층 재학습,AUROC 0.937 (0.897-0.977); 엄격 14.7 (0.67); 주의 16.7 (0.67),AUROC 0.937 (0.897-0.977); 엄격 14.7 (0.67); 주의 16.7 (0.67),True,"outputs/sec2_synthetic_nn_read/analysis/threshold_free.csv, retrospective_headline.csv"
+2.7절 표 2-6,+ 정상-합성 혼합 (CAPMix),AUROC 0.945 (0.914-0.975); 엄격 15.3 (0.67); 주의 17.0 (0.67),AUROC 0.945 (0.914-0.975); 엄격 15.3 (0.67); 주의 17.0 (0.67),True,"outputs/sec2_synthetic_nn_read/analysis/threshold_free.csv, retrospective_headline.csv"
+2.7절 표 2-6,+ 난이도 가중,AUROC 0.939 (0.904-0.978); 엄격 15.3 (0.67); 주의 17.0 (1.00),AUROC 0.939 (0.904-0.978); 엄격 15.3 (0.67); 주의 17.0 (1.00),True,"outputs/sec2_synthetic_nn_read/analysis/threshold_free.csv, retrospective_headline.csv"
+2.7절 표 2-6,+ 영향 가중 (IMPACT),AUROC 0.948 (0.909-0.977); 엄격 16.3 (0.67); 주의 18.0 (0.67),AUROC 0.948 (0.909-0.977); 엄격 16.3 (0.67); 주의 18.0 (0.67),True,"outputs/sec2_synthetic_nn_read/analysis/threshold_free.csv, retrospective_headline.csv"
+2.7절 표 2-6,+ 난이도·영향 결합,AUROC 0.948 (0.906-0.976); 엄격 16.0 (0.67); 주의 17.7 (1.67),AUROC 0.948 (0.906-0.976); 엄격 16.0 (0.67); 주의 17.7 (1.67),True,"outputs/sec2_synthetic_nn_read/analysis/threshold_free.csv, retrospective_headline.csv"
+2.7절 표 2-6,가중 무작위 대조,AUROC 0.945 (0.914-0.978); 엄격 15.0 (0.67); 주의 17.3 (0.67),AUROC 0.945 (0.914-0.978); 엄격 15.0 (0.67); 주의 17.3 (0.67),True,"outputs/sec2_synthetic_nn_read/analysis/threshold_free.csv, retrospective_headline.csv"
+2.7절 표 2-6,+ 실제 정상 추가,AUROC 0.953 (0.919-0.978); 엄격 16.0 (0.33); 주의 17.7 (1.33),AUROC 0.953 (0.919-0.978); 엄격 16.0 (0.33); 주의 17.7 (1.33),True,"outputs/sec2_synthetic_nn_read/analysis/threshold_free.csv, retrospective_headline.csv"
+2.7절 단계 ⑤,개발용 실제 정상 손실: 실제 정상 추가 / 결합 가중 / 혼합만,0.473 / 0.487 / 0.528,0.473 / 0.487 / 0.528,True,outputs/sec2_synthetic_nn_train/sequential/normal_loss_priority_summary.csv
+2.7절 판정,엄격 예산 정상 경보 결합 가중 vs 혼합만 (개발 66 · 정방향 176 · 역방향 176),3.67 vs 3.67; 21.3 vs 20.0; 16.3 vs 18.3,primary 3.67 vs 3.67; forward 21.33 vs 20.00; reverse 16.33 vs 18.33,True,outputs/sec2_synthetic_nn_train/sequential/normal_loss_priority_summary.csv
+"2.7절, 3.5절",주입 전류 변화 강도 2 (주의): 혼합 구성 vs PACE(0-219),71% vs 32%,71% vs 32%,True,outputs/sec2_synthetic_nn_read/analysis/locked_headline.csv
+3.5절 표 3-3,주입 변화 탐지율 강도 0.25/0.5/1/2 — P01 current shift onset1,0.09 0.09 0.11 0.32,0.09 0.09 0.11 0.32,True,outputs/sec2_synthetic_nn_read/analysis/locked_headline.csv
+3.5절 표 3-3,주입 변화 탐지율 강도 0.25/0.5/1/2 — P02 vibration-1 shift onset1,0.10 0.10 0.11 0.12,0.10 0.10 0.11 0.12,True,outputs/sec2_synthetic_nn_read/analysis/locked_headline.csv
+3.5절 표 3-3,주입 변화 탐지율 강도 0.25/0.5/1/2 — P04 held-family AI0 sample3,0.10 0.09 0.09 0.11,0.10 0.09 0.09 0.11,True,outputs/sec2_synthetic_nn_read/analysis/locked_headline.csv
+3.5절 표 3-3,센서 이득 +2% 경보 vs 주입 없는 정상,6/59 vs 6/60,6/59 vs 6/60,True,outputs/sec2_synthetic_nn_read/analysis/locked_headline.csv
+3.6절 표 3-4,미탐: 길이 20-39샘플 사이클 vs 나머지,3/5 vs 0/16,3/5 vs 0/16,True,outputs/sec2_synthetic_nn_read/analysis/condition_slices.csv
+2.7절 단계 ② (첫 실험 기록),직접 구현 LfF 마지막 회차 가중 합과 정상 출력 (0.3초),"정상 약 800-920, 합성 약 3,700, 정상 출력 0.77-0.81","정상 802-920, 합성 3677-3726, 정상 출력 0.77-0.81",True,records/synthetic_nn_first_study/training_history.csv

@@ -1,0 +1,67 @@
+{
+  "status": "PARTIAL PRESERVED OBSERVATIONS; full controls files lost on second restore; identical rerun pending",
+  "primary_checkpoint": "ee9e1db7a5450edffdf0320478dae0c0cea90377",
+  "normal_BCE_n4_mean": {
+    "forward": {
+      "SYN-HCAP": 0.730789,
+      "SYN-HFAIL": 0.718691,
+      "SYN-HINF": 0.685066,
+      "SYN-HMORE": 0.595731,
+      "SYN-HOFF": 1.621721,
+      "SYN-HSEQ": 0.66804,
+      "SYN-HSHUFF": 0.730984,
+      "SYN-OCE": 1.998871,
+      "SYN-OLFF": 3.5542,
+      "SYN-OVCE": 1.998871
+    },
+    "reverse": {
+      "SYN-HCAP": 0.665459,
+      "SYN-HFAIL": 0.655561,
+      "SYN-HINF": 0.625007,
+      "SYN-HMORE": 0.559437,
+      "SYN-HOFF": 1.457567,
+      "SYN-HSEQ": 0.611393,
+      "SYN-HSHUFF": 0.665448,
+      "SYN-OCE": 1.715698,
+      "SYN-OLFF": 2.622995,
+      "SYN-OVCE": 1.715698
+    }
+  },
+  "alarms_n4_budget1_mean": {
+    "forward": {
+      "SYN-HCAP": 20,
+      "SYN-HFAIL": 19.333333,
+      "SYN-HINF": 21.666667,
+      "SYN-HMORE": 21.333333,
+      "SYN-HSEQ": 21.333333,
+      "SYN-HSHUFF": 19.666667,
+      "SYN-OLFF": 12.333333
+    },
+    "reverse": {
+      "SYN-HCAP": 18.333333,
+      "SYN-HFAIL": 18,
+      "SYN-HINF": 18,
+      "SYN-HMORE": 18.666667,
+      "SYN-HSEQ": 16.333333,
+      "SYN-HSHUFF": 18.333333,
+      "SYN-OLFF": 7
+    }
+  },
+  "denominators": {
+    "forward": {
+      "loss": 167,
+      "alarms": 176
+    },
+    "reverse": {
+      "loss": 167,
+      "alarms": 176
+    }
+  },
+  "original_forward_acceptance": {
+    "constraints_pass": false,
+    "strict_normal_benefit": false,
+    "provisional_accept": false
+  },
+  "g5_frozen_or_read": false,
+  "notebook_executed": false
+}

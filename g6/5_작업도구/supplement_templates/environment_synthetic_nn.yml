@@ -1,0 +1,12 @@
+# KAMP 2026 과제 ③ PACE 보충 실험 ② — Anaconda 환경 (PyTorch, CPU 전용)
+#   conda env create -f environment_synthetic_nn.yml
+#   conda activate kamp2026-synthetic-nn
+#   jupyter notebook RUN_PART2_synthetic_nn.ipynb   (메뉴 Kernel → Restart & Run All, 약 30분)
+name: kamp2026-synthetic-nn
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+    - -r requirements_synthetic_nn.txt

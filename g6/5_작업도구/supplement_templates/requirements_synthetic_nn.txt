@@ -1,0 +1,13 @@
+# KAMP 2026 과제 ③ PACE 보충 실험 ② 합성 이상 학습 신경망 — Python 3.12, CPU 전용
+# 개발 저장소 기록 실행: torch 2.14.1+cpu (PyTorch CPU 색인). PyPI의 torch==2.14.1도 CPU에서 같은 결과 범위로 실행됨(README 참조).
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+scikit-learn==1.8.0
+matplotlib==3.10.8
+torch==2.14.1+cpu
+nbformat>=5.9
+ipykernel==7.3.0
+nbconvert==7.17.1
+notebook>=7.0

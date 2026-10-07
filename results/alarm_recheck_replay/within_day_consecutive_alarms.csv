@@ -1,0 +1,7 @@
+direction,tier,report_bursts,alarms,alarm_rate_pct,alarm_ids,consecutive_pairs,consecutive_pair_ids,confirmed_by_next_cycle,strict_subset_of_caution
+forward,strict 1/120,176,8,4.55,"[198, 229, 241, 276, 301, 322, 325, 331]",0,[],0,True
+forward,caution 6/120,176,22,12.5,"[193, 198, 199, 204, 207, 224, 229, 241, 276, 283, 289, 301, 303, 317, 319, 320, 322, 325, 331, 332, 334, 348]",3,"[(198, 199), (319, 320), (331, 332)]",3,True
+forward,caution only (caution minus strict),176,14,7.95,"[193, 199, 204, 207, 224, 283, 289, 303, 317, 319, 320, 332, 334, 348]",1,"[(319, 320)]",1,True
+backward,strict 1/120,176,2,1.14,"[99, 168]",0,[],0,True
+backward,caution 6/120,176,5,2.84,"[99, 101, 136, 149, 168]",0,[],0,True
+backward,caution only (caution minus strict),176,3,1.7,"[101, 136, 149]",0,[],0,True

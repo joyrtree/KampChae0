@@ -1,0 +1,5 @@
+budget,arm,of,B_detected,arm_detected,both_none,added,lost,earlier,same,later,B_first_n2,B_first_n3,B_first_n4,arm_first_n2,arm_first_n3,arm_first_n4
+1/120,B-MONO,21,18,18,3,0,0,0,18,0,12,4,2,12,4,2
+1/120,B-SEQ,21,18,17,3,0,1,0,17,0,12,4,2,12,4,1
+6/120,B-MONO,21,18,18,3,0,0,0,18,0,12,4,2,12,4,2
+6/120,B-SEQ,21,18,17,3,0,1,1,16,0,12,4,2,13,3,1

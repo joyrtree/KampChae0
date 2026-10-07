@@ -1,0 +1,33 @@
+{
+  "argv": [
+    "/home/user/KampChae0/src/kamp/exp021_bseq.py",
+    "--preverify",
+    "--out",
+    "results/exp021/preverify"
+  ],
+  "card_ok_before_after": [
+    true,
+    true
+  ],
+  "card_sha256_after": "9d16fa0228cde768a9f52fa15107f5096125ebc88dd854b9379c56d5944b70ba",
+  "card_sha256_before": "9d16fa0228cde768a9f52fa15107f5096125ebc88dd854b9379c56d5944b70ba",
+  "finished_kst": "2026-10-07T00:29:12+09:00",
+  "mode": "preverify",
+  "module_sha256": "c23a58c77b3c8c188afe041eebd2ab113435a9bed6a89a71be9e838c8edf2434",
+  "numpy": "2.4.4",
+  "out": "results/exp021/preverify",
+  "pandas": "3.0.2",
+  "platform": "Linux-6.18.44-fc-v70-x86_64-with-glibc2.39",
+  "python": "3.11.15",
+  "started_kst": "2026-10-07T00:29:00+09:00",
+  "verification": {
+    "B_MONO_equals_B": "PASS",
+    "B_reference": "PASS",
+    "B_synthetic_cases": "PASS",
+    "b_n_finite_positive": "PASS",
+    "boundary": "PASS",
+    "generator_inputs": "PASS",
+    "prefix_causality": "PASS"
+  },
+  "wall_seconds": 11.72
+}

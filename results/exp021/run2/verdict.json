@@ -1,0 +1,1093 @@
+{
+  "criteria": {
+    "1": "FAIL",
+    "2": "FAIL",
+    "3": "FAIL",
+    "4": "FAIL",
+    "5": "FAIL"
+  },
+  "detail": {
+    "1": [
+      {
+        "B": 8,
+        "SEQ": 2,
+        "budget": "1/120",
+        "direction": "forward",
+        "of": 176
+      },
+      {
+        "B": 22,
+        "SEQ": 25,
+        "budget": "6/120",
+        "direction": "forward",
+        "of": 176
+      },
+      {
+        "B": 2,
+        "SEQ": 0,
+        "budget": "1/120",
+        "direction": "backward",
+        "of": 176
+      },
+      {
+        "B": 5,
+        "SEQ": 8,
+        "budget": "6/120",
+        "direction": "backward",
+        "of": 176
+      }
+    ],
+    "2": [
+      {
+        "B": 8,
+        "SEQ": 2,
+        "budget": "1/120",
+        "direction": "forward",
+        "of": 167
+      },
+      {
+        "B": 26,
+        "SEQ": 28,
+        "budget": "6/120",
+        "direction": "forward",
+        "of": 167
+      },
+      {
+        "B": 5,
+        "SEQ": 1,
+        "budget": "1/120",
+        "direction": "backward",
+        "of": 167
+      },
+      {
+        "B": 8,
+        "SEQ": 9,
+        "budget": "6/120",
+        "direction": "backward",
+        "of": 167
+      }
+    ],
+    "3": [
+      {
+        "TP_B": 18,
+        "TP_SEQ": 4,
+        "budget": "1/120",
+        "card_id": "SC-P01",
+        "den": 334,
+        "direction": "forward",
+        "loss_pp": 4.191616766467066,
+        "ok": false,
+        "onset": 1,
+        "severity": 0.25
+      },
+      {
+        "TP_B": 45,
+        "TP_SEQ": 48,
+        "budget": "6/120",
+        "card_id": "SC-P01",
+        "den": 334,
+        "direction": "forward",
+        "loss_pp": -0.8982035928143712,
+        "ok": true,
+        "onset": 1,
+        "severity": 0.25
+      },
+      {
+        "TP_B": 4,
+        "TP_SEQ": 1,
+        "budget": "1/120",
+        "card_id": "SC-P01",
+        "den": 334,
+        "direction": "backward",
+        "loss_pp": 0.8982035928143712,
+        "ok": true,
+        "onset": 1,
+        "severity": 0.25
+      },
+      {
+        "TP_B": 12,
+        "TP_SEQ": 14,
+        "budget": "6/120",
+        "card_id": "SC-P01",
+        "den": 334,
+        "direction": "backward",
+        "loss_pp": -0.5988023952095808,
+        "ok": true,
+        "onset": 1,
+        "severity": 0.25
+      },
+      {
+        "TP_B": 18,
+        "TP_SEQ": 5,
+        "budget": "1/120",
+        "card_id": "SC-P01",
+        "den": 334,
+        "direction": "forward",
+        "loss_pp": 3.8922155688622753,
+        "ok": false,
+        "onset": 1,
+        "severity": 0.5
+      },
+      {
+        "TP_B": 46,
+        "TP_SEQ": 53,
+        "budget": "6/120",
+        "card_id": "SC-P01",
+        "den": 334,
+        "direction": "forward",
+        "loss_pp": -2.095808383233533,
+        "ok": true,
+        "onset": 1,
+        "severity": 0.5
+      },
+      {
+        "TP_B": 5,
+        "TP_SEQ": 1,
+        "budget": "1/120",
+        "card_id": "SC-P01",
+        "den": 334,
+        "direction": "backward",
+        "loss_pp": 1.1976047904191616,
+        "ok": true,
+        "onset": 1,
+        "severity": 0.5
+      },
+      {
+        "TP_B": 15,
+        "TP_SEQ": 17,
+        "budget": "6/120",
+        "card_id": "SC-P01",
+        "den": 334,
+        "direction": "backward",
+        "loss_pp": -0.5988023952095808,
+        "ok": true,
+        "onset": 1,
+        "severity": 0.5
+      },
+      {
+        "TP_B": 23,
+        "TP_SEQ": 7,
+        "budget": "1/120",
+        "card_id": "SC-P01",
+        "den": 334,
+        "direction": "forward",
+        "loss_pp": 4.790419161676646,
+        "ok": false,
+        "onset": 1,
+        "severity": 1.0
+      },
+      {
+        "TP_B": 56,
+        "TP_SEQ": 60,
+        "budget": "6/120",
+        "card_id": "SC-P01",
+        "den": 334,
+        "direction": "forward",
+        "loss_pp": -1.1976047904191616,
+        "ok": true,
+        "onset": 1,
+        "severity": 1.0
+      },
+      {
+        "TP_B": 7,
+        "TP_SEQ": 2,
+        "budget": "1/120",
+        "card_id": "SC-P01",
+        "den": 334,
+        "direction": "backward",
+        "loss_pp": 1.4970059880239521,
+        "ok": true,
+        "onset": 1,
+        "severity": 1.0
+      },
+      {
+        "TP_B": 18,
+        "TP_SEQ": 29,
+        "budget": "6/120",
+        "card_id": "SC-P01",
+        "den": 334,
+        "direction": "backward",
+        "loss_pp": -3.2934131736526946,
+        "ok": true,
+        "onset": 1,
+        "severity": 1.0
+      },
+      {
+        "TP_B": 53,
+        "TP_SEQ": 12,
+        "budget": "1/120",
+        "card_id": "SC-P01",
+        "den": 334,
+        "direction": "forward",
+        "loss_pp": 12.275449101796408,
+        "ok": false,
+        "onset": 1,
+        "severity": 2.0
+      },
+      {
+        "TP_B": 112,
+        "TP_SEQ": 106,
+        "budget": "6/120",
+        "card_id": "SC-P01",
+        "den": 334,
+        "direction": "forward",
+        "loss_pp": 1.7964071856287425,
+        "ok": true,
+        "onset": 1,
+        "severity": 2.0
+      },
+      {
+        "TP_B": 18,
+        "TP_SEQ": 11,
+        "budget": "1/120",
+        "card_id": "SC-P01",
+        "den": 334,
+        "direction": "backward",
+        "loss_pp": 2.095808383233533,
+        "ok": false,
+        "onset": 1,
+        "severity": 2.0
+      },
+      {
+        "TP_B": 66,
+        "TP_SEQ": 73,
+        "budget": "6/120",
+        "card_id": "SC-P01",
+        "den": 334,
+        "direction": "backward",
+        "loss_pp": -2.095808383233533,
+        "ok": true,
+        "onset": 1,
+        "severity": 2.0
+      },
+      {
+        "TP_B": 16,
+        "TP_SEQ": 4,
+        "budget": "1/120",
+        "card_id": "SC-P02",
+        "den": 334,
+        "direction": "forward",
+        "loss_pp": 3.592814371257485,
+        "ok": false,
+        "onset": 1,
+        "severity": 0.25
+      },
+      {
+        "TP_B": 44,
+        "TP_SEQ": 44,
+        "budget": "6/120",
+        "card_id": "SC-P02",
+        "den": 334,
+        "direction": "forward",
+        "loss_pp": 0.0,
+        "ok": true,
+        "onset": 1,
+        "severity": 0.25
+      },
+      {
+        "TP_B": 6,
+        "TP_SEQ": 1,
+        "budget": "1/120",
+        "card_id": "SC-P02",
+        "den": 334,
+        "direction": "backward",
+        "loss_pp": 1.4970059880239521,
+        "ok": true,
+        "onset": 1,
+        "severity": 0.25
+      },
+      {
+        "TP_B": 9,
+        "TP_SEQ": 15,
+        "budget": "6/120",
+        "card_id": "SC-P02",
+        "den": 334,
+        "direction": "backward",
+        "loss_pp": -1.7964071856287425,
+        "ok": true,
+        "onset": 1,
+        "severity": 0.25
+      },
+      {
+        "TP_B": 17,
+        "TP_SEQ": 4,
+        "budget": "1/120",
+        "card_id": "SC-P02",
+        "den": 334,
+        "direction": "forward",
+        "loss_pp": 3.8922155688622753,
+        "ok": false,
+        "onset": 1,
+        "severity": 0.5
+      },
+      {
+        "TP_B": 46,
+        "TP_SEQ": 45,
+        "budget": "6/120",
+        "card_id": "SC-P02",
+        "den": 334,
+        "direction": "forward",
+        "loss_pp": 0.2994011976047904,
+        "ok": true,
+        "onset": 1,
+        "severity": 0.5
+      },
+      {
+        "TP_B": 6,
+        "TP_SEQ": 1,
+        "budget": "1/120",
+        "card_id": "SC-P02",
+        "den": 334,
+        "direction": "backward",
+        "loss_pp": 1.4970059880239521,
+        "ok": true,
+        "onset": 1,
+        "severity": 0.5
+      },
+      {
+        "TP_B": 11,
+        "TP_SEQ": 16,
+        "budget": "6/120",
+        "card_id": "SC-P02",
+        "den": 334,
+        "direction": "backward",
+        "loss_pp": -1.4970059880239521,
+        "ok": true,
+        "onset": 1,
+        "severity": 0.5
+      },
+      {
+        "TP_B": 17,
+        "TP_SEQ": 4,
+        "budget": "1/120",
+        "card_id": "SC-P02",
+        "den": 334,
+        "direction": "forward",
+        "loss_pp": 3.8922155688622753,
+        "ok": false,
+        "onset": 1,
+        "severity": 1.0
+      },
+      {
+        "TP_B": 49,
+        "TP_SEQ": 49,
+        "budget": "6/120",
+        "card_id": "SC-P02",
+        "den": 334,
+        "direction": "forward",
+        "loss_pp": 0.0,
+        "ok": true,
+        "onset": 1,
+        "severity": 1.0
+      },
+      {
+        "TP_B": 5,
+        "TP_SEQ": 1,
+        "budget": "1/120",
+        "card_id": "SC-P02",
+        "den": 334,
+        "direction": "backward",
+        "loss_pp": 1.1976047904191616,
+        "ok": true,
+        "onset": 1,
+        "severity": 1.0
+      },
+      {
+        "TP_B": 15,
+        "TP_SEQ": 18,
+        "budget": "6/120",
+        "card_id": "SC-P02",
+        "den": 334,
+        "direction": "backward",
+        "loss_pp": -0.8982035928143712,
+        "ok": true,
+        "onset": 1,
+        "severity": 1.0
+      },
+      {
+        "TP_B": 23,
+        "TP_SEQ": 4,
+        "budget": "1/120",
+        "card_id": "SC-P02",
+        "den": 334,
+        "direction": "forward",
+        "loss_pp": 5.688622754491018,
+        "ok": false,
+        "onset": 1,
+        "severity": 2.0
+      },
+      {
+        "TP_B": 58,
+        "TP_SEQ": 64,
+        "budget": "6/120",
+        "card_id": "SC-P02",
+        "den": 334,
+        "direction": "forward",
+        "loss_pp": -1.7964071856287425,
+        "ok": true,
+        "onset": 1,
+        "severity": 2.0
+      },
+      {
+        "TP_B": 7,
+        "TP_SEQ": 1,
+        "budget": "1/120",
+        "card_id": "SC-P02",
+        "den": 334,
+        "direction": "backward",
+        "loss_pp": 1.7964071856287425,
+        "ok": true,
+        "onset": 1,
+        "severity": 2.0
+      },
+      {
+        "TP_B": 25,
+        "TP_SEQ": 26,
+        "budget": "6/120",
+        "card_id": "SC-P02",
+        "den": 334,
+        "direction": "backward",
+        "loss_pp": -0.2994011976047904,
+        "ok": true,
+        "onset": 1,
+        "severity": 2.0
+      },
+      {
+        "TP_B": 15,
+        "TP_SEQ": 4,
+        "budget": "1/120",
+        "card_id": "SC-P04",
+        "den": 334,
+        "direction": "forward",
+        "loss_pp": 3.2934131736526946,
+        "ok": false,
+        "onset": 3,
+        "severity": 0.25
+      },
+      {
+        "TP_B": 27,
+        "TP_SEQ": 17,
+        "budget": "6/120",
+        "card_id": "SC-P04",
+        "den": 334,
+        "direction": "forward",
+        "loss_pp": 2.9940119760479043,
+        "ok": false,
+        "onset": 3,
+        "severity": 0.25
+      },
+      {
+        "TP_B": 4,
+        "TP_SEQ": 0,
+        "budget": "1/120",
+        "card_id": "SC-P04",
+        "den": 334,
+        "direction": "backward",
+        "loss_pp": 1.1976047904191616,
+        "ok": true,
+        "onset": 3,
+        "severity": 0.25
+      },
+      {
+        "TP_B": 7,
+        "TP_SEQ": 10,
+        "budget": "6/120",
+        "card_id": "SC-P04",
+        "den": 334,
+        "direction": "backward",
+        "loss_pp": -0.8982035928143712,
+        "ok": true,
+        "onset": 3,
+        "severity": 0.25
+      },
+      {
+        "TP_B": 14,
+        "TP_SEQ": 5,
+        "budget": "1/120",
+        "card_id": "SC-P04",
+        "den": 334,
+        "direction": "forward",
+        "loss_pp": 2.694610778443114,
+        "ok": false,
+        "onset": 3,
+        "severity": 0.5
+      },
+      {
+        "TP_B": 28,
+        "TP_SEQ": 18,
+        "budget": "6/120",
+        "card_id": "SC-P04",
+        "den": 334,
+        "direction": "forward",
+        "loss_pp": 2.9940119760479043,
+        "ok": false,
+        "onset": 3,
+        "severity": 0.5
+      },
+      {
+        "TP_B": 4,
+        "TP_SEQ": 0,
+        "budget": "1/120",
+        "card_id": "SC-P04",
+        "den": 334,
+        "direction": "backward",
+        "loss_pp": 1.1976047904191616,
+        "ok": true,
+        "onset": 3,
+        "severity": 0.5
+      },
+      {
+        "TP_B": 8,
+        "TP_SEQ": 10,
+        "budget": "6/120",
+        "card_id": "SC-P04",
+        "den": 334,
+        "direction": "backward",
+        "loss_pp": -0.5988023952095808,
+        "ok": true,
+        "onset": 3,
+        "severity": 0.5
+      },
+      {
+        "TP_B": 16,
+        "TP_SEQ": 5,
+        "budget": "1/120",
+        "card_id": "SC-P04",
+        "den": 334,
+        "direction": "forward",
+        "loss_pp": 3.2934131736526946,
+        "ok": false,
+        "onset": 3,
+        "severity": 1.0
+      },
+      {
+        "TP_B": 31,
+        "TP_SEQ": 16,
+        "budget": "6/120",
+        "card_id": "SC-P04",
+        "den": 334,
+        "direction": "forward",
+        "loss_pp": 4.491017964071856,
+        "ok": false,
+        "onset": 3,
+        "severity": 1.0
+      },
+      {
+        "TP_B": 4,
+        "TP_SEQ": 1,
+        "budget": "1/120",
+        "card_id": "SC-P04",
+        "den": 334,
+        "direction": "backward",
+        "loss_pp": 0.8982035928143712,
+        "ok": true,
+        "onset": 3,
+        "severity": 1.0
+      },
+      {
+        "TP_B": 6,
+        "TP_SEQ": 13,
+        "budget": "6/120",
+        "card_id": "SC-P04",
+        "den": 334,
+        "direction": "backward",
+        "loss_pp": -2.095808383233533,
+        "ok": true,
+        "onset": 3,
+        "severity": 1.0
+      },
+      {
+        "TP_B": 18,
+        "TP_SEQ": 5,
+        "budget": "1/120",
+        "card_id": "SC-P04",
+        "den": 334,
+        "direction": "forward",
+        "loss_pp": 3.8922155688622753,
+        "ok": false,
+        "onset": 3,
+        "severity": 2.0
+      },
+      {
+        "TP_B": 44,
+        "TP_SEQ": 21,
+        "budget": "6/120",
+        "card_id": "SC-P04",
+        "den": 334,
+        "direction": "forward",
+        "loss_pp": 6.88622754491018,
+        "ok": false,
+        "onset": 3,
+        "severity": 2.0
+      },
+      {
+        "TP_B": 3,
+        "TP_SEQ": 2,
+        "budget": "1/120",
+        "card_id": "SC-P04",
+        "den": 334,
+        "direction": "backward",
+        "loss_pp": 0.2994011976047904,
+        "ok": true,
+        "onset": 3,
+        "severity": 2.0
+      },
+      {
+        "TP_B": 6,
+        "TP_SEQ": 12,
+        "budget": "6/120",
+        "card_id": "SC-P04",
+        "den": 334,
+        "direction": "backward",
+        "loss_pp": -1.7964071856287425,
+        "ok": true,
+        "onset": 3,
+        "severity": 2.0
+      }
+    ],
+    "4": [
+      {
+        "B_detected": 18,
+        "budget": "1/120",
+        "later": [],
+        "lost": [
+          20
+        ]
+      },
+      {
+        "B_detected": 18,
+        "budget": "6/120",
+        "later": [],
+        "lost": [
+          20
+        ]
+      }
+    ],
+    "5": {
+      "A": false,
+      "A_combos": [
+        {
+          "all_four": false,
+          "card_id": "SC-P01",
+          "cells": [
+            {
+              "B": 9,
+              "SEQ": 3,
+              "budget": "1/120",
+              "den": 334,
+              "direction": "forward",
+              "ok": false
+            },
+            {
+              "B": 50,
+              "SEQ": 55,
+              "budget": "6/120",
+              "den": 334,
+              "direction": "forward",
+              "ok": false
+            },
+            {
+              "B": 2,
+              "SEQ": 2,
+              "budget": "1/120",
+              "den": 334,
+              "direction": "backward",
+              "ok": false
+            },
+            {
+              "B": 7,
+              "SEQ": 25,
+              "budget": "6/120",
+              "den": 334,
+              "direction": "backward",
+              "ok": true
+            }
+          ],
+          "severity": 1.0
+        },
+        {
+          "all_four": false,
+          "card_id": "SC-P01",
+          "cells": [
+            {
+              "B": 10,
+              "SEQ": 5,
+              "budget": "1/120",
+              "den": 334,
+              "direction": "forward",
+              "ok": false
+            },
+            {
+              "B": 89,
+              "SEQ": 101,
+              "budget": "6/120",
+              "den": 334,
+              "direction": "forward",
+              "ok": false
+            },
+            {
+              "B": 7,
+              "SEQ": 8,
+              "budget": "1/120",
+              "den": 334,
+              "direction": "backward",
+              "ok": false
+            },
+            {
+              "B": 28,
+              "SEQ": 59,
+              "budget": "6/120",
+              "den": 334,
+              "direction": "backward",
+              "ok": true
+            }
+          ],
+          "severity": 2.0
+        },
+        {
+          "all_four": false,
+          "card_id": "SC-P02",
+          "cells": [
+            {
+              "B": 8,
+              "SEQ": 4,
+              "budget": "1/120",
+              "den": 334,
+              "direction": "forward",
+              "ok": false
+            },
+            {
+              "B": 47,
+              "SEQ": 46,
+              "budget": "6/120",
+              "den": 334,
+              "direction": "forward",
+              "ok": false
+            },
+            {
+              "B": 1,
+              "SEQ": 1,
+              "budget": "1/120",
+              "den": 334,
+              "direction": "backward",
+              "ok": false
+            },
+            {
+              "B": 5,
+              "SEQ": 11,
+              "budget": "6/120",
+              "den": 334,
+              "direction": "backward",
+              "ok": false
+            }
+          ],
+          "severity": 1.0
+        },
+        {
+          "all_four": false,
+          "card_id": "SC-P02",
+          "cells": [
+            {
+              "B": 9,
+              "SEQ": 3,
+              "budget": "1/120",
+              "den": 334,
+              "direction": "forward",
+              "ok": false
+            },
+            {
+              "B": 55,
+              "SEQ": 61,
+              "budget": "6/120",
+              "den": 334,
+              "direction": "forward",
+              "ok": false
+            },
+            {
+              "B": 2,
+              "SEQ": 1,
+              "budget": "1/120",
+              "den": 334,
+              "direction": "backward",
+              "ok": false
+            },
+            {
+              "B": 11,
+              "SEQ": 23,
+              "budget": "6/120",
+              "den": 334,
+              "direction": "backward",
+              "ok": false
+            }
+          ],
+          "severity": 2.0
+        }
+      ],
+      "B": false,
+      "B_combos": [
+        {
+          "all_four": false,
+          "card_id": "SC-P01",
+          "cells": [
+            {
+              "B": 23,
+              "SEQ": 7,
+              "budget": "1/120",
+              "den": 334,
+              "direction": "forward",
+              "ok": false
+            },
+            {
+              "B": 56,
+              "SEQ": 60,
+              "budget": "6/120",
+              "den": 334,
+              "direction": "forward",
+              "ok": false
+            },
+            {
+              "B": 7,
+              "SEQ": 2,
+              "budget": "1/120",
+              "den": 334,
+              "direction": "backward",
+              "ok": false
+            },
+            {
+              "B": 18,
+              "SEQ": 29,
+              "budget": "6/120",
+              "den": 334,
+              "direction": "backward",
+              "ok": false
+            }
+          ],
+          "onset": 1,
+          "severity": 1.0
+        },
+        {
+          "all_four": false,
+          "card_id": "SC-P01",
+          "cells": [
+            {
+              "B": 53,
+              "SEQ": 12,
+              "budget": "1/120",
+              "den": 334,
+              "direction": "forward",
+              "ok": false
+            },
+            {
+              "B": 112,
+              "SEQ": 106,
+              "budget": "6/120",
+              "den": 334,
+              "direction": "forward",
+              "ok": false
+            },
+            {
+              "B": 18,
+              "SEQ": 11,
+              "budget": "1/120",
+              "den": 334,
+              "direction": "backward",
+              "ok": false
+            },
+            {
+              "B": 66,
+              "SEQ": 73,
+              "budget": "6/120",
+              "den": 334,
+              "direction": "backward",
+              "ok": false
+            }
+          ],
+          "onset": 1,
+          "severity": 2.0
+        },
+        {
+          "all_four": false,
+          "card_id": "SC-P02",
+          "cells": [
+            {
+              "B": 17,
+              "SEQ": 4,
+              "budget": "1/120",
+              "den": 334,
+              "direction": "forward",
+              "ok": false
+            },
+            {
+              "B": 49,
+              "SEQ": 49,
+              "budget": "6/120",
+              "den": 334,
+              "direction": "forward",
+              "ok": false
+            },
+            {
+              "B": 5,
+              "SEQ": 1,
+              "budget": "1/120",
+              "den": 334,
+              "direction": "backward",
+              "ok": false
+            },
+            {
+              "B": 15,
+              "SEQ": 18,
+              "budget": "6/120",
+              "den": 334,
+              "direction": "backward",
+              "ok": false
+            }
+          ],
+          "onset": 1,
+          "severity": 1.0
+        },
+        {
+          "all_four": false,
+          "card_id": "SC-P02",
+          "cells": [
+            {
+              "B": 23,
+              "SEQ": 4,
+              "budget": "1/120",
+              "den": 334,
+              "direction": "forward",
+              "ok": false
+            },
+            {
+              "B": 58,
+              "SEQ": 64,
+              "budget": "6/120",
+              "den": 334,
+              "direction": "forward",
+              "ok": false
+            },
+            {
+              "B": 7,
+              "SEQ": 1,
+              "budget": "1/120",
+              "den": 334,
+              "direction": "backward",
+              "ok": false
+            },
+            {
+              "B": 25,
+              "SEQ": 26,
+              "budget": "6/120",
+              "den": 334,
+              "direction": "backward",
+              "ok": false
+            }
+          ],
+          "onset": 1,
+          "severity": 2.0
+        },
+        {
+          "all_four": false,
+          "card_id": "SC-P04",
+          "cells": [
+            {
+              "B": 16,
+              "SEQ": 5,
+              "budget": "1/120",
+              "den": 334,
+              "direction": "forward",
+              "ok": false
+            },
+            {
+              "B": 31,
+              "SEQ": 16,
+              "budget": "6/120",
+              "den": 334,
+              "direction": "forward",
+              "ok": false
+            },
+            {
+              "B": 4,
+              "SEQ": 1,
+              "budget": "1/120",
+              "den": 334,
+              "direction": "backward",
+              "ok": false
+            },
+            {
+              "B": 6,
+              "SEQ": 13,
+              "budget": "6/120",
+              "den": 334,
+              "direction": "backward",
+              "ok": false
+            }
+          ],
+          "onset": 3,
+          "severity": 1.0
+        },
+        {
+          "all_four": false,
+          "card_id": "SC-P04",
+          "cells": [
+            {
+              "B": 18,
+              "SEQ": 5,
+              "budget": "1/120",
+              "den": 334,
+              "direction": "forward",
+              "ok": false
+            },
+            {
+              "B": 44,
+              "SEQ": 21,
+              "budget": "6/120",
+              "den": 334,
+              "direction": "forward",
+              "ok": false
+            },
+            {
+              "B": 3,
+              "SEQ": 2,
+              "budget": "1/120",
+              "den": 334,
+              "direction": "backward",
+              "ok": false
+            },
+            {
+              "B": 6,
+              "SEQ": 12,
+              "budget": "6/120",
+              "den": 334,
+              "direction": "backward",
+              "ok": false
+            }
+          ],
+          "onset": 3,
+          "severity": 2.0
+        }
+      ],
+      "C": false,
+      "C_cells": [
+        {
+          "B": 8,
+          "SEQ": 2,
+          "budget": "1/120",
+          "ok": true
+        },
+        {
+          "B": 22,
+          "SEQ": 25,
+          "budget": "6/120",
+          "ok": false
+        }
+      ],
+      "paths_met": []
+    }
+  },
+  "gain_paths": {
+    "A": false,
+    "B": false,
+    "C": false
+  },
+  "outcome": "KILL"
+}

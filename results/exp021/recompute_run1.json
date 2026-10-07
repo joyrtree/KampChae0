@@ -1,0 +1,87 @@
+{
+  "agreement": true,
+  "checks": {
+    "block_alarm_mismatches_vs_stored": 0,
+    "missing_scores_on_evaluable_bursts": 0,
+    "single_shot_mismatches_vs_stored": 0
+  },
+  "comparison_with_run": {
+    "criteria_equal": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true
+    },
+    "gain_paths_equal": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "outcome_equal": true
+  },
+  "criteria": {
+    "1": "FAIL",
+    "2": "FAIL",
+    "3": "FAIL",
+    "4": "FAIL",
+    "5": "FAIL"
+  },
+  "detail": {
+    "1": {
+      "backward|1/120": [
+        2,
+        0
+      ],
+      "backward|6/120": [
+        5,
+        8
+      ],
+      "forward|1/120": [
+        8,
+        2
+      ],
+      "forward|6/120": [
+        22,
+        25
+      ]
+    },
+    "4": {
+      "1/120": {
+        "B_detected": 18,
+        "added": 0,
+        "both_none": 3,
+        "earlier": 0,
+        "later": 0,
+        "later_ids": [],
+        "lost": 1,
+        "lost_ids": [
+          20
+        ],
+        "same": 17
+      },
+      "6/120": {
+        "B_detected": 18,
+        "added": 0,
+        "both_none": 3,
+        "earlier": 1,
+        "later": 0,
+        "later_ids": [],
+        "lost": 1,
+        "lost_ids": [
+          20
+        ],
+        "same": 16
+      }
+    }
+  },
+  "gain_paths": {
+    "A": false,
+    "B": false,
+    "C": false
+  },
+  "outcome": "KILL",
+  "problems": [],
+  "run": "results/exp021/run1",
+  "scope": "aggregation/decision recomputation from stored scores and thresholds; not a detector reproduction"
+}

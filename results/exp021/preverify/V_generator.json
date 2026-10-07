@@ -1,0 +1,52 @@
+{
+  "backward": {
+    "M": 167,
+    "excluded_fit_parent_ids": {
+      "equal": true,
+      "n": 9
+    },
+    "excluded_source_parent_ids": {
+      "equal": true,
+      "n": 9
+    },
+    "ok": true,
+    "parameter_fit_parent_ids": {
+      "equal": true,
+      "n": 123
+    },
+    "scales_bit_exact": {
+      "AI0_Vibration": true,
+      "AI1_Vibration": true,
+      "AI2_Current": true
+    },
+    "source_parent_ids": {
+      "equal": true,
+      "n": 167
+    }
+  },
+  "forward": {
+    "M": 167,
+    "excluded_fit_parent_ids": {
+      "equal": true,
+      "n": 3
+    },
+    "excluded_source_parent_ids": {
+      "equal": true,
+      "n": 9
+    },
+    "ok": true,
+    "parameter_fit_parent_ids": {
+      "equal": true,
+      "n": 129
+    },
+    "scales_bit_exact": {
+      "AI0_Vibration": true,
+      "AI1_Vibration": true,
+      "AI2_Current": true
+    },
+    "source_parent_ids": {
+      "equal": true,
+      "n": 167
+    }
+  }
+}

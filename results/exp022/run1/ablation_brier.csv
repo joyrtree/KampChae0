@@ -1,0 +1,10 @@
+detector,probability,decision_score,brier_mean_over_folds,brier_per_fold,report_bursts_evaluable_per_fold,unit,module_off
+PACE-FULL,platt,n=4,0.008432,"[0.010524, 0.007592, 0.007179]","[132, 131, 132]","Brier on 127 test normals + 7 report abnormal per fold, evaluable bursts only",none
+ABL-RAW,platt,n=4,0.008308,"[0.010156, 0.007593, 0.007176]","[132, 131, 132]","Brier on 127 test normals + 7 report abnormal per fold, evaluable bursts only",M1
+ABL-WHOLE,platt,whole burst,0.006059,"[0.016518, 0.001658, 0.0]","[133, 133, 133]","Brier on 127 test normals + 7 report abnormal per fold, evaluable bursts only",M2 (+ sequence)
+ABL-N4ONLY,platt,n=4,0.008432,"[0.010524, 0.007592, 0.007179]","[132, 131, 132]","Brier on 127 test normals + 7 report abnormal per fold, evaluable bursts only",M3 sequence
+ABL-INDEP,platt,n=4,0.008432,"[0.010524, 0.007592, 0.007179]","[132, 131, 132]","Brier on 127 test normals + 7 report abnormal per fold, evaluable bursts only",M3 joint budget
+ABL-SHAREDQ,platt,n=4,0.008432,"[0.010524, 0.007592, 0.007179]","[132, 131, 132]","Brier on 127 test normals + 7 report abnormal per fold, evaluable bursts only",M3 amended rule
+ABL-CHI2,chi2,n=4,0.090554,"[0.089717, 0.092226, 0.089717]","[132, 131, 132]","Brier on 127 test normals + 7 report abnormal per fold, evaluable bursts only",M4 calibration
+PLAIN-MD,chi2,whole burst,0.092855,"[0.092855, 0.092855, 0.092855]","[133, 133, 133]","Brier on 127 test normals + 7 report abnormal per fold, evaluable bursts only",M1+M2+M3+M4
+ABL-INV,platt,n=4,0.008432,"[0.010524, 0.007592, 0.007179]","[132, 131, 132]","Brier on 127 test normals + 7 report abnormal per fold, evaluable bursts only",scoring core: pinv -> inv

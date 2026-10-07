@@ -476,3 +476,12 @@ The user requested a failure-cause investigation and then explicitly ordered ori
 The metadata failure is direct: runtime.platform survives the original clock/HEAD exclusions and differs across hosts. Numeric-path evidence separates reconstructed B covariance/pseudoinverse, primary final-head coefficients and upstream chronological-control source weights. Dependent provenance/freeze hashes amplify those file differences. Controlled Haswell/Sandybridge dispatch changes890/1215 arrays with identical feature/model bytes; repeat and1/2-thread controls change 0. Fixed-covariance inversion and an unapplied normal-only17×17 solve isolate actual backend sensitivity. This does not identify every historical training operation, test threshold alarms, or prove a sole historical CPU cause. All99 byte-comparison target regenerated hashes agree between the first and latest original notebook runs, while all104 expected reference hashes remain unchanged.
 
 Evidence: research/reproduction/cause_probe/report.json, research/reproduction/run_all_2026_10_03/, research/reproduction/2026-10-03_REPRODUCTION_CAUSE.md and research/reproduction/REPRODUCTION_CAUSE_2026-10-03.json. Original G4 REJECT and G3 B fallback remain. No scientific comparer/tolerance/reference, candidate selection or tuning was changed. GUI/ZIP/report submission and human scientific acceptance are separate from this execution.
+
+## 2026-10-07 — G6 freeze and submit: APPROVE
+
+Team answer, verbatim (2026-10-07 21:43 KST): "approve"
+
+- Approved package: `g6/G6_GATE.md` (commit `c3197a6`), record copy `research/gates/G6_2026-10-07.md`.
+- Approved deliverables: `g6/report/FINAL_REPORT.{md,pdf,docx}` and `g6/submission/KAMP_PACE_submission.zip` (SHA-256 `72ad54ad321777a5f0496bdfca15ce8075058018b7e66710968f4f9d817cbad8`). Submission model: the frozen G3 B, presented as PACE; no model, threshold, feature or calibration change at G6.
+- Compliance at approval: R1, R2a, R2b, R2c, R3, R4, R5, R6, T1, Z1 MET, with the stated limits (R2a probability limits; R4 consecutive-alarm stop rule unmeasured; R6 headless only).
+- Carried open with the approval: team name placeholder, test-data definition, report format (HWP/template), A005 and 13 other probability blanks, Python 3.11.17 vs pinned 3.11.15, `kampye-b-next` merge made before an explicit A/B answer, ablation outside Run-All. No independent critic review was run at G6.

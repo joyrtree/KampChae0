@@ -1,6 +1,8 @@
 # Project State (read first; historical sections follow)
 
-## Latest update — 2026-10-07 G6 package prepared (awaiting team gate decision)
+## Latest update — 2026-10-07 G6 APPROVED by the team (21:43 KST)
+
+**G6 closed — APPROVED 2026-10-07.** Gate record `research/gates/G6_2026-10-07.md`; decision `research/DECISIONS.md`. Compliance at approval: R1, R2a, R2b, R2c, R3, R4, R5, R6, T1, Z1 MET with stated limits. Submission is done by the team. The open items below travel with the approval; no independent critic review was run at G6.
 
 [VERIFIED] **G6 deliverables in `g6/`** (index `g6/README.md`, gate package `g6/G6_GATE.md`). Final report `g6/report/FINAL_REPORT.{md,pdf,docx}` (PACE = Mahalanobis + four team modules; figures from committed results by `g6/report/make_figures.py`). Submission ZIP `g6/submission/KAMP_PACE_submission.zip` (194 files: code, `requirements.txt` + `environment.yml`, raw training data with matching SHA-256, Korean README, `test_predictions.csv`). Fresh headless Run-All of the package copy: 7 min 39 s, 0 errors, 118/118 deterministic files md5-identical, `test_predictions.csv` identical, EXP-022 rerun 7/7 identical (`g6/verification/FRESH_RUN.md`). Merged `kampye-b-next` evidence (EXP-017/018/020/021) at `2c91748`. No model change. Open for the team: team name, test-data definition, report format, A005 blanks, Python 3.11.17 vs 3.11.15, merge without an explicit A/B answer, GUI Restart & Run All not demonstrated.
 
@@ -150,5 +152,6 @@ Decided from data evidence before any model exists, approved by the team once, t
 
 ## Last Gate Decision
 
-**2026-09-30 — N→2 ratified, B confirmed with R2c MET, G4 released and both scenario PLAN lanes required.**
-No generator BUILD or G5 authorized. Full append-only entry: `research/DECISIONS.md`.
+**2026-10-07 — G6 APPROVE: final report and submission ZIP for the frozen G3 B (PACE).** Record: `research/gates/G6_2026-10-07.md`; full append-only entry: `research/DECISIONS.md`.
+
+Previous: 2026-09-30 — N→2 ratified, B confirmed with R2c MET, G4 released and both scenario PLAN lanes required.

@@ -485,3 +485,12 @@ Team answer, verbatim (2026-10-07 21:43 KST): "approve"
 - Approved deliverables: `g6/report/FINAL_REPORT.{md,pdf,docx}` and `g6/submission/KAMP_PACE_submission.zip` (SHA-256 `72ad54ad321777a5f0496bdfca15ce8075058018b7e66710968f4f9d817cbad8`). Submission model: the frozen G3 B, presented as PACE; no model, threshold, feature or calibration change at G6.
 - Compliance at approval: R1, R2a, R2b, R2c, R3, R4, R5, R6, T1, Z1 MET, with the stated limits (R2a probability limits; R4 consecutive-alarm stop rule unmeasured; R6 headless only).
 - Carried open with the approval: team name placeholder, test-data definition, report format (HWP/template), A005 and 13 other probability blanks, Python 3.11.17 vs pinned 3.11.15, `kampye-b-next` merge made before an explicit A/B answer, ablation outside Run-All. No independent critic review was run at G6.
+
+## 2026-10-07 22:04 — Team correction after G6 APPROVE: revise report and submission package
+
+Team message (key requests, quoted): "학습데이터랑 테스트 데이터랑 전처리한 processed data 뭐 이런거 어디있는데?", "g1 results 이지랄하면 어떻게 아는데?", "B_MCD는 빼 베이스모델에서", "기존 공정 자료의 이상치가 적은 한계를 돌파하려고 했다라고 쓰고", "조기탐지를 하면 오경보가 느는 당연한 그 이슈를 어떻게 돌파하려고 했는지 이 실험의 의미를 잘 살려야지", "결론 보고서 수정, g6에 어지러운 파일 이름들 정리, 제출물 다시 정리, 그리고 notebook에 뻘소리 쓰지마".
+
+- Applied in `g6/` (see `g6/4_검증기록/G6_체크리스트_v2.md`). The frozen G3 B (PACE) is unchanged; the package is a renamed copy built by `g6/5_작업도구/build_submission.py` and verified byte-identical to the repository outputs after renaming (137/141, 4 wall-clock).
+- B_MCD is removed from the report's baseline comparison and notebook displays; it remains in the detailed tables and is mentioned once as a covariance variant among improvement candidates.
+- The team's statement that baselines are already strong at n = 3 was checked against the data: at 0.1 s (n = 2) the unsupervised baselines equal PACE (12/21, 0 FP, strict); at 0.2 s PACE 16 vs 13. The report states these numbers.
+- The G6 APPROVE of 21:43 applied to the earlier package (`c3197a6`); the revised package has not yet been re-approved.

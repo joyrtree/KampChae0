@@ -1,0 +1,9 @@
+check,result,denominator,unit,criterion,verdict,artifact
+leakage probes at stage canonicalized,3/3 probes read 100.00% for both files,"20,000 normal rows / 600 abnormal rows",row,~100% for both files,PASS,outputs/tables/prep_leakage_probe.csv
+evaluable counts vs data_contract_v1 §10,5/5 prefixes match; n=4 gives 575 normal / 20 abnormal,599 normal bursts / 21 abnormal bursts,burst,counts agree with the contract,PASS,outputs/tables/prep_evaluable_counts.csv
+causality: v_4 unchanged when samples after position 4 are erased,"identical for both recordings, max abs diff 0.0",620 bursts,burst,no feature computable from outside samples 1..n,PASS,outputs/tables/prep_causality_probe.csv
+"E3a log-log slope, all normal 0-598","slope 0.6873, pearson r 0.6187",599 bursts,dimensionless power-law exponent,proposal E3 ~0.687,CONFIRMED,outputs/tables/prep_e3a_loglog_slopes.csv
+"E3a log-log slope, train 0-351","slope 0.4831, pearson r 0.5842",352 bursts,dimensionless power-law exponent,proposal E3a ~0.483,CONFIRMED,outputs/tables/prep_e3a_loglog_slopes.csv
+FROZEN legal low-amplitude run (§7 definition),"bursts 131-150, median RMS AI0 0.061671, 20.0% below train p5",20 bursts of 352 train bursts,burst / channel units,"deterministic, no judgement calls",FROZEN,outputs/tables/prep_legal_low_run.csv
+distance from the legal run to R_LOW,"R_LOW median RMS AI0 0.037709, 42.0% below train p5 -- the legal run is NOT a proxy",88 R_LOW bursts of 599 normal bursts,burst / channel units,reported with both distance numbers (§7),REPORTED,outputs/tables/prep_legal_low_run.csv
+abnormal bursts unevaluable at n=4,"id 5, 3 samples",21 abnormal bursts,burst,proposal §6.6 asserts id 5 has 3 samples,CONFIRMED,outputs/tables/prep_unevaluable_abnormal_n4.csv

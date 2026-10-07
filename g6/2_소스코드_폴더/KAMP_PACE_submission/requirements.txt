@@ -1,0 +1,10 @@
+# KAMP 2026 과제 ③ PACE — Python 3.11, CPU 전용 (GPU 불필요)
+numpy==2.4.4
+pandas==3.0.2
+scikit-learn==1.8.0
+scipy==1.17.1
+matplotlib==3.10.9
+nbformat>=5.9
+ipykernel==7.3.0
+nbconvert==7.17.1
+notebook>=7.0

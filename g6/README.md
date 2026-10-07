@@ -1,21 +1,30 @@
-# G6 — final report and submission package
+# G6 — 최종 제출 폴더 안내
 
-Built 2026-10-07 from branch `kampye` (with `kampye-b-next` merged at `2c91748`). The submitted model is the frozen G3 B, presented as **PACE** = classical Mahalanobis distance + four team modules. No model, threshold, feature or calibration was changed at G6.
+| 폴더 | 들어 있는 것 | 용도 |
+|---|---|---|
+| `1_제출물/` | `KAMP2026_과제3_최종보고서_PACE.pdf`, `KAMP2026_과제3_최종보고서_PACE.docx`, `KAMP2026_과제3_소스코드_PACE.zip` | **대회에 그대로 올리는 파일.** 보고서는 PDF(제출용)와 Word(팀명 등 수정용) 두 형식 |
+| `2_소스코드_폴더/KAMP_PACE_submission/` | ZIP을 풀어 놓은 것 (실행 완료 상태) | ZIP 내용 확인용 |
+| `3_보고서_원본/` | 보고서 원문(`FINAL_REPORT.md`), 그림, 그림 생성 코드 | 보고서를 고칠 때 |
+| `4_검증기록/` | 제출 폴더를 새로 두 번 실행해 비교한 기록, 이전 제출본 기록 | 재현성 근거 |
+| `5_작업도구/` | 제출 폴더를 만드는 스크립트, 검증 스크립트, README·환경 파일 원본 | 제출 폴더를 다시 만들 때 |
 
-## What to submit
+## 소스코드 ZIP 구성 (대회 요구 5종)
 
-| Item | Path |
+| 요구 항목 | ZIP 안 위치 |
 |---|---|
-| Source-code ZIP (code + env file + training data + README + test predictions) | `submission/KAMP_PACE_submission.zip` (194 files, 2.9 MB, SHA-256 `72ad54ad321777a5f0496bdfca15ce8075058018b7e66710968f4f9d817cbad8`) |
-| Same package, unzipped | `submission/KAMP_PACE_submission/` |
-| Final report (PDF, A4, 22 pages) | `report/FINAL_REPORT.pdf` |
-| Final report (editable Word) | `report/FINAL_REPORT.docx` (equations are Word OMML objects; LibreOffice does not draw them) |
-| Final report (source) | `report/FINAL_REPORT.md` + `report/figures/` (`report/make_figures.py` regenerates the figures from committed results) |
+| 소스코드 | `RUN_ALL.ipynb`, `src/kamp/` |
+| requirements.txt / environment.yml | `requirements.txt`, `environment.yml` |
+| 학습용 데이터 | `data/raw/`(원자료 2개), `data/processed/train_features.csv`·`valid_features.csv` |
+| README | `README.md`, `data/README.md` |
+| 테스트데이터 예측결과 | `test_predictions.csv` (테스트 입력은 `data/processed/test_features.csv`) |
 
-## Verification
+## 다시 만드는 방법
 
-`verification/FRESH_RUN.md`: the package copy was re-run from `data/raw/` with headless nbconvert (7 min 39 s, 0 errors). 118/118 deterministic files md5-identical to the shipped files, `test_predictions.csv` identical, EXP-022 ablation rerun 7/7 files identical.
+```bash
+python "g6/5_작업도구/build_submission.py" <빈 폴더>/KAMP_PACE_submission     # 제출 폴더 생성
+cd <빈 폴더>/KAMP_PACE_submission && jupyter nbconvert --to notebook --execute RUN_ALL.ipynb --inplace
+python "g6/5_작업도구/verify_submission.py" <빈 폴더>/KAMP_PACE_submission 결과.json   # 저장소 결과와 비교
+PYTHONPATH=src python "g6/3_보고서_원본/make_figures.py"                         # 보고서 그림
+```
 
-## Gate
-
-`G6_GATE.md` — compliance checklist and the open items the team must decide. Claude does not approve its own gate.
+제출 폴더는 저장소의 동결된 파이프라인을 그대로 쓰고, 심사위원이 읽기 쉽게 폴더·파일·모듈 이름만 바꾼 것이다(`build_submission.py`의 고정 치환표). 모델·임계값·특징·보정은 바뀌지 않았다.

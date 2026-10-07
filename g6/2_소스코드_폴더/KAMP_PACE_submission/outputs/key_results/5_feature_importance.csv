@@ -1,0 +1,16 @@
+﻿특징,채널,통계량,섞었을_때_AUROC_감소
+AI2_Current__max,전류 AI2,최대,0.4015
+AI2_Current__min,전류 AI2,최소,0.3726
+AI2_Current__sd,전류 AI2,표준편차,0.343
+AI2_Current__mean,전류 AI2,평균,0.3364
+AI2_Current__mad1,전류 AI2,평균 절대 차분,0.1974
+AI1_Vibration__sd,진동 AI1,표준편차,0.0833
+AI0_Vibration__sd,진동 AI0,표준편차,0.0587
+AI0_Vibration__max,진동 AI0,최대,0.0523
+AI0_Vibration__min,진동 AI0,최소,0.0454
+AI1_Vibration__min,진동 AI1,최소,0.0442
+AI1_Vibration__max,진동 AI1,최대,0.0391
+AI0_Vibration__mean,진동 AI0,평균,0.0229
+AI1_Vibration__mad1,진동 AI1,평균 절대 차분,0.0147
+AI0_Vibration__mad1,진동 AI0,평균 절대 차분,0.0095
+AI1_Vibration__mean,진동 AI1,평균,-0.0028

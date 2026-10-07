@@ -1,6 +1,0 @@
-block,bursts,mean_AI2_p05,mean_AI2_median,mean_AI2_p95,mean_AI2_max_abs,rms_AI2_median
-normal train 0-351,352,-39.3,0.6,43.9,235.6,109.8
-normal val 352-471,120,-53.4,0.5,67.1,196.7,131.5
-abnormal A 0-6,7,-135.4,-24.7,64.6,141.9,102.0
-abnormal B 7-13,7,-162.0,-26.2,68.6,184.8,112.6
-abnormal C 14-20,7,79.5,198.5,260.3,272.4,207.2

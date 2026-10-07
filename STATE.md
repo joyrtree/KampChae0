@@ -1,6 +1,10 @@
 # Project State (read first; historical sections follow)
 
-## Latest update — 2026-10-07 G6 APPROVED by the team (21:43 KST)
+## Latest update — 2026-10-07 23:00 KST: G6 package revised after team correction (22:04)
+
+[VERIFIED] After approving G6 the team asked for a readable submission: visible train/valid/test data, judge-readable names, no internal jargon in the notebook, a report built around the problem background (scarce anomalies → synthetic data drifts from real data → normal-only PACE; early detection vs false alarms solved with one shared false-alarm budget and strict/caution tiers), and B_MCD out of the baseline comparison. Done in `g6/` (index `g6/README.md`, change list `g6/4_검증기록/G6_체크리스트_v2.md`): deliverables in `g6/1_제출물/` (report PDF/DOCX, `KAMP2026_과제3_소스코드_PACE.zip`, 186 files). The package is built by `g6/5_작업도구/build_submission.py` (fixed rename map, no logic change) plus three new reader-facing modules (`src/kamp/export_datasets.py`, `key_results.py`, `notebook_utils.py`). Package Run-All vs repository outputs: 137/141 byte-identical after renaming, 4 wall-clock, 0 different. Two independent package runs: 148/152 generated files identical, 4 wall-clock. Report corrections found while rewriting: synthetic NN AUROC range is 0.519–0.953 (LfF-only variant 0.519), not 0.936–0.953; abstention applies to 1-sample cycles only. No model change. Still open: team name, official test file / report template, GUI Restart & Run All not demonstrated.
+
+## Update — 2026-10-07 G6 APPROVED by the team (21:43 KST)
 
 **G6 closed — APPROVED 2026-10-07.** Gate record `research/gates/G6_2026-10-07.md`; decision `research/DECISIONS.md`. Compliance at approval: R1, R2a, R2b, R2c, R3, R4, R5, R6, T1, Z1 MET with stated limits. Submission is done by the team. The open items below travel with the approval; no independent critic review was run at G6.
 

@@ -1,0 +1,716 @@
+{
+  "package": "KAMP_PACE_submission",
+  "compared": 141,
+  "identical": 137,
+  "wall_clock": 4,
+  "DIFFERENT": 0,
+  "MISSING": 0,
+  "problems": [],
+  "rows": [
+    {
+      "repo": "results/g3/early_detection_frontier.csv",
+      "package": "outputs/tables/early_detection_frontier.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp001_causality_probe.csv",
+      "package": "outputs/tables/prep_causality_probe.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp001_duplicate_drop.csv",
+      "package": "outputs/tables/prep_duplicate_drop.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp001_e3a_loglog_slopes.csv",
+      "package": "outputs/tables/prep_e3a_loglog_slopes.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp001_evaluable_counts.csv",
+      "package": "outputs/tables/prep_evaluable_counts.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp001_leakage_probe.csv",
+      "package": "outputs/tables/prep_leakage_probe.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp001_legal_low_run.csv",
+      "package": "outputs/tables/prep_legal_low_run.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp001_low_run_window_scan.csv",
+      "package": "outputs/tables/prep_low_run_window_scan.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp001_results.csv",
+      "package": "outputs/tables/prep_results.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp001_unevaluable_abnormal_n4.csv",
+      "package": "outputs/tables/prep_unevaluable_abnormal_n4.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp001_v10_features.csv",
+      "package": "outputs/tables/prep_v10_features.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp001_v2_features.csv",
+      "package": "outputs/tables/prep_v2_features.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp001_v3_features.csv",
+      "package": "outputs/tables/prep_v3_features.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp001_v4_features.csv",
+      "package": "outputs/tables/prep_v4_features.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp001_v5_features.csv",
+      "package": "outputs/tables/prep_v5_features.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003_TS_quiet_side_sweep.csv",
+      "package": "outputs/tables/baseline_TS_quiet_side_sweep.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003_calibration_labels.csv",
+      "package": "outputs/tables/baseline_calibration_labels.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003_evaluable_counts.csv",
+      "package": "outputs/tables/baseline_evaluable_counts.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003_fit_diagnostics.csv",
+      "package": "outputs/tables/baseline_fit_diagnostics.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003_latency.csv",
+      "package": "outputs/tables/baseline_latency.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003_latency_histogram.csv",
+      "package": "outputs/tables/baseline_latency_histogram.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003_mincovdet_prefix_diagnostics.csv",
+      "package": "outputs/tables/baseline_mincovdet_prefix_diagnostics.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003_per_fold_contingency.csv",
+      "package": "outputs/tables/baseline_per_fold_contingency.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003_pooled_contingency.csv",
+      "package": "outputs/tables/baseline_pooled_contingency.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003_predictions.csv",
+      "package": "outputs/tables/baseline_predictions.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003_r2_comparison_table.csv",
+      "package": "outputs/tables/baseline_r2_comparison_table.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003_reliability.csv",
+      "package": "outputs/tables/baseline_reliability.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003_rms_identity_check.csv",
+      "package": "outputs/tables/baseline_rms_identity_check.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003_runtime.csv",
+      "package": "outputs/tables/baseline_runtime.csv",
+      "status": "wall_clock"
+    },
+    {
+      "repo": "results/g3/exp003_sanity_checks.csv",
+      "package": "outputs/tables/baseline_sanity_checks.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003_seed_variation.csv",
+      "package": "outputs/tables/baseline_seed_variation.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003_test_slice_alarms.csv",
+      "package": "outputs/tables/baseline_test_slice_alarms.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003_test_slice_alarms_pooled.csv",
+      "package": "outputs/tables/baseline_test_slice_alarms_pooled.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003b_brier_seeds.csv",
+      "package": "outputs/tables/compare_brier_seeds.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003b_calibration_labels.csv",
+      "package": "outputs/tables/compare_calibration_labels.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003b_distinct_fp_bursts.csv",
+      "package": "outputs/tables/compare_distinct_fp_bursts.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003b_e9_f1_one_decomposition.csv",
+      "package": "outputs/tables/compare_e9_f1_one_decomposition.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003b_latency.csv",
+      "package": "outputs/tables/compare_latency.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003b_per_fold_contingency.csv",
+      "package": "outputs/tables/compare_per_fold_contingency.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003b_pooled_contingency.csv",
+      "package": "outputs/tables/compare_pooled_contingency.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003b_predictions.csv",
+      "package": "outputs/tables/compare_predictions.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003b_probability_sensitivity.csv",
+      "package": "outputs/tables/compare_probability_sensitivity.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003b_r2_comparison_table.csv",
+      "package": "outputs/tables/compare_r2_comparison_table.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003b_reliability.csv",
+      "package": "outputs/tables/compare_reliability.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003b_repro_vs_exp003.csv",
+      "package": "outputs/tables/compare_repro_vs_exp003.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003b_sanity_checks.csv",
+      "package": "outputs/tables/compare_sanity_checks.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003b_sensitivity_sweep_n2_10.csv",
+      "package": "outputs/tables/compare_sensitivity_sweep_n2_10.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003b_test_slice_alarms.csv",
+      "package": "outputs/tables/compare_test_slice_alarms.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003b_test_slice_alarms_pooled.csv",
+      "package": "outputs/tables/compare_test_slice_alarms_pooled.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp003b_threshold_amendment.csv",
+      "package": "outputs/tables/compare_threshold_amendment.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp004_feature_shift.csv",
+      "package": "outputs/tables/pace_feature_shift.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp004_first_rlow_alarm.csv",
+      "package": "outputs/tables/pace_first_rlow_alarm.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp004_predictions.csv",
+      "package": "outputs/tables/pace_predictions.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp004_prefix_maxima.csv",
+      "package": "outputs/tables/pace_prefix_maxima.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp004_q_ladder.csv",
+      "package": "outputs/tables/pace_q_ladder.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp004_recall.csv",
+      "package": "outputs/tables/pace_recall.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp004_reliability.csv",
+      "package": "outputs/tables/pace_reliability.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp004_results.csv",
+      "package": "outputs/tables/pace_results.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp004_sanity_checks.csv",
+      "package": "outputs/tables/pace_sanity_checks.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp004_score_distribution.csv",
+      "package": "outputs/tables/pace_score_distribution.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp004_scores.csv",
+      "package": "outputs/tables/pace_scores.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp004_slice_alarms_sweep.csv",
+      "package": "outputs/tables/pace_slice_alarms_sweep.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp004_thresholds.csv",
+      "package": "outputs/tables/pace_thresholds.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp010_channel_prefix_mean_by_split.csv",
+      "package": "outputs/tables/robust_channel_prefix_mean_by_split.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp010_channel_removal_audit_reproduction.csv",
+      "package": "outputs/tables/robust_channel_removal_audit_reproduction.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp010_channel_removal_error_sets.csv",
+      "package": "outputs/tables/robust_channel_removal_error_sets.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp010_channel_removal_per_fold.csv",
+      "package": "outputs/tables/robust_channel_removal_per_fold.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp010_channel_removal_pooled.csv",
+      "package": "outputs/tables/robust_channel_removal_pooled.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp010_channel_removal_summary.csv",
+      "package": "outputs/tables/robust_channel_removal_summary.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp010_determinism.csv",
+      "package": "outputs/tables/robust_determinism.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp010_index_only_control.csv",
+      "package": "outputs/tables/robust_index_only_control.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp010_index_only_control_per_fold.csv",
+      "package": "outputs/tables/robust_index_only_control_per_fold.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp010_permutation_importance.csv",
+      "package": "outputs/tables/robust_permutation_importance.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp010_permutation_importance_per_fold.csv",
+      "package": "outputs/tables/robust_permutation_importance_per_fold.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp010_primary_split_reference.csv",
+      "package": "outputs/tables/robust_primary_split_reference.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp010_runtime.csv",
+      "package": "outputs/tables/robust_runtime.csv",
+      "status": "wall_clock"
+    },
+    {
+      "repo": "results/g3/exp010_sanity_checks.csv",
+      "package": "outputs/tables/robust_sanity_checks.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp010_sensitivity_split_B.csv",
+      "package": "outputs/tables/robust_sensitivity_split_B.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp010_sensitivity_split_B_slices.csv",
+      "package": "outputs/tables/robust_sensitivity_split_B_slices.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp010_split_comparison.csv",
+      "package": "outputs/tables/robust_split_comparison.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp010_test_read_guard.csv",
+      "package": "outputs/tables/robust_test_read_guard.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp010_within_day_asymmetry.csv",
+      "package": "outputs/tables/robust_within_day_asymmetry.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp010_within_day_control.csv",
+      "package": "outputs/tables/robust_within_day_control.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp011_axis1_detection.csv",
+      "package": "outputs/tables/early_axis1_detection.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp011_axis2_earliness.csv",
+      "package": "outputs/tables/early_axis2_earliness.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp011_axis3_normal_false_alarms.csv",
+      "package": "outputs/tables/early_axis3_normal_false_alarms.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp011_axis3_slice_exposure.csv",
+      "package": "outputs/tables/early_axis3_slice_exposure.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp011_axis3b_within_day_backbones.csv",
+      "package": "outputs/tables/early_axis3b_within_day_backbones.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp011_axis4_probability.csv",
+      "package": "outputs/tables/early_axis4_probability.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp011_axis4_probability_per_fold.csv",
+      "package": "outputs/tables/early_axis4_probability_per_fold.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp011_earliness_fp_frontier.csv",
+      "package": "outputs/tables/early_earliness_fp_frontier.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp011_grid_boundaries.csv",
+      "package": "outputs/tables/early_grid_boundaries.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp011_interaction_2d.csv",
+      "package": "outputs/tables/early_interaction_2d.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp011_interaction_2d_sensitivity.csv",
+      "package": "outputs/tables/early_interaction_2d_sensitivity.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp011_interaction_concentration.csv",
+      "package": "outputs/tables/early_interaction_concentration.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp011_latency_per_burst.csv",
+      "package": "outputs/tables/early_latency_per_burst.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp011_pareto_criteria.csv",
+      "package": "outputs/tables/early_pareto_criteria.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp011_pareto_verdict.csv",
+      "package": "outputs/tables/early_pareto_verdict.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp011_per_fold.csv",
+      "package": "outputs/tables/early_per_fold.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp011_pooled_per_seed.csv",
+      "package": "outputs/tables/early_pooled_per_seed.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp011_runtime_determinism.csv",
+      "package": "outputs/tables/early_runtime_determinism.csv",
+      "status": "wall_clock"
+    },
+    {
+      "repo": "results/g3/exp011_sanity_checks.csv",
+      "package": "outputs/tables/early_sanity_checks.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/exp011_sweep_earliness_decomposition.csv",
+      "package": "outputs/tables/early_sweep_earliness_decomposition.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/fig_exp003_r2.png",
+      "package": "outputs/tables/fig_baseline_r2.png",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/fig_exp011_earliness_fp_frontier.png",
+      "package": "outputs/tables/fig_early_earliness_fp_frontier.png",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/fig_exp011_interaction_2d_development.png",
+      "package": "outputs/tables/fig_early_interaction_2d_development.png",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/fig_exp011_interaction_2d_report.png",
+      "package": "outputs/tables/fig_early_interaction_2d_report.png",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/run_all_manifest.csv",
+      "package": "outputs/tables/run_all_manifest.csv",
+      "status": "wall_clock"
+    },
+    {
+      "repo": "results/g3/test_predictions.csv",
+      "package": "outputs/tables/test_predictions.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/threshold_order_budget_attribution.csv",
+      "package": "outputs/tables/threshold_order_budget_attribution.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/threshold_order_desc_vs_asc.csv",
+      "package": "outputs/tables/threshold_order_desc_vs_asc.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/threshold_order_diagnostic.csv",
+      "package": "outputs/tables/threshold_order_diagnostic.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/threshold_order_sanity_checks.csv",
+      "package": "outputs/tables/threshold_order_sanity_checks.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/threshold_order_spread.csv",
+      "package": "outputs/tables/threshold_order_spread.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/threshold_order_spread_report.csv",
+      "package": "outputs/tables/threshold_order_spread_report.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/threshold_order_thresholds.csv",
+      "package": "outputs/tables/threshold_order_thresholds.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g1/01_integrity.csv",
+      "package": "outputs/data_diagnosis/01_integrity.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g1/02_inventory.csv",
+      "package": "outputs/data_diagnosis/02_inventory.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g1/03_leakage_probe.csv",
+      "package": "outputs/data_diagnosis/03_leakage_probe.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g1/04_dropped_duplicate_rows.csv",
+      "package": "outputs/data_diagnosis/04_dropped_duplicate_rows.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g1/05_gap_table.csv",
+      "package": "outputs/data_diagnosis/05_gap_table.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g1/06_bursts_normal.csv",
+      "package": "outputs/data_diagnosis/06_bursts_normal.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g1/07_bursts_abnormal.csv",
+      "package": "outputs/data_diagnosis/07_bursts_abnormal.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g1/08_prefix_availability.csv",
+      "package": "outputs/data_diagnosis/08_prefix_availability.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g1/09_split_summary.csv",
+      "package": "outputs/data_diagnosis/09_split_summary.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g1/10_split_summary_sensitivityB.csv",
+      "package": "outputs/data_diagnosis/10_split_summary_sensitivityB.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/exp022/run1/ablation_brier.csv",
+      "package": "outputs/ablation/ablation_brier.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/exp022/run1/ablation_first_alarm_per_burst.csv",
+      "package": "outputs/ablation/ablation_first_alarm_per_burst.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/exp022/run1/ablation_notes.csv",
+      "package": "outputs/ablation/ablation_notes.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/exp022/run1/ablation_protocol.csv",
+      "package": "outputs/ablation/ablation_protocol.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/exp022/run1/ablation_summary.csv",
+      "package": "outputs/ablation/ablation_summary.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/exp022/run1/ablation_within_day.csv",
+      "package": "outputs/ablation/ablation_within_day.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/exp022/run1/verification.json",
+      "package": "outputs/ablation/verification.json",
+      "status": "identical"
+    },
+    {
+      "repo": "research/experiments/EXP-001/results.csv",
+      "package": "outputs/summaries/preprocessing_checks/results.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "research/experiments/EXP-003/results.csv",
+      "package": "outputs/summaries/baseline_models/results.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "research/experiments/EXP-003b/results.csv",
+      "package": "outputs/summaries/model_comparison/results.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "research/experiments/EXP-004/results.csv",
+      "package": "outputs/summaries/pace_model/results.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "research/experiments/EXP-010/results.csv",
+      "package": "outputs/summaries/robustness/results.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "research/experiments/EXP-011/results.csv",
+      "package": "outputs/summaries/earliness_interaction/results.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "data/processed/split_manifest_v1.csv",
+      "package": "data/processed/burst_split_manifest.csv",
+      "status": "identical"
+    },
+    {
+      "repo": "results/g3/test_predictions.csv",
+      "package": "test_predictions.csv",
+      "status": "identical"
+    }
+  ]
+}

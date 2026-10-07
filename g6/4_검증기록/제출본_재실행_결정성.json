@@ -1,0 +1,619 @@
+{
+  "what": "two independent Run-All executions of the same built package (runs A and C), all generated files except logs and the notebook itself",
+  "generated_files_compared": 152,
+  "identical": 148,
+  "wall_clock": 4,
+  "DIFFERENT": 0,
+  "only_in_one_run": 0,
+  "problems": [],
+  "rows": [
+    {
+      "file": "data/processed/burst_split_manifest.csv",
+      "status": "identical"
+    },
+    {
+      "file": "data/processed/samples_preprocessed.csv",
+      "status": "identical"
+    },
+    {
+      "file": "data/processed/test_features.csv",
+      "status": "identical"
+    },
+    {
+      "file": "data/processed/train_features.csv",
+      "status": "identical"
+    },
+    {
+      "file": "data/processed/valid_features.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/ablation/ablation_brier.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/ablation/ablation_first_alarm_per_burst.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/ablation/ablation_notes.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/ablation/ablation_protocol.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/ablation/ablation_summary.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/ablation/ablation_within_day.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/ablation/verification.json",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/data_diagnosis/01_integrity.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/data_diagnosis/02_inventory.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/data_diagnosis/03_leakage_probe.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/data_diagnosis/04_dropped_duplicate_rows.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/data_diagnosis/05_gap_table.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/data_diagnosis/06_bursts_normal.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/data_diagnosis/07_bursts_abnormal.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/data_diagnosis/08_prefix_availability.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/data_diagnosis/09_split_summary.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/data_diagnosis/10_split_summary_sensitivityB.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/key_results/1_model_comparison.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/key_results/2_detection_by_decision_time.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/key_results/3_within_day_false_alarms.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/key_results/4_sensor_removal.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/key_results/5_feature_importance.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/key_results/6_module_ablation.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/key_results/7_test_prediction_summary.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/summaries/baseline_models/results.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/summaries/earliness_interaction/results.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/summaries/model_comparison/results.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/summaries/pace_model/results.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/summaries/preprocessing_checks/results.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/summaries/robustness/results.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/baseline_TS_quiet_side_sweep.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/baseline_calibration_labels.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/baseline_evaluable_counts.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/baseline_fit_diagnostics.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/baseline_latency.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/baseline_latency_histogram.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/baseline_mincovdet_prefix_diagnostics.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/baseline_per_fold_contingency.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/baseline_pooled_contingency.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/baseline_predictions.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/baseline_r2_comparison_table.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/baseline_reliability.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/baseline_rms_identity_check.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/baseline_runtime.csv",
+      "status": "wall_clock"
+    },
+    {
+      "file": "outputs/tables/baseline_sanity_checks.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/baseline_seed_variation.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/baseline_test_slice_alarms.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/baseline_test_slice_alarms_pooled.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/compare_brier_seeds.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/compare_calibration_labels.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/compare_distinct_fp_bursts.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/compare_e9_f1_one_decomposition.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/compare_latency.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/compare_per_fold_contingency.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/compare_pooled_contingency.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/compare_predictions.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/compare_probability_sensitivity.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/compare_r2_comparison_table.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/compare_reliability.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/compare_repro_vs_exp003.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/compare_sanity_checks.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/compare_sensitivity_sweep_n2_10.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/compare_test_slice_alarms.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/compare_test_slice_alarms_pooled.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/compare_threshold_amendment.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/early_axis1_detection.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/early_axis2_earliness.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/early_axis3_normal_false_alarms.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/early_axis3_slice_exposure.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/early_axis3b_within_day_backbones.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/early_axis4_probability.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/early_axis4_probability_per_fold.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/early_detection_frontier.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/early_earliness_fp_frontier.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/early_grid_boundaries.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/early_interaction_2d.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/early_interaction_2d_sensitivity.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/early_interaction_concentration.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/early_latency_per_burst.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/early_pareto_criteria.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/early_pareto_verdict.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/early_per_fold.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/early_pooled_per_seed.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/early_runtime_determinism.csv",
+      "status": "wall_clock"
+    },
+    {
+      "file": "outputs/tables/early_sanity_checks.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/early_sweep_earliness_decomposition.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/fig_baseline_r2.png",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/fig_early_earliness_fp_frontier.png",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/fig_early_interaction_2d_development.png",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/fig_early_interaction_2d_report.png",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/pace_feature_shift.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/pace_first_rlow_alarm.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/pace_predictions.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/pace_prefix_maxima.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/pace_q_ladder.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/pace_recall.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/pace_reliability.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/pace_results.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/pace_sanity_checks.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/pace_score_distribution.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/pace_scores.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/pace_slice_alarms_sweep.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/pace_thresholds.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/prep_causality_probe.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/prep_duplicate_drop.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/prep_e3a_loglog_slopes.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/prep_evaluable_counts.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/prep_leakage_probe.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/prep_legal_low_run.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/prep_low_run_window_scan.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/prep_results.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/prep_unevaluable_abnormal_n4.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/prep_v10_features.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/prep_v2_features.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/prep_v3_features.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/prep_v4_features.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/prep_v5_features.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/robust_channel_prefix_mean_by_split.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/robust_channel_removal_audit_reproduction.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/robust_channel_removal_error_sets.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/robust_channel_removal_per_fold.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/robust_channel_removal_pooled.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/robust_channel_removal_summary.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/robust_determinism.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/robust_index_only_control.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/robust_index_only_control_per_fold.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/robust_permutation_importance.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/robust_permutation_importance_per_fold.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/robust_primary_split_reference.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/robust_runtime.csv",
+      "status": "wall_clock"
+    },
+    {
+      "file": "outputs/tables/robust_sanity_checks.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/robust_sensitivity_split_B.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/robust_sensitivity_split_B_slices.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/robust_split_comparison.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/robust_test_read_guard.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/robust_within_day_asymmetry.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/robust_within_day_control.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/run_all_manifest.csv",
+      "status": "wall_clock"
+    },
+    {
+      "file": "outputs/tables/test_predictions.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/threshold_order_budget_attribution.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/threshold_order_desc_vs_asc.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/threshold_order_diagnostic.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/threshold_order_sanity_checks.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/threshold_order_spread.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/threshold_order_spread_report.csv",
+      "status": "identical"
+    },
+    {
+      "file": "outputs/tables/threshold_order_thresholds.csv",
+      "status": "identical"
+    },
+    {
+      "file": "test_predictions.csv",
+      "status": "identical"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+# KAMP 2026 — pinned to the versions actually used for EXP-001/003/004/005 runs
+# on 2026-09-28 (see research/experiments/EXP-005/README.md).
+# Python 3.11.15. CPU only; no GPU package is required.
+numpy==2.4.4
+pandas==3.0.2
+scikit-learn==1.8.0
+scipy==1.17.1
+matplotlib==3.10.9
+# Jupyter: the competition asks for Anaconda + Jupyter Notebook. The version below is
+# what was present in the run environment; `notebook`/`jupyterlab` were NOT installed
+# there, so notebooks/RUN_ALL.ipynb was executed headlessly with nbconvert.
+ipykernel==7.3.0
+nbconvert==7.17.1
+# Add a front end for interactive use (either line works; not installed in the run env):
+# notebook>=7.0
+# jupyterlab>=4.0

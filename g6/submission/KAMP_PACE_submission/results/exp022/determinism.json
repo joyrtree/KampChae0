@@ -1,0 +1,41 @@
+{
+  "files": 7,
+  "identical": 7,
+  "per_file": {
+    "ablation_brier.csv": {
+      "run1": "fa45623fe39f0e3f5c3a91518ee0eb1933eea593501d246aea231f898440cf86",
+      "run2": "fa45623fe39f0e3f5c3a91518ee0eb1933eea593501d246aea231f898440cf86",
+      "identical": true
+    },
+    "ablation_first_alarm_per_burst.csv": {
+      "run1": "8134ced246df60bd2cce392f1cc5a7a85428b9410d1bf7e5d7b01fe3252c994b",
+      "run2": "8134ced246df60bd2cce392f1cc5a7a85428b9410d1bf7e5d7b01fe3252c994b",
+      "identical": true
+    },
+    "ablation_notes.csv": {
+      "run1": "7d1d26c2551f6ef85d4292d339fcdee3cd5294495b13923809bb3645a119748b",
+      "run2": "7d1d26c2551f6ef85d4292d339fcdee3cd5294495b13923809bb3645a119748b",
+      "identical": true
+    },
+    "ablation_protocol.csv": {
+      "run1": "1de81b39fa56440e1b0eb5f8ea1e38796d566943e4283cc9db20fb592434ebfc",
+      "run2": "1de81b39fa56440e1b0eb5f8ea1e38796d566943e4283cc9db20fb592434ebfc",
+      "identical": true
+    },
+    "ablation_summary.csv": {
+      "run1": "497c746cc312c9c651787de9e8c9eb5a3b2650097131ffb31f010f4dadec6562",
+      "run2": "497c746cc312c9c651787de9e8c9eb5a3b2650097131ffb31f010f4dadec6562",
+      "identical": true
+    },
+    "ablation_within_day.csv": {
+      "run1": "425c1899776ba90b58467506f7dd40a0eade9895d5fc042a40f3e30f602a1c27",
+      "run2": "425c1899776ba90b58467506f7dd40a0eade9895d5fc042a40f3e30f602a1c27",
+      "identical": true
+    },
+    "verification.json": {
+      "run1": "118917b4c12f2ccb9464b9ada5bea501a0889d5e06257c9d72e06902b2607e2a",
+      "run2": "118917b4c12f2ccb9464b9ada5bea501a0889d5e06257c9d72e06902b2607e2a",
+      "identical": true
+    }
+  }
+}

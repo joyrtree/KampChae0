@@ -1,0 +1,16 @@
+case,case_type,pool,nearest,dist_z
+A002,late k=3,abnormal first alarm k=2,A001,16.753
+A003,FN,abnormal detected,A019,4.329
+A004,late k=3,abnormal first alarm k=2,A001,10.593
+A008,FN,abnormal detected,A002,2.293
+A013,late k=3,abnormal first alarm k=2,A000,23.201
+A015,late k=4,abnormal first alarm k=2,A001,14.157
+A018,FN,abnormal detected,A020,1.956
+A019,late k=3,abnormal first alarm k=2,A001,14.167
+A020,late k=4,abnormal first alarm k=2,A001,14.498
+N359,val FP 6/120,val not alarmed at 6/120,N373,2.929
+N367,val FP 6/120,val not alarmed at 6/120,N369,2.621
+N403,val FP 6/120,val not alarmed at 6/120,N435,4.08
+N420,val FP 6/120,val not alarmed at 6/120,N467,2.976
+N422,val FP 6/120 and 1/120,val not alarmed at 6/120,N397,2.646
+N453,val FP 6/120,val not alarmed at 6/120,N427,2.445

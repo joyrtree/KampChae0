@@ -1,0 +1,30 @@
+file,press_data_normal.csv,outlier_data.csv
+n_rows,20000,600
+n_cols,6,6
+n_missing_cells,0,0
+row_index_is_0_to_n,True,True
+ts_min,2022-07-12 00:00:00.019000,2022-07-17 10:51:07.943000
+ts_max,2022-07-12 01:16:55.828000,2022-07-17 10:53:53.540000
+span_s,4615.809,165.597
+ts_monotonic_nondecreasing,True,True
+n_negative_dt,0,0
+n_zero_dt,1,0
+n_dup_timestamps,1,0
+n_dup_full_rows_excl_index,1,0
+equipment_state_values,"{""0"": 20000}","{""1"": 600}"
+n_nonfinite_signals,0,0
+AI0_Vibration__min,-0.31457,-1.5027352
+AI0_Vibration__max,0.351699,1.8032037
+AI0_Vibration__mean,-9.380764999999997e-05,0.007577742062533333
+AI0_Vibration__std,0.07063373666381956,0.44792806747493324
+AI0_Vibration__n_unique,19124,594
+AI1_Vibration__min,-0.366498,-0.7512533
+AI1_Vibration__max,0.399782,0.50932143
+AI1_Vibration__mean,-9.274240000000002e-05,-0.008137206515450001
+AI1_Vibration__std,0.11888768274230738,0.24122637806781533
+AI1_Vibration__n_unique,19460,597
+AI2_Current__min,-271.56833,-399.35117
+AI2_Current__max,273.235,538.82605
+AI2_Current__mean,1.4462092726,57.32974096633334
+AI2_Current__std,122.6644935767214,153.17261944641663
+AI2_Current__n_unique,19934,340

@@ -1,6 +1,10 @@
 # Project State (read first; historical sections follow)
 
-## Latest update — 2026-10-04 23:57 KST (post-freeze exploratory, supersedes nothing scientific)
+## Latest update — 2026-10-07 G6 package prepared (awaiting team gate decision)
+
+[VERIFIED] **G6 deliverables in `g6/`** (index `g6/README.md`, gate package `g6/G6_GATE.md`). Final report `g6/report/FINAL_REPORT.{md,pdf,docx}` (PACE = Mahalanobis + four team modules; figures from committed results by `g6/report/make_figures.py`). Submission ZIP `g6/submission/KAMP_PACE_submission.zip` (194 files: code, `requirements.txt` + `environment.yml`, raw training data with matching SHA-256, Korean README, `test_predictions.csv`). Fresh headless Run-All of the package copy: 7 min 39 s, 0 errors, 118/118 deterministic files md5-identical, `test_predictions.csv` identical, EXP-022 rerun 7/7 identical (`g6/verification/FRESH_RUN.md`). Merged `kampye-b-next` evidence (EXP-017/018/020/021) at `2c91748`. No model change. Open for the team: team name, test-data definition, report format, A005 blanks, Python 3.11.17 vs 3.11.15, merge without an explicit A/B answer, GUI Restart & Run All not demonstrated.
+
+## Update — 2026-10-04 23:57 KST (post-freeze exploratory, supersedes nothing scientific)
 
 [VERIFIED] **EXP-017 (P3, covariance shrinkage of B) — KILL under its pre-registered rule.** Card committed before results (`f7314e5`); module `src/kamp/exp017_p3.py`; outputs `results/exp017/`. B-LW fails all of C1–C5: loses real burst 20 and delays 2 and 4 (selection-view regression check), raises within-day FP at 2/44 (forward 33 vs 22), raises P03 gain-corruption alarms, loses up to 0.084 P01 detection at 1/120, and has no gain at the primary budget. B-DROP2 (ablation) reproduces the real-data change exactly. B stays the score model; next is P4 (threshold-procedure audit, empirical within-day FP) then P5 (per-prefix probability, A005), both on B. Design agreed with an external GPT review; not a gate decision.
 

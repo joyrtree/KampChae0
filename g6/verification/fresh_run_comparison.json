@@ -1,0 +1,37 @@
+{
+  "fresh_run": {
+    "started": "2026-10-07T21:17:48+09:00",
+    "finished": "2026-10-07T21:25:27+09:00",
+    "python": "3.11.17",
+    "errors": 0
+  },
+  "manifest_rows": 121,
+  "must_be_identical": 118,
+  "must_be_identical_same": 118,
+  "nondeterministic_rows": [
+    {
+      "path": "results/g3/exp003_runtime.csv",
+      "same": false
+    },
+    {
+      "path": "results/g3/exp010_runtime.csv",
+      "same": false
+    },
+    {
+      "path": "results/g3/exp011_runtime_determinism.csv",
+      "same": false
+    }
+  ],
+  "test_predictions_md5_fresh": "3f7d6b12f5888f812554920b1b9b8f3e",
+  "test_predictions_md5_shipped": "3f7d6b12f5888f812554920b1b9b8f3e",
+  "test_predictions_identical": true,
+  "direct_g3_file_diffs": [
+    "exp003_runtime.csv",
+    "exp010_runtime.csv",
+    "exp011_runtime_determinism.csv",
+    "run_all_manifest.csv"
+  ],
+  "shipped_g3_files_not_regenerated": [
+    "exp005_determinism_rerun.csv"
+  ]
+}

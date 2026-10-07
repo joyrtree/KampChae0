@@ -1,0 +1,7 @@
+slice,n_eval_n4,current_level_median,current_mean_median,vibration_level_median,share_HIGH_current
+normal 0-131 (within-day fit),129,100.64,17.88,0.1019,0.31
+normal 132-175,38,110.94,0.15,0.1048,0.447
+normal 176-351,167,102.81,-26.23,0.104,0.323
+normal train 0-351,334,101.88,-7.9,0.1031,0.332
+normal val 352-471,116,110.06,-0.15,0.1276,0.397
+abnormal 0-20,20,117.33,60.65,0.4684,0.45

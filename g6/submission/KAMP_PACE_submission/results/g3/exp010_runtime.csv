@@ -1,0 +1,2 @@
+experiment,wall_seconds,threshold_rule,seeds_stochastic_arms,perm_repeats,perm_seed
+EXP-010,84.6,amended_rank_descent,"(0, 1, 2)",20,20260928

@@ -1,0 +1,23 @@
+@page { size: A4; margin: 18mm 16mm; }
+body { font-family: "Noto Sans CJK KR", "Malgun Gothic", sans-serif; font-size: 10pt; line-height: 1.55; color: #1d1d1d; max-width: none; margin: 0; padding: 0; background: #fff; }
+header#title-block-header { text-align: center; margin: 0 0 18pt; padding-bottom: 10pt; border-bottom: 2px solid #2a6fdb; }
+h1.title { font-size: 19pt; margin: 0 0 6pt; color: #12305e; }
+p.subtitle { font-size: 11pt; color: #2a6fdb; margin: 0 0 6pt; font-weight: 600; }
+p.author, p.date { margin: 2pt 0; color: #555; }
+h1 { font-size: 15pt; color: #12305e; border-bottom: 1.5px solid #2a6fdb; padding-bottom: 3pt; margin-top: 20pt; break-before: page; }
+header + h1, #TOC + h1 { break-before: auto; }
+h2 { font-size: 12.5pt; color: #2a6fdb; margin-top: 14pt; break-after: avoid; }
+h3 { font-size: 11pt; margin-top: 10pt; break-after: avoid; }
+table { border-collapse: collapse; width: 100%; margin: 6pt 0 10pt; font-size: 8.6pt; break-inside: auto; }
+th { background: #e6efff; border-top: 1.5px solid #2a6fdb; border-bottom: 1px solid #2a6fdb; padding: 3pt 4pt; text-align: left; }
+td { border-bottom: 0.5px solid #cfcfcf; padding: 3pt 4pt; vertical-align: top; }
+tr { break-inside: avoid; }
+p > strong:only-child { display: inline-block; margin-top: 4pt; }
+figure { margin: 8pt 0; text-align: center; break-inside: avoid; }
+figure img, p img { max-width: 100%; max-height: 120mm; }
+figcaption { font-size: 9pt; color: #444; margin-top: 3pt; }
+blockquote { margin: 8pt 0; padding: 6pt 10pt; background: #f4f7fc; border-left: 3px solid #2a6fdb; color: #333; }
+code { font-family: "DejaVu Sans Mono", monospace; font-size: 8.6pt; }
+pre { background: #f6f6f4; padding: 6pt 8pt; font-size: 8.2pt; line-height: 1.35; white-space: pre-wrap; }
+math[display="block"] { margin: 6pt 0; font-size: 11pt; }
+hr { border: none; }

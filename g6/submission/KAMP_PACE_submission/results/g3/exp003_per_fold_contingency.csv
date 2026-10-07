@@ -1,0 +1,313 @@
+arm,decision_n,budget,seed,fold,pos_train_block,calib_block,report_block,q_shared,val_policy_alarms,val_policy_alarm_pct,TP,FN,FP,TN,abnormal_report,normal_test,missed_report_ids,abstained_report,abstained_test,thr_at_decision_n,unit
+A,3,1/120,0,1,A,B,C,0.991379,0/120,0.0,3,4,0,127,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,-1.724226,burst
+A,3,1/120,0,2,B,C,A,0.991379,0/120,0.0,4,3,0,127,7 bursts (one recording),127 bursts,"[2, 3, 4]",0,1,-1.724226,burst
+A,3,1/120,0,3,C,A,B,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,-1.724226,burst
+A,3,6/120,0,1,A,B,C,0.948276,6/120,5.0,3,4,1,126,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,-1.973508,burst
+A,3,6/120,0,2,B,C,A,0.948276,6/120,5.0,4,3,1,126,7 bursts (one recording),127 bursts,"[2, 3, 4]",0,1,-1.973508,burst
+A,3,6/120,0,3,C,A,B,0.948276,6/120,5.0,6,1,1,126,7 bursts (one recording),127 bursts,[8],0,1,-1.973508,burst
+A,4,1/120,0,1,A,B,C,0.991379,0/120,0.0,3,4,0,127,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,-1.867084,burst
+A,4,1/120,0,2,B,C,A,0.991379,0/120,0.0,5,2,0,127,7 bursts (one recording),127 bursts,"[2, 3]",0,1,-1.867084,burst
+A,4,1/120,0,3,C,A,B,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,-1.867084,burst
+A,4,6/120,0,1,A,B,C,0.956897,6/120,5.0,3,4,1,126,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,-2.040552,burst
+A,4,6/120,0,2,B,C,A,0.956897,6/120,5.0,5,2,1,126,7 bursts (one recording),127 bursts,"[2, 3]",0,1,-2.040552,burst
+A,4,6/120,0,3,C,A,B,0.956897,6/120,5.0,6,1,1,126,7 bursts (one recording),127 bursts,[8],0,1,-2.040552,burst
+A,5,1/120,0,1,A,B,C,0.991379,0/120,0.0,3,4,0,127,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,-1.9567,burst
+A,5,1/120,0,2,B,C,A,0.991379,0/120,0.0,5,2,0,127,7 bursts (one recording),127 bursts,"[2, 3]",0,1,-1.9567,burst
+A,5,1/120,0,3,C,A,B,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,-1.9567,burst
+A,5,6/120,0,1,A,B,C,0.956897,6/120,5.0,3,4,1,126,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,-2.046793,burst
+A,5,6/120,0,2,B,C,A,0.956897,6/120,5.0,5,2,1,126,7 bursts (one recording),127 bursts,"[2, 3]",0,1,-2.046793,burst
+A,5,6/120,0,3,C,A,B,0.956897,6/120,5.0,6,1,1,126,7 bursts (one recording),127 bursts,[8],0,1,-2.046793,burst
+A,10,1/120,0,1,A,B,C,0.991379,0/120,0.0,4,3,0,127,7 bursts (one recording),127 bursts,"[15, 19, 20]",0,1,-2.018908,burst
+A,10,1/120,0,2,B,C,A,0.991379,0/120,0.0,5,2,0,127,7 bursts (one recording),127 bursts,"[2, 3]",0,1,-2.018908,burst
+A,10,1/120,0,3,C,A,B,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,-2.018908,burst
+A,10,6/120,0,1,A,B,C,0.974138,5/120,4.17,4,3,1,126,7 bursts (one recording),127 bursts,"[15, 19, 20]",0,1,-2.050025,burst
+A,10,6/120,0,2,B,C,A,0.974138,5/120,4.17,5,2,1,126,7 bursts (one recording),127 bursts,"[2, 3]",0,1,-2.050025,burst
+A,10,6/120,0,3,C,A,B,0.974138,5/120,4.17,6,1,1,126,7 bursts (one recording),127 bursts,[8],0,1,-2.050025,burst
+TS,3,1/120,0,1,A,B,C,0.991379,0/120,0.0,3,4,0,127,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,3.616767,burst
+TS,3,1/120,0,2,B,C,A,0.991379,0/120,0.0,4,3,0,127,7 bursts (one recording),127 bursts,"[2, 3, 4]",0,1,3.616767,burst
+TS,3,1/120,0,3,C,A,B,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,3.616767,burst
+TS,3,6/120,0,1,A,B,C,0.956897,6/120,5.0,3,4,1,126,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,2.424129,burst
+TS,3,6/120,0,2,B,C,A,0.956897,6/120,5.0,4,3,1,126,7 bursts (one recording),127 bursts,"[2, 3, 4]",0,1,2.424129,burst
+TS,3,6/120,0,3,C,A,B,0.956897,6/120,5.0,6,1,1,126,7 bursts (one recording),127 bursts,[8],0,1,2.424129,burst
+TS,4,1/120,0,1,A,B,C,0.991379,0/120,0.0,3,4,0,127,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,3.047595,burst
+TS,4,1/120,0,2,B,C,A,0.991379,0/120,0.0,5,2,0,127,7 bursts (one recording),127 bursts,"[2, 3]",0,1,3.047595,burst
+TS,4,1/120,0,3,C,A,B,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,3.047595,burst
+TS,4,6/120,0,1,A,B,C,0.965517,5/120,4.17,3,4,1,126,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,2.485473,burst
+TS,4,6/120,0,2,B,C,A,0.965517,5/120,4.17,5,2,1,126,7 bursts (one recording),127 bursts,"[2, 3]",0,1,2.485473,burst
+TS,4,6/120,0,3,C,A,B,0.965517,5/120,4.17,6,1,1,126,7 bursts (one recording),127 bursts,[8],0,1,2.485473,burst
+TS,5,1/120,0,1,A,B,C,0.991379,0/120,0.0,3,4,0,127,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,2.700951,burst
+TS,5,1/120,0,2,B,C,A,0.991379,0/120,0.0,5,2,0,127,7 bursts (one recording),127 bursts,"[2, 3]",0,1,2.700951,burst
+TS,5,1/120,0,3,C,A,B,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,2.700951,burst
+TS,5,6/120,0,1,A,B,C,0.965517,6/120,5.0,3,4,1,126,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,2.354163,burst
+TS,5,6/120,0,2,B,C,A,0.965517,6/120,5.0,5,2,1,126,7 bursts (one recording),127 bursts,"[2, 3]",0,1,2.354163,burst
+TS,5,6/120,0,3,C,A,B,0.965517,6/120,5.0,6,1,1,126,7 bursts (one recording),127 bursts,[8],0,1,2.354163,burst
+TS,10,1/120,0,1,A,B,C,0.991379,0/120,0.0,4,3,0,127,7 bursts (one recording),127 bursts,"[15, 19, 20]",0,1,2.658223,burst
+TS,10,1/120,0,2,B,C,A,0.991379,0/120,0.0,5,2,0,127,7 bursts (one recording),127 bursts,"[2, 3]",0,1,2.658223,burst
+TS,10,1/120,0,3,C,A,B,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,2.658223,burst
+TS,10,6/120,0,1,A,B,C,0.974138,5/120,4.17,4,3,1,126,7 bursts (one recording),127 bursts,"[15, 19, 20]",0,1,2.48556,burst
+TS,10,6/120,0,2,B,C,A,0.974138,5/120,4.17,5,2,1,126,7 bursts (one recording),127 bursts,"[2, 3]",0,1,2.48556,burst
+TS,10,6/120,0,3,C,A,B,0.974138,5/120,4.17,6,1,1,126,7 bursts (one recording),127 bursts,[8],0,1,2.48556,burst
+B,3,1/120,0,1,A,B,C,0.991379,0/120,0.0,4,3,0,127,7 bursts (one recording),127 bursts,"[15, 18, 20]",0,1,85.121091,burst
+B,3,1/120,0,2,B,C,A,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[3],0,1,85.121091,burst
+B,3,1/120,0,3,C,A,B,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,85.121091,burst
+B,3,6/120,0,1,A,B,C,0.965517,6/120,5.0,4,3,0,127,7 bursts (one recording),127 bursts,"[15, 18, 20]",0,1,55.274866,burst
+B,3,6/120,0,2,B,C,A,0.965517,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[3],0,1,55.274866,burst
+B,3,6/120,0,3,C,A,B,0.965517,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,55.274866,burst
+B,4,1/120,0,1,A,B,C,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[18],0,1,85.52352,burst
+B,4,1/120,0,2,B,C,A,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[3],0,1,85.52352,burst
+B,4,1/120,0,3,C,A,B,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,85.52352,burst
+B,4,6/120,0,1,A,B,C,0.974138,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[18],0,1,74.696517,burst
+B,4,6/120,0,2,B,C,A,0.974138,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[3],0,1,74.696517,burst
+B,4,6/120,0,3,C,A,B,0.974138,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,74.696517,burst
+B,5,1/120,0,1,A,B,C,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[18],0,1,47.157123,burst
+B,5,1/120,0,2,B,C,A,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[3],0,1,47.157123,burst
+B,5,1/120,0,3,C,A,B,0.991379,0/120,0.0,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,47.157123,burst
+B,5,6/120,0,1,A,B,C,0.982456,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[18],0,1,46.77797,burst
+B,5,6/120,0,2,B,C,A,0.982456,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[3],0,1,46.77797,burst
+B,5,6/120,0,3,C,A,B,0.982456,6/120,5.0,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,46.77797,burst
+B,10,1/120,0,1,A,B,C,0.991379,0/120,0.0,7,0,1,126,7 bursts (one recording),127 bursts,[],0,1,57.236914,burst
+B,10,1/120,0,2,B,C,A,0.991379,0/120,0.0,7,0,1,126,7 bursts (one recording),127 bursts,[],0,1,57.236914,burst
+B,10,1/120,0,3,C,A,B,0.991379,0/120,0.0,7,0,1,126,7 bursts (one recording),127 bursts,[],0,1,57.236914,burst
+B,10,6/120,0,1,A,B,C,0.982759,6/120,5.0,7,0,1,126,7 bursts (one recording),127 bursts,[],0,1,39.254224,burst
+B,10,6/120,0,2,B,C,A,0.982759,6/120,5.0,7,0,1,126,7 bursts (one recording),127 bursts,[],0,1,39.254224,burst
+B,10,6/120,0,3,C,A,B,0.982759,6/120,5.0,7,0,1,126,7 bursts (one recording),127 bursts,[],0,1,39.254224,burst
+B_MCD,3,1/120,0,1,A,B,C,0.991379,0/120,0.0,4,3,0,127,7 bursts (one recording),127 bursts,"[15, 18, 20]",0,1,4804.54762,burst
+B_MCD,3,1/120,0,2,B,C,A,0.991379,0/120,0.0,4,3,0,127,7 bursts (one recording),127 bursts,"[2, 3, 4]",0,1,4804.54762,burst
+B_MCD,3,1/120,0,3,C,A,B,0.991379,0/120,0.0,5,2,0,127,7 bursts (one recording),127 bursts,"[8, 13]",0,1,4804.54762,burst
+B_MCD,3,1/120,1,1,A,B,C,0.991379,0/120,0.0,4,3,0,127,7 bursts (one recording),127 bursts,"[15, 18, 20]",0,1,4804.54762,burst
+B_MCD,3,1/120,1,2,B,C,A,0.991379,0/120,0.0,4,3,0,127,7 bursts (one recording),127 bursts,"[2, 3, 4]",0,1,4804.54762,burst
+B_MCD,3,1/120,1,3,C,A,B,0.991379,0/120,0.0,5,2,0,127,7 bursts (one recording),127 bursts,"[8, 13]",0,1,4804.54762,burst
+B_MCD,3,1/120,2,1,A,B,C,0.991379,0/120,0.0,4,3,0,127,7 bursts (one recording),127 bursts,"[15, 18, 20]",0,1,4804.54762,burst
+B_MCD,3,1/120,2,2,B,C,A,0.991379,0/120,0.0,4,3,0,127,7 bursts (one recording),127 bursts,"[2, 3, 4]",0,1,4804.54762,burst
+B_MCD,3,1/120,2,3,C,A,B,0.991379,0/120,0.0,5,2,0,127,7 bursts (one recording),127 bursts,"[8, 13]",0,1,4804.54762,burst
+B_MCD,3,6/120,0,1,A,B,C,0.965517,6/120,5.0,5,2,2,125,7 bursts (one recording),127 bursts,"[15, 18]",0,1,1087.169808,burst
+B_MCD,3,6/120,0,2,B,C,A,0.965517,6/120,5.0,5,2,2,125,7 bursts (one recording),127 bursts,"[3, 4]",0,1,1087.169808,burst
+B_MCD,3,6/120,0,3,C,A,B,0.965517,6/120,5.0,7,0,2,125,7 bursts (one recording),127 bursts,[],0,1,1087.169808,burst
+B_MCD,3,6/120,1,1,A,B,C,0.965517,6/120,5.0,5,2,2,125,7 bursts (one recording),127 bursts,"[15, 18]",0,1,1087.169808,burst
+B_MCD,3,6/120,1,2,B,C,A,0.965517,6/120,5.0,5,2,2,125,7 bursts (one recording),127 bursts,"[3, 4]",0,1,1087.169808,burst
+B_MCD,3,6/120,1,3,C,A,B,0.965517,6/120,5.0,7,0,2,125,7 bursts (one recording),127 bursts,[],0,1,1087.169808,burst
+B_MCD,3,6/120,2,1,A,B,C,0.965517,6/120,5.0,5,2,2,125,7 bursts (one recording),127 bursts,"[15, 18]",0,1,1087.169808,burst
+B_MCD,3,6/120,2,2,B,C,A,0.965517,6/120,5.0,5,2,2,125,7 bursts (one recording),127 bursts,"[3, 4]",0,1,1087.169808,burst
+B_MCD,3,6/120,2,3,C,A,B,0.965517,6/120,5.0,7,0,2,125,7 bursts (one recording),127 bursts,[],0,1,1087.169808,burst
+B_MCD,4,1/120,0,1,A,B,C,0.991379,0/120,0.0,5,2,0,127,7 bursts (one recording),127 bursts,"[18, 20]",0,1,494.468399,burst
+B_MCD,4,1/120,0,2,B,C,A,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[3],0,1,494.468399,burst
+B_MCD,4,1/120,0,3,C,A,B,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,494.468399,burst
+B_MCD,4,1/120,1,1,A,B,C,0.991379,0/120,0.0,5,2,0,127,7 bursts (one recording),127 bursts,"[18, 20]",0,1,494.468399,burst
+B_MCD,4,1/120,1,2,B,C,A,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[3],0,1,494.468399,burst
+B_MCD,4,1/120,1,3,C,A,B,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,494.468399,burst
+B_MCD,4,1/120,2,1,A,B,C,0.991379,0/120,0.0,5,2,0,127,7 bursts (one recording),127 bursts,"[18, 20]",0,1,494.468399,burst
+B_MCD,4,1/120,2,2,B,C,A,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[3],0,1,494.468399,burst
+B_MCD,4,1/120,2,3,C,A,B,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,494.468399,burst
+B_MCD,4,6/120,0,1,A,B,C,0.974138,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[18],0,1,391.119084,burst
+B_MCD,4,6/120,0,2,B,C,A,0.974138,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[3],0,1,391.119084,burst
+B_MCD,4,6/120,0,3,C,A,B,0.974138,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,391.119084,burst
+B_MCD,4,6/120,1,1,A,B,C,0.974138,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[18],0,1,391.119084,burst
+B_MCD,4,6/120,1,2,B,C,A,0.974138,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[3],0,1,391.119084,burst
+B_MCD,4,6/120,1,3,C,A,B,0.974138,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,391.119084,burst
+B_MCD,4,6/120,2,1,A,B,C,0.974138,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[18],0,1,391.119084,burst
+B_MCD,4,6/120,2,2,B,C,A,0.974138,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[3],0,1,391.119084,burst
+B_MCD,4,6/120,2,3,C,A,B,0.974138,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,391.119084,burst
+B_MCD,5,1/120,0,1,A,B,C,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[18],0,1,108.255131,burst
+B_MCD,5,1/120,0,2,B,C,A,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[3],0,1,108.255131,burst
+B_MCD,5,1/120,0,3,C,A,B,0.991379,0/120,0.0,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,108.255131,burst
+B_MCD,5,1/120,1,1,A,B,C,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[18],0,1,108.255131,burst
+B_MCD,5,1/120,1,2,B,C,A,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[3],0,1,108.255131,burst
+B_MCD,5,1/120,1,3,C,A,B,0.991379,0/120,0.0,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,108.255131,burst
+B_MCD,5,1/120,2,1,A,B,C,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[18],0,1,108.255131,burst
+B_MCD,5,1/120,2,2,B,C,A,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[3],0,1,108.255131,burst
+B_MCD,5,1/120,2,3,C,A,B,0.991379,0/120,0.0,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,108.255131,burst
+B_MCD,5,6/120,0,1,A,B,C,0.982456,6/120,5.0,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,103.055549,burst
+B_MCD,5,6/120,0,2,B,C,A,0.982456,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[3],0,1,103.055549,burst
+B_MCD,5,6/120,0,3,C,A,B,0.982456,6/120,5.0,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,103.055549,burst
+B_MCD,5,6/120,1,1,A,B,C,0.982456,6/120,5.0,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,103.055549,burst
+B_MCD,5,6/120,1,2,B,C,A,0.982456,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[3],0,1,103.055549,burst
+B_MCD,5,6/120,1,3,C,A,B,0.982456,6/120,5.0,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,103.055549,burst
+B_MCD,5,6/120,2,1,A,B,C,0.982456,6/120,5.0,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,103.055549,burst
+B_MCD,5,6/120,2,2,B,C,A,0.982456,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[3],0,1,103.055549,burst
+B_MCD,5,6/120,2,3,C,A,B,0.982456,6/120,5.0,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,103.055549,burst
+B_MCD,10,1/120,0,1,A,B,C,0.991379,0/120,0.0,7,0,1,126,7 bursts (one recording),127 bursts,[],0,1,92.49284,burst
+B_MCD,10,1/120,0,2,B,C,A,0.991379,0/120,0.0,7,0,1,126,7 bursts (one recording),127 bursts,[],0,1,92.49284,burst
+B_MCD,10,1/120,0,3,C,A,B,0.991379,0/120,0.0,7,0,1,126,7 bursts (one recording),127 bursts,[],0,1,92.49284,burst
+B_MCD,10,1/120,1,1,A,B,C,0.991379,0/120,0.0,7,0,1,126,7 bursts (one recording),127 bursts,[],0,1,92.49284,burst
+B_MCD,10,1/120,1,2,B,C,A,0.991379,0/120,0.0,7,0,1,126,7 bursts (one recording),127 bursts,[],0,1,92.49284,burst
+B_MCD,10,1/120,1,3,C,A,B,0.991379,0/120,0.0,7,0,1,126,7 bursts (one recording),127 bursts,[],0,1,92.49284,burst
+B_MCD,10,1/120,2,1,A,B,C,0.991379,0/120,0.0,7,0,1,126,7 bursts (one recording),127 bursts,[],0,1,92.49284,burst
+B_MCD,10,1/120,2,2,B,C,A,0.991379,0/120,0.0,7,0,1,126,7 bursts (one recording),127 bursts,[],0,1,92.49284,burst
+B_MCD,10,1/120,2,3,C,A,B,0.991379,0/120,0.0,7,0,1,126,7 bursts (one recording),127 bursts,[],0,1,92.49284,burst
+B_MCD,10,6/120,0,1,A,B,C,0.990654,6/120,5.0,7,0,2,125,7 bursts (one recording),127 bursts,[],0,1,92.49284,burst
+B_MCD,10,6/120,0,2,B,C,A,0.990654,6/120,5.0,7,0,2,125,7 bursts (one recording),127 bursts,[],0,1,92.49284,burst
+B_MCD,10,6/120,0,3,C,A,B,0.990654,6/120,5.0,7,0,2,125,7 bursts (one recording),127 bursts,[],0,1,92.49284,burst
+B_MCD,10,6/120,1,1,A,B,C,0.990654,6/120,5.0,7,0,2,125,7 bursts (one recording),127 bursts,[],0,1,92.49284,burst
+B_MCD,10,6/120,1,2,B,C,A,0.990654,6/120,5.0,7,0,2,125,7 bursts (one recording),127 bursts,[],0,1,92.49284,burst
+B_MCD,10,6/120,1,3,C,A,B,0.990654,6/120,5.0,7,0,2,125,7 bursts (one recording),127 bursts,[],0,1,92.49284,burst
+B_MCD,10,6/120,2,1,A,B,C,0.990566,6/120,5.0,7,0,2,125,7 bursts (one recording),127 bursts,[],0,1,92.49284,burst
+B_MCD,10,6/120,2,2,B,C,A,0.990566,6/120,5.0,7,0,2,125,7 bursts (one recording),127 bursts,[],0,1,92.49284,burst
+B_MCD,10,6/120,2,3,C,A,B,0.990566,6/120,5.0,7,0,2,125,7 bursts (one recording),127 bursts,[],0,1,92.49284,burst
+B2_IF,3,1/120,0,1,A,B,C,0.991379,0/120,0.0,3,4,0,127,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,0.643014,burst
+B2_IF,3,1/120,0,2,B,C,A,0.991379,0/120,0.0,3,4,0,127,7 bursts (one recording),127 bursts,"[1, 2, 3, 4]",0,1,0.643014,burst
+B2_IF,3,1/120,0,3,C,A,B,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,0.643014,burst
+B2_IF,3,1/120,1,1,A,B,C,0.982759,1/120,0.83,3,4,0,127,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,0.622618,burst
+B2_IF,3,1/120,1,2,B,C,A,0.982759,1/120,0.83,4,3,0,127,7 bursts (one recording),127 bursts,"[2, 3, 4]",0,1,0.622618,burst
+B2_IF,3,1/120,1,3,C,A,B,0.982759,1/120,0.83,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,0.622618,burst
+B2_IF,3,1/120,2,1,A,B,C,0.982759,1/120,0.83,3,4,0,127,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,0.600465,burst
+B2_IF,3,1/120,2,2,B,C,A,0.982759,1/120,0.83,4,3,0,127,7 bursts (one recording),127 bursts,"[2, 3, 4]",0,1,0.600465,burst
+B2_IF,3,1/120,2,3,C,A,B,0.982759,1/120,0.83,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,0.600465,burst
+B2_IF,3,6/120,0,1,A,B,C,0.956897,6/120,5.0,3,4,0,127,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,0.575311,burst
+B2_IF,3,6/120,0,2,B,C,A,0.956897,6/120,5.0,4,3,0,127,7 bursts (one recording),127 bursts,"[2, 3, 4]",0,1,0.575311,burst
+B2_IF,3,6/120,0,3,C,A,B,0.956897,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,0.575311,burst
+B2_IF,3,6/120,1,1,A,B,C,0.956897,5/120,4.17,3,4,0,127,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,0.590705,burst
+B2_IF,3,6/120,1,2,B,C,A,0.956897,5/120,4.17,4,3,0,127,7 bursts (one recording),127 bursts,"[2, 3, 4]",0,1,0.590705,burst
+B2_IF,3,6/120,1,3,C,A,B,0.956897,5/120,4.17,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,0.590705,burst
+B2_IF,3,6/120,2,1,A,B,C,0.948276,6/120,5.0,3,4,0,127,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,0.580311,burst
+B2_IF,3,6/120,2,2,B,C,A,0.948276,6/120,5.0,4,3,0,127,7 bursts (one recording),127 bursts,"[2, 3, 4]",0,1,0.580311,burst
+B2_IF,3,6/120,2,3,C,A,B,0.948276,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,0.580311,burst
+B2_IF,4,1/120,0,1,A,B,C,0.991379,0/120,0.0,3,4,0,127,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,0.649533,burst
+B2_IF,4,1/120,0,2,B,C,A,0.991379,0/120,0.0,3,4,0,127,7 bursts (one recording),127 bursts,"[1, 2, 3, 4]",0,1,0.649533,burst
+B2_IF,4,1/120,0,3,C,A,B,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,0.649533,burst
+B2_IF,4,1/120,1,1,A,B,C,0.982759,1/120,0.83,3,4,0,127,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,0.60298,burst
+B2_IF,4,1/120,1,2,B,C,A,0.982759,1/120,0.83,5,2,0,127,7 bursts (one recording),127 bursts,"[2, 3]",0,1,0.60298,burst
+B2_IF,4,1/120,1,3,C,A,B,0.982759,1/120,0.83,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,0.60298,burst
+B2_IF,4,1/120,2,1,A,B,C,0.982759,1/120,0.83,3,4,0,127,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,0.598617,burst
+B2_IF,4,1/120,2,2,B,C,A,0.982759,1/120,0.83,5,2,0,127,7 bursts (one recording),127 bursts,"[2, 3]",0,1,0.598617,burst
+B2_IF,4,1/120,2,3,C,A,B,0.982759,1/120,0.83,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,0.598617,burst
+B2_IF,4,6/120,0,1,A,B,C,0.965517,6/120,5.0,3,4,0,127,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,0.577257,burst
+B2_IF,4,6/120,0,2,B,C,A,0.965517,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[3],0,1,0.577257,burst
+B2_IF,4,6/120,0,3,C,A,B,0.965517,6/120,5.0,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,0.577257,burst
+B2_IF,4,6/120,1,1,A,B,C,0.965517,5/120,4.17,3,4,0,127,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,0.576284,burst
+B2_IF,4,6/120,1,2,B,C,A,0.965517,5/120,4.17,5,2,0,127,7 bursts (one recording),127 bursts,"[2, 3]",0,1,0.576284,burst
+B2_IF,4,6/120,1,3,C,A,B,0.965517,5/120,4.17,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,0.576284,burst
+B2_IF,4,6/120,2,1,A,B,C,0.965517,6/120,5.0,3,4,0,127,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,0.576643,burst
+B2_IF,4,6/120,2,2,B,C,A,0.965517,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[3],0,1,0.576643,burst
+B2_IF,4,6/120,2,3,C,A,B,0.965517,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[8],0,1,0.576643,burst
+B2_IF,5,1/120,0,1,A,B,C,0.991379,0/120,0.0,3,4,0,127,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,0.609881,burst
+B2_IF,5,1/120,0,2,B,C,A,0.991379,0/120,0.0,5,2,0,127,7 bursts (one recording),127 bursts,"[2, 3]",0,1,0.609881,burst
+B2_IF,5,1/120,0,3,C,A,B,0.991379,0/120,0.0,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,0.609881,burst
+B2_IF,5,1/120,1,1,A,B,C,0.982759,1/120,0.83,3,4,0,127,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,0.571108,burst
+B2_IF,5,1/120,1,2,B,C,A,0.982759,1/120,0.83,6,1,0,127,7 bursts (one recording),127 bursts,[3],0,1,0.571108,burst
+B2_IF,5,1/120,1,3,C,A,B,0.982759,1/120,0.83,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,0.571108,burst
+B2_IF,5,1/120,2,1,A,B,C,0.982759,1/120,0.83,3,4,0,127,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,0.586636,burst
+B2_IF,5,1/120,2,2,B,C,A,0.982759,1/120,0.83,5,2,0,127,7 bursts (one recording),127 bursts,"[2, 3]",0,1,0.586636,burst
+B2_IF,5,1/120,2,3,C,A,B,0.982759,1/120,0.83,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,0.586636,burst
+B2_IF,5,6/120,0,1,A,B,C,0.973684,6/120,5.0,4,3,0,127,7 bursts (one recording),127 bursts,"[15, 18, 19]",0,1,0.569697,burst
+B2_IF,5,6/120,0,2,B,C,A,0.973684,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[3],0,1,0.569697,burst
+B2_IF,5,6/120,0,3,C,A,B,0.973684,6/120,5.0,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,0.569697,burst
+B2_IF,5,6/120,1,1,A,B,C,0.973684,6/120,5.0,4,3,0,127,7 bursts (one recording),127 bursts,"[15, 18, 19]",0,1,0.568976,burst
+B2_IF,5,6/120,1,2,B,C,A,0.973684,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[3],0,1,0.568976,burst
+B2_IF,5,6/120,1,3,C,A,B,0.973684,6/120,5.0,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,0.568976,burst
+B2_IF,5,6/120,2,1,A,B,C,0.974138,5/120,4.17,5,2,0,127,7 bursts (one recording),127 bursts,"[15, 18]",0,1,0.561206,burst
+B2_IF,5,6/120,2,2,B,C,A,0.974138,5/120,4.17,6,1,0,127,7 bursts (one recording),127 bursts,[3],0,1,0.561206,burst
+B2_IF,5,6/120,2,3,C,A,B,0.974138,5/120,4.17,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,0.561206,burst
+B2_IF,10,1/120,0,1,A,B,C,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[15],0,1,0.598552,burst
+B2_IF,10,1/120,0,2,B,C,A,0.991379,0/120,0.0,6,1,0,127,7 bursts (one recording),127 bursts,[3],0,1,0.598552,burst
+B2_IF,10,1/120,0,3,C,A,B,0.991379,0/120,0.0,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,0.598552,burst
+B2_IF,10,1/120,1,1,A,B,C,0.982759,1/120,0.83,6,1,0,127,7 bursts (one recording),127 bursts,[15],0,1,0.57319,burst
+B2_IF,10,1/120,1,2,B,C,A,0.982759,1/120,0.83,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,0.57319,burst
+B2_IF,10,1/120,1,3,C,A,B,0.982759,1/120,0.83,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,0.57319,burst
+B2_IF,10,1/120,2,1,A,B,C,0.982759,1/120,0.83,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,0.547421,burst
+B2_IF,10,1/120,2,2,B,C,A,0.982759,1/120,0.83,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,0.547421,burst
+B2_IF,10,1/120,2,3,C,A,B,0.982759,1/120,0.83,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,0.547421,burst
+B2_IF,10,6/120,0,1,A,B,C,0.981132,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[15],0,1,0.560647,burst
+B2_IF,10,6/120,0,2,B,C,A,0.981132,6/120,5.0,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,0.560647,burst
+B2_IF,10,6/120,0,3,C,A,B,0.981132,6/120,5.0,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,0.560647,burst
+B2_IF,10,6/120,1,1,A,B,C,0.981982,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[15],0,1,0.57319,burst
+B2_IF,10,6/120,1,2,B,C,A,0.981982,6/120,5.0,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,0.57319,burst
+B2_IF,10,6/120,1,3,C,A,B,0.981982,6/120,5.0,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,0.57319,burst
+B2_IF,10,6/120,2,1,A,B,C,0.981982,6/120,5.0,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,0.547421,burst
+B2_IF,10,6/120,2,2,B,C,A,0.981982,6/120,5.0,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,0.547421,burst
+B2_IF,10,6/120,2,3,C,A,B,0.981982,6/120,5.0,7,0,0,127,7 bursts (one recording),127 bursts,[],0,1,0.547421,burst
+LR,3,1/120,0,1,A,B,C,0.991379,0/120,0.0,4,3,1,126,7 bursts (one recording),127 bursts,"[15, 18, 20]",0,1,0.861412,burst
+LR,3,1/120,0,2,B,C,A,0.991379,0/120,0.0,3,4,0,127,7 bursts (one recording),127 bursts,"[2, 3, 4, 5]",0,1,0.921116,burst
+LR,3,1/120,0,3,C,A,B,0.991379,0/120,0.0,2,5,1,126,7 bursts (one recording),127 bursts,"[8, 9, 10, 11, 13]",0,1,0.933265,burst
+LR,3,6/120,0,1,A,B,C,0.965517,6/120,5.0,4,3,3,124,7 bursts (one recording),127 bursts,"[15, 18, 20]",0,1,0.738827,burst
+LR,3,6/120,0,2,B,C,A,0.965517,6/120,5.0,5,2,4,123,7 bursts (one recording),127 bursts,"[3, 5]",0,1,0.598904,burst
+LR,3,6/120,0,3,C,A,B,0.965517,6/120,5.0,2,5,2,125,7 bursts (one recording),127 bursts,"[8, 9, 10, 11, 13]",0,1,0.859803,burst
+LR,4,1/120,0,1,A,B,C,0.991379,0/120,0.0,7,0,1,126,7 bursts (one recording),127 bursts,[],0,1,0.892033,burst
+LR,4,1/120,0,2,B,C,A,0.991379,0/120,0.0,5,2,0,127,7 bursts (one recording),127 bursts,"[3, 5]",0,1,0.804772,burst
+LR,4,1/120,0,3,C,A,B,0.991379,0/120,0.0,2,5,3,124,7 bursts (one recording),127 bursts,"[8, 9, 10, 11, 13]",0,1,0.42732,burst
+LR,4,6/120,0,1,A,B,C,0.974138,5/120,4.17,7,0,2,125,7 bursts (one recording),127 bursts,[],0,1,0.79105,burst
+LR,4,6/120,0,2,B,C,A,0.974138,5/120,4.17,5,2,4,123,7 bursts (one recording),127 bursts,"[3, 5]",0,1,0.334278,burst
+LR,4,6/120,0,3,C,A,B,0.974138,6/120,5.0,3,4,3,124,7 bursts (one recording),127 bursts,"[8, 9, 10, 11]",0,1,0.324058,burst
+LR,5,1/120,0,1,A,B,C,0.991379,0/120,0.0,7,0,1,126,7 bursts (one recording),127 bursts,[],0,1,0.919483,burst
+LR,5,1/120,0,2,B,C,A,0.991379,0/120,0.0,5,2,0,127,7 bursts (one recording),127 bursts,"[3, 5]",0,1,0.131022,burst
+LR,5,1/120,0,3,C,A,B,0.991379,0/120,0.0,3,4,3,124,7 bursts (one recording),127 bursts,"[8, 9, 10, 11]",0,1,0.437058,burst
+LR,5,6/120,0,1,A,B,C,0.974138,6/120,5.0,7,0,2,125,7 bursts (one recording),127 bursts,[],0,1,0.835022,burst
+LR,5,6/120,0,2,B,C,A,0.974138,6/120,5.0,5,2,8,119,7 bursts (one recording),127 bursts,"[3, 5]",0,1,0.02225,burst
+LR,5,6/120,0,3,C,A,B,0.982759,4/120,3.33,3,4,3,124,7 bursts (one recording),127 bursts,"[8, 9, 10, 11]",0,1,0.424066,burst
+LR,10,1/120,0,1,A,B,C,0.991379,0/120,0.0,7,0,12,115,7 bursts (one recording),127 bursts,[],0,1,0.048057,burst
+LR,10,1/120,0,2,B,C,A,0.991379,0/120,0.0,5,2,0,127,7 bursts (one recording),127 bursts,"[3, 5]",0,1,0.020286,burst
+LR,10,1/120,0,3,C,A,B,0.991379,0/120,0.0,5,2,13,114,7 bursts (one recording),127 bursts,"[9, 10]",0,1,0.055487,burst
+LR,10,6/120,0,1,A,B,C,0.982759,6/120,5.0,7,0,14,113,7 bursts (one recording),127 bursts,[],0,1,0.039252,burst
+LR,10,6/120,0,2,B,C,A,0.990654,6/120,5.0,5,2,3,124,7 bursts (one recording),127 bursts,"[3, 5]",0,1,0.020286,burst
+LR,10,6/120,0,3,C,A,B,0.990566,6/120,5.0,5,2,15,112,7 bursts (one recording),127 bursts,"[9, 10]",0,1,0.055487,burst
+GB,3,1/120,0,1,A,B,C,0.982759,1/120,0.83,2,5,1,126,7 bursts (one recording),127 bursts,"[14, 15, 18, 19, 20]",0,1,0.192016,burst
+GB,3,1/120,0,2,B,C,A,0.991379,0/120,0.0,4,3,0,127,7 bursts (one recording),127 bursts,"[3, 4, 5]",0,1,0.044918,burst
+GB,3,1/120,0,3,C,A,B,0.991379,0/120,0.0,1,6,1,126,7 bursts (one recording),127 bursts,"[7, 8, 9, 10, 11, 12]",0,1,0.045633,burst
+GB,3,1/120,1,1,A,B,C,0.982759,1/120,0.83,2,5,1,126,7 bursts (one recording),127 bursts,"[14, 15, 18, 19, 20]",0,1,0.192016,burst
+GB,3,1/120,1,2,B,C,A,0.991379,0/120,0.0,4,3,0,127,7 bursts (one recording),127 bursts,"[3, 4, 5]",0,1,0.044918,burst
+GB,3,1/120,1,3,C,A,B,0.991379,0/120,0.0,1,6,1,126,7 bursts (one recording),127 bursts,"[7, 8, 9, 10, 11, 12]",0,1,0.045633,burst
+GB,3,1/120,2,1,A,B,C,0.982759,1/120,0.83,2,5,1,126,7 bursts (one recording),127 bursts,"[14, 15, 18, 19, 20]",0,1,0.192016,burst
+GB,3,1/120,2,2,B,C,A,0.991379,0/120,0.0,4,3,0,127,7 bursts (one recording),127 bursts,"[3, 4, 5]",0,1,0.044918,burst
+GB,3,1/120,2,3,C,A,B,0.991379,0/120,0.0,1,6,1,126,7 bursts (one recording),127 bursts,"[7, 8, 9, 10, 11, 12]",0,1,0.045633,burst
+GB,3,6/120,0,1,A,B,C,0.965517,5/120,4.17,3,4,3,124,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,0.015926,burst
+GB,3,6/120,0,2,B,C,A,0.965517,5/120,4.17,5,2,1,126,7 bursts (one recording),127 bursts,"[3, 4]",0,1,0.013606,burst
+GB,3,6/120,0,3,C,A,B,0.965517,6/120,5.0,3,4,5,122,7 bursts (one recording),127 bursts,"[7, 8, 11, 12]",0,1,0.010874,burst
+GB,3,6/120,1,1,A,B,C,0.965517,5/120,4.17,3,4,3,124,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,0.015926,burst
+GB,3,6/120,1,2,B,C,A,0.965517,5/120,4.17,5,2,1,126,7 bursts (one recording),127 bursts,"[3, 4]",0,1,0.013606,burst
+GB,3,6/120,1,3,C,A,B,0.965517,6/120,5.0,3,4,5,122,7 bursts (one recording),127 bursts,"[7, 8, 11, 12]",0,1,0.010874,burst
+GB,3,6/120,2,1,A,B,C,0.965517,5/120,4.17,3,4,3,124,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,0.015926,burst
+GB,3,6/120,2,2,B,C,A,0.965517,5/120,4.17,5,2,1,126,7 bursts (one recording),127 bursts,"[3, 4]",0,1,0.013606,burst
+GB,3,6/120,2,3,C,A,B,0.965517,6/120,5.0,3,4,5,122,7 bursts (one recording),127 bursts,"[7, 8, 11, 12]",0,1,0.010874,burst
+GB,4,1/120,0,1,A,B,C,0.991379,0/120,0.0,3,4,1,126,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,0.027017,burst
+GB,4,1/120,0,2,B,C,A,0.991379,0/120,0.0,4,3,0,127,7 bursts (one recording),127 bursts,"[3, 4, 5]",0,1,0.302781,burst
+GB,4,1/120,0,3,C,A,B,0.991379,0/120,0.0,1,6,1,126,7 bursts (one recording),127 bursts,"[7, 8, 9, 10, 11, 12]",0,1,0.076998,burst
+GB,4,1/120,1,1,A,B,C,0.991379,0/120,0.0,3,4,1,126,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,0.027017,burst
+GB,4,1/120,1,2,B,C,A,0.991379,0/120,0.0,4,3,0,127,7 bursts (one recording),127 bursts,"[3, 4, 5]",0,1,0.302781,burst
+GB,4,1/120,1,3,C,A,B,0.991379,0/120,0.0,1,6,1,126,7 bursts (one recording),127 bursts,"[7, 8, 9, 10, 11, 12]",0,1,0.076998,burst
+GB,4,1/120,2,1,A,B,C,0.991379,0/120,0.0,3,4,1,126,7 bursts (one recording),127 bursts,"[15, 18, 19, 20]",0,1,0.027017,burst
+GB,4,1/120,2,2,B,C,A,0.991379,0/120,0.0,4,3,0,127,7 bursts (one recording),127 bursts,"[3, 4, 5]",0,1,0.302781,burst
+GB,4,1/120,2,3,C,A,B,0.991379,0/120,0.0,1,6,1,126,7 bursts (one recording),127 bursts,"[7, 8, 9, 10, 11, 12]",0,1,0.076998,burst
+GB,4,6/120,0,1,A,B,C,0.974138,5/120,4.17,4,3,2,125,7 bursts (one recording),127 bursts,"[15, 18, 20]",0,1,0.016001,burst
+GB,4,6/120,0,2,B,C,A,0.965517,6/120,5.0,6,1,1,126,7 bursts (one recording),127 bursts,[3],0,1,0.006451,burst
+GB,4,6/120,0,3,C,A,B,0.974138,5/120,4.17,5,2,6,121,7 bursts (one recording),127 bursts,"[8, 11]",0,1,0.001525,burst
+GB,4,6/120,1,1,A,B,C,0.974138,5/120,4.17,4,3,2,125,7 bursts (one recording),127 bursts,"[15, 18, 20]",0,1,0.016001,burst
+GB,4,6/120,1,2,B,C,A,0.965517,6/120,5.0,6,1,1,126,7 bursts (one recording),127 bursts,[3],0,1,0.006451,burst
+GB,4,6/120,1,3,C,A,B,0.974138,5/120,4.17,5,2,6,121,7 bursts (one recording),127 bursts,"[8, 11]",0,1,0.001525,burst
+GB,4,6/120,2,1,A,B,C,0.974138,5/120,4.17,4,3,2,125,7 bursts (one recording),127 bursts,"[15, 18, 20]",0,1,0.016001,burst
+GB,4,6/120,2,2,B,C,A,0.965517,6/120,5.0,6,1,1,126,7 bursts (one recording),127 bursts,[3],0,1,0.006451,burst
+GB,4,6/120,2,3,C,A,B,0.974138,5/120,4.17,5,2,6,121,7 bursts (one recording),127 bursts,"[8, 11]",0,1,0.001525,burst
+GB,5,1/120,0,1,A,B,C,0.991379,0/120,0.0,4,3,1,126,7 bursts (one recording),127 bursts,"[15, 18, 20]",0,1,0.004281,burst
+GB,5,1/120,0,2,B,C,A,0.991379,0/120,0.0,5,2,0,127,7 bursts (one recording),127 bursts,"[3, 5]",0,1,0.04367,burst
+GB,5,1/120,0,3,C,A,B,0.991379,0/120,0.0,3,4,2,125,7 bursts (one recording),127 bursts,"[8, 9, 10, 11]",0,1,0.009039,burst
+GB,5,1/120,1,1,A,B,C,0.991379,0/120,0.0,4,3,1,126,7 bursts (one recording),127 bursts,"[15, 18, 20]",0,1,0.004281,burst
+GB,5,1/120,1,2,B,C,A,0.991379,0/120,0.0,5,2,0,127,7 bursts (one recording),127 bursts,"[3, 5]",0,1,0.04367,burst
+GB,5,1/120,1,3,C,A,B,0.991379,0/120,0.0,3,4,2,125,7 bursts (one recording),127 bursts,"[8, 9, 10, 11]",0,1,0.009039,burst
+GB,5,1/120,2,1,A,B,C,0.991379,0/120,0.0,4,3,1,126,7 bursts (one recording),127 bursts,"[15, 18, 20]",0,1,0.004281,burst
+GB,5,1/120,2,2,B,C,A,0.991379,0/120,0.0,5,2,0,127,7 bursts (one recording),127 bursts,"[3, 5]",0,1,0.04367,burst
+GB,5,1/120,2,3,C,A,B,0.991379,0/120,0.0,3,4,2,125,7 bursts (one recording),127 bursts,"[8, 9, 10, 11]",0,1,0.009039,burst
+GB,5,6/120,0,1,A,B,C,0.982456,6/120,5.0,4,3,2,125,7 bursts (one recording),127 bursts,"[15, 18, 20]",0,1,0.003526,burst
+GB,5,6/120,0,2,B,C,A,0.974138,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[3],0,1,0.027796,burst
+GB,5,6/120,0,3,C,A,B,0.982456,6/120,5.0,5,2,7,120,7 bursts (one recording),127 bursts,"[8, 11]",0,1,0.006641,burst
+GB,5,6/120,1,1,A,B,C,0.982456,6/120,5.0,4,3,2,125,7 bursts (one recording),127 bursts,"[15, 18, 20]",0,1,0.003526,burst
+GB,5,6/120,1,2,B,C,A,0.974138,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[3],0,1,0.027796,burst
+GB,5,6/120,1,3,C,A,B,0.982456,6/120,5.0,5,2,7,120,7 bursts (one recording),127 bursts,"[8, 11]",0,1,0.006641,burst
+GB,5,6/120,2,1,A,B,C,0.982456,6/120,5.0,4,3,2,125,7 bursts (one recording),127 bursts,"[15, 18, 20]",0,1,0.003526,burst
+GB,5,6/120,2,2,B,C,A,0.974138,6/120,5.0,6,1,0,127,7 bursts (one recording),127 bursts,[3],0,1,0.027796,burst
+GB,5,6/120,2,3,C,A,B,0.982456,6/120,5.0,5,2,7,120,7 bursts (one recording),127 bursts,"[8, 11]",0,1,0.006641,burst
+GB,10,1/120,0,1,A,B,C,0.991379,0/120,0.0,7,0,1,126,7 bursts (one recording),127 bursts,[],0,1,0.003359,burst
+GB,10,1/120,0,2,B,C,A,0.991379,0/120,0.0,6,1,3,124,7 bursts (one recording),127 bursts,[5],0,1,0.003376,burst
+GB,10,1/120,0,3,C,A,B,0.991379,0/120,0.0,6,1,3,124,7 bursts (one recording),127 bursts,[10],0,1,0.004707,burst
+GB,10,1/120,1,1,A,B,C,0.991379,0/120,0.0,7,0,1,126,7 bursts (one recording),127 bursts,[],0,1,0.003359,burst
+GB,10,1/120,1,2,B,C,A,0.991379,0/120,0.0,6,1,3,124,7 bursts (one recording),127 bursts,[5],0,1,0.003376,burst
+GB,10,1/120,1,3,C,A,B,0.991379,0/120,0.0,6,1,3,124,7 bursts (one recording),127 bursts,[10],0,1,0.004707,burst
+GB,10,1/120,2,1,A,B,C,0.991379,0/120,0.0,7,0,1,126,7 bursts (one recording),127 bursts,[],0,1,0.003359,burst
+GB,10,1/120,2,2,B,C,A,0.991379,0/120,0.0,6,1,3,124,7 bursts (one recording),127 bursts,[5],0,1,0.003376,burst
+GB,10,1/120,2,3,C,A,B,0.991379,0/120,0.0,6,1,3,124,7 bursts (one recording),127 bursts,[10],0,1,0.004707,burst
+GB,10,6/120,0,1,A,B,C,0.982759,6/120,5.0,7,0,3,124,7 bursts (one recording),127 bursts,[],0,1,0.00018,burst
+GB,10,6/120,0,2,B,C,A,0.982759,6/120,5.0,6,1,4,123,7 bursts (one recording),127 bursts,[5],0,1,0.000775,burst
+GB,10,6/120,0,3,C,A,B,0.990566,6/120,5.0,7,0,6,121,7 bursts (one recording),127 bursts,[],0,1,0.004707,burst
+GB,10,6/120,1,1,A,B,C,0.982759,6/120,5.0,7,0,3,124,7 bursts (one recording),127 bursts,[],0,1,0.00018,burst
+GB,10,6/120,1,2,B,C,A,0.982759,6/120,5.0,6,1,4,123,7 bursts (one recording),127 bursts,[5],0,1,0.000775,burst
+GB,10,6/120,1,3,C,A,B,0.990566,6/120,5.0,7,0,6,121,7 bursts (one recording),127 bursts,[],0,1,0.004707,burst
+GB,10,6/120,2,1,A,B,C,0.982759,6/120,5.0,7,0,3,124,7 bursts (one recording),127 bursts,[],0,1,0.00018,burst
+GB,10,6/120,2,2,B,C,A,0.982759,6/120,5.0,6,1,4,123,7 bursts (one recording),127 bursts,[5],0,1,0.000775,burst
+GB,10,6/120,2,3,C,A,B,0.990566,6/120,5.0,7,0,6,121,7 bursts (one recording),127 bursts,[],0,1,0.004707,burst

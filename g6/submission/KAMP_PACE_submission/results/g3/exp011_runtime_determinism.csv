@@ -1,0 +1,4 @@
+arm,decision_n,fit_seconds_per_fold,score_seconds_per_fold,wall_seconds_fit_plus_score_one_fold,cpu_ms_per_burst_decision,declared_stochastic,rerun_reproduces_scores_exactly,determinism_note,unit
+B,4,0.0025,0.0028,0.0179,0.00157,False,True,declared deterministic and verified by rerun,second
+B_MCD,4,0.096,0.0042,0.113,0.00234,True,True,"declared stochastic: identical seed reproduces, different seeds do not — 3 seeds reported",second
+B2_IF,4,0.2565,0.0356,0.3065,0.01965,True,True,"declared stochastic: identical seed reproduces, different seeds do not — 3 seeds reported",second

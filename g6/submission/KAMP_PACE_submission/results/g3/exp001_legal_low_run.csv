@@ -1,0 +1,2 @@
+start_burst,end_burst,median_rms_AI0,frac_below_train_p5,train_p5_rms_AI0,n_bursts_window,R_LOW_median_rms_AI0,R_LOW_frac_below_train_p5,R_LOW_n_bursts,train_median_rms_AI0,train_n_bursts
+131,150,0.06167148777160123,0.2,0.03634299259718357,20,0.037709317208317855,0.42045454545454547,88,0.0723405534505667,352

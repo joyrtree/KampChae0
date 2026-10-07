@@ -1,0 +1,37 @@
+budget,evidence_status,criterion,criterion_text,arm,value_mean_over_seeds,sd_over_seeds,n_seeds,direction,unit
+1/120 = 0.83%,selection/development,not_alarmed_by_n2,abnormal bursts not yet alarmed at prefix n = 2 (of 21),B,9.0,0.0,1,lower is better,burst of 21
+1/120 = 0.83%,selection/development,not_alarmed_by_n3,abnormal bursts not yet alarmed at prefix n = 3 (of 21),B,5.0,0.0,1,lower is better,burst of 21
+1/120 = 0.83%,selection/development,not_alarmed_by_n4,abnormal bursts not alarmed by the decision prefix = FN (of 21),B,3.0,0.0,1,lower is better,burst of 21
+1/120 = 0.83%,selection/development,within_day_fp_rate,train-only within-day forward false-alarm rate (% of 176),B,4.55,0.0,1,lower is better,% of 176 bursts
+1/120 = 0.83%,selection/development,brier_dev_heldout,development held-out Brier (lower = better probability),B,0.012082,0.0,1,lower is better,Brier
+1/120 = 0.83%,selection/development,complexity_rank,complexity/determinism rank (1 = closed form + deterministic),B,1.0,0.0,1,lower is better,rank
+1/120 = 0.83%,selection/development,not_alarmed_by_n2,abnormal bursts not yet alarmed at prefix n = 2 (of 21),B_MCD,9.0,0.0,3,lower is better,burst of 21
+1/120 = 0.83%,selection/development,not_alarmed_by_n3,abnormal bursts not yet alarmed at prefix n = 3 (of 21),B_MCD,8.0,0.0,3,lower is better,burst of 21
+1/120 = 0.83%,selection/development,not_alarmed_by_n4,abnormal bursts not alarmed by the decision prefix = FN (of 21),B_MCD,3.0,0.0,3,lower is better,burst of 21
+1/120 = 0.83%,selection/development,within_day_fp_rate,train-only within-day forward false-alarm rate (% of 176),B_MCD,2.08,0.658179,3,lower is better,% of 176 bursts
+1/120 = 0.83%,selection/development,brier_dev_heldout,development held-out Brier (lower = better probability),B_MCD,0.014463,0.0,3,lower is better,Brier
+1/120 = 0.83%,selection/development,complexity_rank,complexity/determinism rank (1 = closed form + deterministic),B_MCD,2.0,0.0,3,lower is better,rank
+1/120 = 0.83%,selection/development,not_alarmed_by_n2,abnormal bursts not yet alarmed at prefix n = 2 (of 21),B2_IF,10.0,1.0,3,lower is better,burst of 21
+1/120 = 0.83%,selection/development,not_alarmed_by_n3,abnormal bursts not yet alarmed at prefix n = 3 (of 21),B2_IF,8.0,0.0,3,lower is better,burst of 21
+1/120 = 0.83%,selection/development,not_alarmed_by_n4,abnormal bursts not alarmed by the decision prefix = FN (of 21),B2_IF,6.666667,0.57735,3,lower is better,burst of 21
+1/120 = 0.83%,selection/development,within_day_fp_rate,train-only within-day forward false-alarm rate (% of 176),B2_IF,11.93,3.458135,3,lower is better,% of 176 bursts
+1/120 = 0.83%,selection/development,brier_dev_heldout,development held-out Brier (lower = better probability),B2_IF,0.026746,0.001342,3,lower is better,Brier
+1/120 = 0.83%,selection/development,complexity_rank,complexity/determinism rank (1 = closed form + deterministic),B2_IF,3.0,0.0,3,lower is better,rank
+6/120 = 5.00%,selection/development,not_alarmed_by_n2,abnormal bursts not yet alarmed at prefix n = 2 (of 21),B,9.0,0.0,1,lower is better,burst of 21
+6/120 = 5.00%,selection/development,not_alarmed_by_n3,abnormal bursts not yet alarmed at prefix n = 3 (of 21),B,5.0,0.0,1,lower is better,burst of 21
+6/120 = 5.00%,selection/development,not_alarmed_by_n4,abnormal bursts not alarmed by the decision prefix = FN (of 21),B,3.0,0.0,1,lower is better,burst of 21
+6/120 = 5.00%,selection/development,within_day_fp_rate,train-only within-day forward false-alarm rate (% of 176),B,12.5,0.0,1,lower is better,% of 176 bursts
+6/120 = 5.00%,selection/development,brier_dev_heldout,development held-out Brier (lower = better probability),B,0.012082,0.0,1,lower is better,Brier
+6/120 = 5.00%,selection/development,complexity_rank,complexity/determinism rank (1 = closed form + deterministic),B,1.0,0.0,1,lower is better,rank
+6/120 = 5.00%,selection/development,not_alarmed_by_n2,abnormal bursts not yet alarmed at prefix n = 2 (of 21),B_MCD,9.0,0.0,3,lower is better,burst of 21
+6/120 = 5.00%,selection/development,not_alarmed_by_n3,abnormal bursts not yet alarmed at prefix n = 3 (of 21),B_MCD,8.0,0.0,3,lower is better,burst of 21
+6/120 = 5.00%,selection/development,not_alarmed_by_n4,abnormal bursts not alarmed by the decision prefix = FN (of 21),B_MCD,3.0,0.0,3,lower is better,burst of 21
+6/120 = 5.00%,selection/development,within_day_fp_rate,train-only within-day forward false-alarm rate (% of 176),B_MCD,7.763333,1.310585,3,lower is better,% of 176 bursts
+6/120 = 5.00%,selection/development,brier_dev_heldout,development held-out Brier (lower = better probability),B_MCD,0.014463,0.0,3,lower is better,Brier
+6/120 = 5.00%,selection/development,complexity_rank,complexity/determinism rank (1 = closed form + deterministic),B_MCD,2.0,0.0,3,lower is better,rank
+6/120 = 5.00%,selection/development,not_alarmed_by_n2,abnormal bursts not yet alarmed at prefix n = 2 (of 21),B2_IF,9.0,0.0,3,lower is better,burst of 21
+6/120 = 5.00%,selection/development,not_alarmed_by_n3,abnormal bursts not yet alarmed at prefix n = 3 (of 21),B2_IF,8.0,0.0,3,lower is better,burst of 21
+6/120 = 5.00%,selection/development,not_alarmed_by_n4,abnormal bursts not alarmed by the decision prefix = FN (of 21),B2_IF,6.0,1.0,3,lower is better,burst of 21
+6/120 = 5.00%,selection/development,within_day_fp_rate,train-only within-day forward false-alarm rate (% of 176),B2_IF,15.91,3.550042,3,lower is better,% of 176 bursts
+6/120 = 5.00%,selection/development,brier_dev_heldout,development held-out Brier (lower = better probability),B2_IF,0.026746,0.001342,3,lower is better,Brier
+6/120 = 5.00%,selection/development,complexity_rank,complexity/determinism rank (1 = closed form + deterministic),B2_IF,3.0,0.0,3,lower is better,rank

@@ -1,0 +1,4 @@
+arm,checked_prefix_k,seed,cov_rank,n_features,support_bursts,sklearn_warnings
+B_MCD,2,0,6,15,345,Determinant has increased; this should not happen: log(det) > log(prev | The covariance matrix associated to your dataset is not full rank
+B_MCD,3,0,15,15,302,Determinant has increased; this should not happen: log(det) > log(prev
+B_MCD,4,0,15,15,279,none
